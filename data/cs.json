@@ -2,229 +2,238 @@
   "category": "cs",
   "name": "CS Research",
   "description": "Computer Science \u2014 AI, Machine Learning, NLP, Computer Vision",
-  "scraped_at": "2026-12-07T21:41:01.005394+00:00",
+  "scraped_at": "2026-12-08T20:13:15.333625+00:00",
   "paper_count": 10,
   "papers": [
     {
-      "id": "2612.07985v1",
-      "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
+      "id": "2612.11716v1",
+      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
       "authors": [
-        "Dingxi Zhang",
-        "Alexey Gavryushin",
-        "Bernt Schiele",
-        "Marc Pollefeys",
-        "Haofei Xu"
+        "Ananta R. Bhattarai",
+        "Helge Rhodin",
+        "Vladislav Golyanik",
+        "Kaede Shiohara"
       ],
-      "abstract": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, feature warping, and iterative refinement, so their geometry emerges over many refinement steps, leaving intermediate features less suited for direct reuse. Inspired by recent evidence that these inductive biases are not strictly necessary for accuracy, we present StereoViT, a streamlined stereo vision transformer that provides both accurate disparity and transferable stereo features for robotic manipulation. StereoViT first uses a depth-pretrained ViT to encode each view, and then a transformer decoder to relate the stereo pair with attention, predicting disparity in a single feed-forward pass. With one checkpoint, StereoViT ranks first on KITTI 2012 and 2015 (all metrics), ETH3D (BP-0.5), Middlebury (BP-4), and Spring (all metrics) and is 1.5-4.8% faster than most competing methods. Its depth yields the highest grasp success among stereo methods, while its frozen stereo features match the strongest diffusion policy baselines in clean scenes and achieve much higher success rates under domain randomization on the RoboTwin 2.0 benchmark. Real-world experiments further confirm these gains in unseen scenes. Project Page: https://kristen-z.github.io/projects/stereovit",
-      "url": "https://arxiv.org/abs/2612.07985v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.07985v1",
-      "published": "2026-12-04T18:59:58Z",
-      "updated": "2026-12-04T18:59:58Z",
-      "categories": [
-        "cs.CV"
-      ],
-      "primary_category": "cs.CV"
-    },
-    {
-      "id": "2612.07984v1",
-      "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
-      "authors": [
-        "George Stoica",
-        "Yashas Samaga",
-        "Ali Farhadi",
-        "Ranjay Krishna",
-        "Judy Hoffman"
-      ],
-      "abstract": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual examples. We introduce the problem of function-space endpoint forecasting: estimating a model's final predictive behavior from its partial training trajectory. We represent models through function coordinates, the predicted class distributions over a fixed evaluation set, and use a simple non-parametric estimator from analog forecasting that transfers changes in function space from similar completed runs to forecast the endpoint of an unseen run. We study 1,061 CLIP vision-encoder pretraining runs comprising over 15,500 checkpoints across 13 Vision Transformer configurations and three pretraining datasets. We find that observing as little as 20% of a new run enables strong estimates of its final predictions, both for runs sharing an architecture with previously completed models and for larger architectures forecast from smaller ones. In the matched-architecture setting, the estimator achieves approximately 0.5-0.7 nats of KL divergence from the final distributions, compared with 1.8-2.1 nats for the latest observed checkpoint. These estimates also predict aggregate and per-class accuracy competitively with direct learning-curve extrapolation, while supporting finer-grained predictions of individual class decisions and confusion matrices. Our results establish that a model's final predictive behavior can be forecast early in training, extending performance forecasting from aggregate metrics to individual examples. https://github.com/gstoica27/PredictingModelBehavior.",
-      "url": "https://arxiv.org/abs/2612.07984v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.07984v1",
-      "published": "2026-12-04T18:59:56Z",
-      "updated": "2026-12-04T18:59:56Z",
-      "categories": [
-        "cs.LG",
-        "cs.CV"
-      ],
-      "primary_category": "cs.LG"
-    },
-    {
-      "id": "2612.07983v1",
-      "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
-      "authors": [
-        "Jaehyeok Kim",
-        "Dan Xu"
-      ],
-      "abstract": "Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular estimates can misrepresent the relative structure of partially occluded objects. We introduce ReGIC, a training-free framework that combines complementary priors from pretrained 3D object generation and monocular geometry estimation models. Reciprocal Geometry Guidance (RGG) uses object-relative depth to optimize the image features of a frozen scene refiner, and the refined geometry guides object regeneration in its scene context. Token Routing for Image-Layer Coupling (TRIC) reduces geometric disagreement across same-view images with different occlusion configurations. It routes corresponding tokens within a frozen encoder according to surface persistence, followed by one scalar alignment per image. Homography-based Rectification with adaptive framing aligns scene crops with the pixel-aligned generator's object-centered camera and accommodates observed geometry within its generation volume. On 80 3D-FRONT scenes, ReGIC improves geometric accuracy and achieves 97.31% source-view IoU and 84.48% stability. Across three AI-generated scenes and two captured SPIn-NeRF scenes, ReGIC also achieves the highest mean source-view IoU and physical stability among the seven methods evaluated on each set.",
-      "url": "https://arxiv.org/abs/2612.07983v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.07983v1",
-      "published": "2026-12-04T18:59:52Z",
-      "updated": "2026-12-04T18:59:52Z",
+      "abstract": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, and latency against animation quality. We propose EVATalk, which builds on the Empirical Variational Autoencoder (EVA) and samples continuous motion latents autoregressively from a learned, audio-conditioned prior. We find that a subset of our latents is largely specific to head, upper-face, or lip motion. Sampling these groups at their own temperatures, which we call latent-informed sampling, increases diversity without compromising lip accuracy. Experiments show that EVATalk reduces lip vertex error by 20% over DiffPoseTalk at similar diversity, and by 4% over ARTalk while generating 1.8$\\times$ the expression diversity and 2.7$\\times$ the head-pose diversity. Our streaming variant, EVATalk-RT, reduces latency 12$\\times$ relative to ARTalk at the cost of 5% higher lip vertex error.",
+      "url": "https://arxiv.org/abs/2612.11716v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11716v1",
+      "published": "2026-12-07T18:59:56Z",
+      "updated": "2026-12-07T18:59:56Z",
       "categories": [
         "cs.CV",
-        "cs.GR"
+        "cs.AI",
+        "cs.LG"
       ],
       "primary_category": "cs.CV"
     },
     {
-      "id": "2612.07981v1",
-      "title": "PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding",
+      "id": "2612.11717v1",
+      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
       "authors": [
-        "Qiushi Lyu",
-        "Qianlan Yang",
-        "Ziqi Pang",
-        "Dongxu Li",
-        "Wentao Wu",
-        "Aleksei Timofeev",
-        "Zhe Gan",
-        "Yu-Xiong Wang",
-        "Liang-Yan Gui"
+        "Yujie Guo",
+        "Lingteng Qiu",
+        "Yihui Yang",
+        "Yudong Jin",
+        "Rui Peng",
+        "Zilong Dong",
+        "Xiaowei Zhou"
       ],
-      "abstract": "Streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives continuously and users may ask questions at arbitrary times. We study streaming long-video question understanding (QA) under a unified temporal formulation in which multiple questions are revealed over time and may concern the past, present, or future relative to their query times. The model receives no task-type labels and must operate under strict sequential access and bounded shared memory, deciding whether each active question is already answerable or should remain open for future evidence. To evaluate this formulation, we propose Ref2Stream (Reference-to-Stream), a general benchmark-conversion protocol that turns temporally grounded offline video QA benchmarks into streaming QA benchmarks. Instantiated on LVBench, Ref2Stream yields LVBench-Ref2Stream, which mixes past, present, and future questions under strict sequential access and evaluates both answer accuracy and answer latency. Existing streaming video methods typically improve efficiency or response timing through predefined compression, retrieval, or response policies, while offline video agents perform adaptive evidence gathering but assume access to the full video and target question. We introduce PIVOT (Planning over Incremental Video Observations for Timely Answering), a unified agentic framework that incrementally updates bounded memory from the observed stream and uses a planner-controlled action loop to retrieve relevant memory, analyze current evidence, reflect on candidate answers, and decide whether to answer or defer. Our work suggests that agentic reasoning is a promising direction for building streaming long-video systems that can adaptively gather evidence and answer only when sufficient information has been observed. We release our code and benchmark at: https://github.com/AlfredLyu/PIVOT.",
-      "url": "https://arxiv.org/abs/2612.07981v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.07981v1",
-      "published": "2026-12-04T18:59:46Z",
-      "updated": "2026-12-04T18:59:46Z",
+      "abstract": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input observations, such as views or timesteps. This observation-wise discrete prediction prevents them from directly consolidating multi-view and temporal observations into a shared continuous, compact 4D representation, resulting in temporal flickering and redundant Gaussian primitives. Conversely, optimization-based methods achieve spatiotemporal consistency and compactness, but their costly per-scene optimization limits low-latency applications. To bridge this gap, we introduce PointSplatV2, a query-based feed-forward framework for reconstructing 4D Gaussians. Given multi-view temporal observations, PointSplatV2 first uses a multi-view image encoder to construct a latent field from the input frames. It then builds key-spatiotemporal queries that sparsely yet completely cover the spatial projection of the 4D scene at a key timestep. Each query then aggregates features from this latent field via cross-attention and directly decodes a 4D Gaussian representation. This simple yet effective formulation gathers temporal observations onto shared queries to avoid dense per-frame discrete prediction, and lets the continuous representation render stably across time. To extend this formulation to longer sequences, we introduce the Boundary-Aware Sequential Training (BAST) strategy, which enforces temporal coherence at sequence interfaces. Experiments show that PointSplatV2 outperforms the evaluated feed-forward 4D baseline in quality and compactness at low latency.",
+      "url": "https://arxiv.org/abs/2612.11717v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11717v1",
+      "published": "2026-12-07T18:59:56Z",
+      "updated": "2026-12-07T18:59:56Z",
       "categories": [
-        "cs.CV"
-      ],
-      "primary_category": "cs.CV"
-    },
-    {
-      "id": "2612.07980v1",
-      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
-      "authors": [
-        "Jaden Park",
-        "Yiqun Mei",
-        "Yong Jae Lee",
-        "Shraman Pramanick"
-      ],
-      "abstract": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predictions and compounding into task failure. To expose the policy to frequent state shifts and diverse failure modes during training, we construct a composite-task dataset in the RoboCasa simulation framework with denser object layouts and richer contact dynamics; however, these composite tasks lack expert trajectories. To enable training on this unannotated dataset, we propose Assisted On-Policy Self-Improvement (AOPSI), an iterative pipeline that collects successful rollouts without querying a human expert or a teacher model. In each round, we roll out the latest policy on the composite training tasks. For failed attempts, we use a predicate-language scene graph (SG) which encodes spatial relations and object states to diagnose the semantic failure and trigger an assistive action, after which the policy reattempts the task. Successful rollouts are appended to the training pool, increasing the diversity and exposing the model to states and physical interactions induced by its own execution. Under the same training budget as continued training on RoboCasa data, AOPSI improves success by 3.2 points on RoboCasa and 15.6 points on the first composite task, more than doubles full-composition success, and raises future-prediction PSNR by up to 3.56\\,dB. We will release all code, data, and model checkpoints.",
-      "url": "https://arxiv.org/abs/2612.07980v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.07980v1",
-      "published": "2026-12-04T18:59:39Z",
-      "updated": "2026-12-04T18:59:39Z",
-      "categories": [
-        "cs.RO",
+        "cs.CV",
         "cs.AI"
       ],
-      "primary_category": "cs.RO"
+      "primary_category": "cs.CV"
     },
     {
-      "id": "2612.07976v1",
-      "title": "Re-Aim: Correcting Trajectory Drift in Frozen Video World Models",
+      "id": "2612.11715v1",
+      "title": "LoopViM: Looped Visual Memory Transformer",
       "authors": [
-        "Alican Karaomer",
-        "Yordanka Velikova",
-        "Liming Kuang",
-        "Luca Collorone",
-        "Sarah Parisot",
-        "Mert Kiray",
-        "Weihang Li",
-        "HyunJun Jung",
-        "Benjamin Busam"
+        "Xingyu Chen",
+        "Yue Chen",
+        "Huachen Gao",
+        "Baorui Ma",
+        "Andreas Geiger",
+        "Anpei Chen"
       ],
-      "abstract": "Camera-controlled video world models enable long-horizon scene exploration, yet their realized camera trajectories can drift substantially from the commanded ones. Standard trajectory alignment can obscure this drift, masking 75 to 95 percent of the position error across six released models. We introduce Re-Aim, a training-free, plug-and-play closed-loop controller that corrects camera drift in frozen world models. After each generated chunk, Re-Aim estimates the realized camera pose from generated frames and re-aims subsequent commands towards the planned trajectory. An online motion-response gain further compensates for generators that move farther than commanded. Evaluated with an independent pose estimator and recorded reference views, Re-Aim reduces position error across all eight tested models, by factors of 3 to 18 on five of them, while generally improving viewpoint agreement. These results establish closed-loop camera feedback as an effective and broadly applicable approach to improving controllability in video world models.",
-      "url": "https://arxiv.org/abs/2612.07976v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.07976v1",
-      "published": "2026-12-04T18:59:07Z",
-      "updated": "2026-12-04T18:59:07Z",
+      "abstract": "Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory transformer that supports recurrent visual reasoning through a compact working memory while retaining dense features for fine-grained prediction. Initialized from sampled input features, the memory persists across recurrent iterations and is updated jointly with the dense features. At each iteration, it gathers evidence from the dense context and redistributes the resulting information to guide subsequent feature updates. Training a single model across memory capacities and recurrent depths enables both quantities to be adjusted at inference time. Experiments on multi-view 3D reconstruction show comparable quality to the full-attention recurrent baseline (DVLT) with 4.7x less computation, or a 37.8% higher mean task score at comparable compute. Runtime profiling at 1,000 views across five presets shows approximately 3x-12x speedups. These results position compact working memory as a practical interface for efficient iterative spatial reasoning.",
+      "url": "https://arxiv.org/abs/2612.11715v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11715v1",
+      "published": "2026-12-07T18:59:47Z",
+      "updated": "2026-12-07T18:59:47Z",
       "categories": [
         "cs.CV"
       ],
       "primary_category": "cs.CV"
     },
     {
-      "id": "2612.07968v1",
-      "title": "To Keep or to Drop? Quality-Conditional Set Intervention for Multimodal Generation",
+      "id": "2612.11712v1",
+      "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
       "authors": [
-        "Feng Yuan",
-        "Dingdu Hu",
-        "Xi Xuan",
-        "Menglei Hua",
-        "Lanfeng Wang",
-        "Haoyue Li",
-        "Guoping Luo",
-        "Yuehua Ye",
-        "Xin Gao"
+        "Zehan Zheng",
+        "Wei Cao",
+        "Chenlong Wang",
+        "Xingrui Wang",
+        "Esther Xu Fei",
+        "Jianwen Xie",
+        "Yaoyao Liu",
+        "Jieneng Chen",
+        "Alan Yuille"
       ],
-      "abstract": "An available source can degrade a multimodal generator rather than help it, yet prior work mostly treats reliability via soft weighting or input scoring rather than a counterfactual question: does physically deleting that source improve the synthesized target? We introduce Quality-Conditional Set Intervention (QCSI), defining source reliability as the signed fidelity gain of physical deletion and regeneration paired with an absolute feasibility certificate, tested via four falsifiable contracts. Combining unary statistics with target-space relational disagreement, QCSI scores every nonempty subset, regenerates from the certified beneficial subset minimizing the upper loss bound under simultaneous Bonferroni feasibility bounds, falls back to certified keep-all when no drop is beneficial, or abstains when no subset qualifies. On BraTS MRI (480 patients), label-informed deletion confirms $+0.0350$ SSIM headroom, while relational and unary evidence complement each other across spatial versus intensity corruptions. On CodeBrain (420 patients), bias-field deletion lowers SSIM whereas noise deletion raises SSIM while harming high-frequency and lesion-boundary fidelity, decoupling utility from corruption labels. On 90 locked patients, QCSI cuts action regret by 73\\% over keep-all and 51\\% over matched soft attenuation, and abstains under negative transfer on cloudy SEN12MS-CR SAR--optical data. Code: https://github.com/exsinger-hub/QCSI",
-      "url": "https://arxiv.org/abs/2612.07968v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.07968v1",
-      "published": "2026-12-04T18:56:09Z",
-      "updated": "2026-12-04T18:56:09Z",
+      "abstract": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bridge this gap, we present Code-Any-Shape, a vision-language model that generates image-aligned 3D programs in a single forward pass. Specifically, we introduce GeoFunc, a unified general-purpose geometry language, and construct CAS-600K, a large-scale corpus of 617K image-3D-code triplets spanning 19.8K categories across five domains, alongside the CAS-Bench evaluation benchmark. Trained on this data via supervised fine-tuning and reinforcement learning with hierarchical execution-grounded rewards, Code-Any-Shape demonstrates strong visual-geometric alignment. Extensive experiments show that it surpasses frontier proprietary models in geometric accuracy, matches agent-based methods at roughly 200x lower cost, and achieves state-of-the-art performance on CAS-Bench and three external benchmarks.",
+      "url": "https://arxiv.org/abs/2612.11712v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11712v1",
+      "published": "2026-12-07T18:59:32Z",
+      "updated": "2026-12-07T18:59:32Z",
       "categories": [
         "cs.CV"
       ],
       "primary_category": "cs.CV"
     },
     {
-      "id": "2612.07966v1",
-      "title": "A Simple World Action Model",
+      "id": "2612.11711v1",
+      "title": "Action Decision Models for Computer Use",
       "authors": [
-        "Haodong Li",
-        "Shaoteng Liu",
-        "Wei Huang",
-        "Tianyu Wang",
-        "Chongjian Ge",
-        "Shuai Yang",
-        "Chenzhi Liu",
-        "Zanyi Wang",
-        "Xi Chen",
-        "Xiaojuan Qi",
-        "Yukang Chen",
-        "Zhe Lin",
-        "Manmohan Chandraker"
+        "Zixian Ma",
+        "Piotr Teterwak",
+        "David An",
+        "Jiayuan Yan",
+        "Qijia He",
+        "Xunmei Liu",
+        "Arijit Ray",
+        "Shaoxuan Li",
+        "Linxin Song",
+        "Bryan A. Plummer",
+        "Kate Saenko",
+        "Zihan Wang",
+        "Jason Ren",
+        "Ranjay Krishna"
       ],
-      "abstract": "World action models (WAMs) use visual world modeling to guide action prediction from current observations. In the setting of next-action-chunk prediction on tasks seen during training, existing WAMs often use downstream visual fine-tuning, future imagination, and iterative action denoising to turn pretrained vision models into robot policies. But are these mechanisms necessary? We show that good pretrained visual features suffice. We introduce FAR (feature-to-action regression), a simple and fast WAM recipe that regresses actions directly from frozen visual features using only an $L_1$ loss. It generates action chunks in one forward pass without future imagination and keeps the vision backbones fixed during training. We implement FAR with seven pretrained visual encoders and evaluate it on LIBERO, RoboTwin 2.0, and real-world conveyor grasping tasks. Our best configurations achieve 98.50% success on LIBERO and 93.00% on RoboTwin 2.0, comparable to leading WAMs. On real-world conveyor grasping tasks, FAR achieves 60% success at 6.0 cm/s, compared with 0% for FastWAM and $\u03c0_{0.5}$. Thanks to FAR's algorithmic simplicity and hardware acceleration, our fastest configurations achieve median H100 latencies of 5.70 ms on LIBERO and 5.72 ms on RoboTwin 2.0 (I/O excluded). To our knowledge, in this setting, FAR is one of the simplest and fastest (when hardware accelerated) WAM recipes to date, with highly competitive performance. Project page: https://haodong2000.github.io/FAR/",
-      "url": "https://arxiv.org/abs/2612.07966v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.07966v1",
-      "published": "2026-12-04T18:55:57Z",
-      "updated": "2026-12-04T18:55:57Z",
+      "abstract": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A teacher uses privileged lookahead to compare short continuations of competing actions; a student learns these preferences from the current observation and interaction history alone. Across three web benchmarks, ADM-based decisions improve mean task success by over $5\\%$ with local browsers and $7.2%\\%$ under stealth browsers, including about $10%\\%$ on WebVoyager. Qwen3.5-9B SFT with ADM reaches $60.1%\\%$ success on OSWorld-Verified. A compact 4M-parameter head matches the 4B decoder's web success with about $40%\\%$ fewer system FLOPs. Reusing the preferences for actor learning improves success by $5.7%\\%$ through offline preference training and by up to $8\\%$ over outcome-only baselines in online RL on Online-Mind2Web.",
+      "url": "https://arxiv.org/abs/2612.11711v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11711v1",
+      "published": "2026-12-07T18:59:22Z",
+      "updated": "2026-12-07T18:59:22Z",
       "categories": [
-        "cs.RO",
-        "cs.CV"
+        "cs.AI"
       ],
-      "primary_category": "cs.RO"
+      "primary_category": "cs.AI"
     },
     {
-      "id": "2612.07950v1",
-      "title": "Manifold-Weighted Neural Networks",
+      "id": "2612.11710v1",
+      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
       "authors": [
-        "Junyu Ren",
-        "Lek-Heng Lim"
+        "Shantanu Jaiswal",
+        "Mihir Prabhudesai",
+        "Nikash Bhardwaj",
+        "Zheyang Qin",
+        "Amir Zadeh",
+        "Chuan Li",
+        "Katerina Fragkiadaki",
+        "Deepak Pathak"
       ],
-      "abstract": "We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group actions and are embedded in an ambient space of matrices. We present a catalog of such manifolds, one that includes many well-known manifolds in geometry and physics, and that is complete in a qualified sense, namely, if one desires closed-form expressions for Riemannian optimization. Our manifolds are embedded as smooth submanifolds of $\\mathbb{R}^{d \\times k}$, and equipped with a Lie group action that leads to closed-form expressions in terms of standard matrix functions and matrix decompositions. We emphasize that only such matrix submanifolds, but not matrix quotient manifolds, may serve as weight space for a neural network. Our centerpiece is a universal approximation theorem: For any manifold $\\mathcal{M}$ in our catalog, real-valued $\\mathcal{M}$-weighted ReLU networks with residual connections are $L^p(K)$-universal for every compact $K$ and every $p\\in [1,\\infty)$. To prove this, we introduce two sufficient conditions corresponding to distinct approximation constructions; universality follows from verifying one or the other for each $\\mathcal{M}$ in our catalog. We also show that residual connections are generally indispensable for universality, i.e., manifold-weighted ResNets are generally universal, but manifold-weighted MLPs are generally not.",
-      "url": "https://arxiv.org/abs/2612.07950v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.07950v1",
-      "published": "2026-12-04T18:44:29Z",
-      "updated": "2026-12-04T18:44:29Z",
-      "categories": [
-        "cs.LG",
-        "cs.NE"
-      ],
-      "primary_category": "cs.LG"
-    },
-    {
-      "id": "2612.07945v1",
-      "title": "CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights",
-      "authors": [
-        "Heyuan Li",
-        "Xiaoning Huang",
-        "Shujian Yu",
-        "Fan Yang",
-        "Xiao Cao",
-        "Haolin Liu",
-        "Chunchao Guo",
-        "Yuda Qiu",
-        "Xiaoguang Han"
-      ],
-      "abstract": "Heat Kernel Textures (HKTex) represents mesh appearance directly on the surface using learnable anisotropic heat kernels, avoiding UV seams and parameterization distortion. However, their approximately elliptical footprints and gradually decaying responses leak color across sharp boundaries, resulting in blur and artifacts. HKTex uses signed color residuals to compensate for this leakage, but doing so can trigger chains of compensatory updates among overlapping kernels, propagating errors into surrounding regions; clamping out-of-range RGB values further blocks gradients. We introduce CutTex, which learns a cut line for each kernel to cut away unwanted color influence and capture sharp transitions in text, barcodes, and high-contrast graphics. Instead of signed color residuals, CutTex blends directly learned RGB colors in [0,1]. To retain flexible control over this blend, we introduce learnable virtual heights: higher kernels suppress lower kernels' color contributions, providing layer-like control without changing geometry. We adapt HKTex's optimization to the augmented kernels and store cut parameters only for kernels that use them, limiting storage overhead. Experiments demonstrate improved reconstruction quality on both objects with sharp texture boundaries and general textured objects. Our code is publicly available at https://github.com/lhyfst/CutTex.",
-      "url": "https://arxiv.org/abs/2612.07945v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.07945v1",
-      "published": "2026-12-04T18:41:29Z",
-      "updated": "2026-12-04T18:41:29Z",
+      "abstract": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including sampler-depth scaling, breadth-oriented parallel sampling, step-by-step construction, iterative refinement, and hybrid breadth-depth policies for compositional text-to-image generation. Our results show that the preferred strategy depends on prompt complexity and cost assumptions: parallel sampling remains competitive for simpler prompts and high-throughput settings, while iterative refinement becomes increasingly useful as prompts require more object, spatial, numeric, and relational bindings. Surprisingly, step-by-step generation does not consistently inherit the benefits of step-by-step reasoning in language models, since early visual decisions about field of view, layout, scale, and resolution can constrain later edits. Across fixed budgets, our proposed hybrid policies often provide the strongest accuracy-cost tradeoff through combinations of exploration, construction, and refinement. With only an 8-step Qwen-Image-2.1-Turbo and Inkling 2 Mini, our best hybrid policy beats GPT-Image-2.6 (flare) in prompt adherence on GenEval2 and T2I-CoReBench, and matches Nano Banana 2 and Pro on the latter, at lower cost per prompt. Finally, we show that refinement-based scaling is bottlenecked by verifier and editor reliability, and that adaptive routing can recover much of the benefit of fixed hybrid policies at lower average cost in a proof-of-concept study on Qwen-Image. Together, our findings provide practical guidance for scaling test-time compute in visual generative models.",
+      "url": "https://arxiv.org/abs/2612.11710v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11710v1",
+      "published": "2026-12-07T18:59:22Z",
+      "updated": "2026-12-07T18:59:22Z",
       "categories": [
         "cs.CV",
-        "cs.GR"
+        "cs.AI",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "primary_category": "cs.CV"
+    },
+    {
+      "id": "2612.11709v1",
+      "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
+      "authors": [
+        "Shihao Wang",
+        "Zhiyuan Qi",
+        "Xinyu Wei",
+        "Yanjun Guo",
+        "Pengfei Wang",
+        "Xuyang Liu",
+        "Zhiding Yu",
+        "Lei Zhang"
+      ],
+      "abstract": "Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category names, points, boxes) to identify targets. Natural requests, by contrast, often specify targets implicitly: they describe objects by appearance and spatial relations, indicate them through intent, or compose multiple constraints that current detectors struggle to handle. To fill this gap, we present WorldGround3D, an any-prompt monocular 3D grounding system in-the-wild: given an image and a free-form language query, we identify all intended objects and predict their metric 3D boxes. To this end, we develop WorldGround3D-Engine to convert 3D detection annotations into referring and reasoning queries with verified target sets, constructing WorldGround3D-1M (over 1M training queries) and WorldGround3D-Bench, a 17K-query human-reviewed benchmark spanning appearance, spatial referring, intent, and compositional reasoning. Finally, we train WorldGround3D, a VLM-based model that interprets visual and language prompts and decodes the complete target set in parallel. WorldGround3D achieves leading results on WorldGround3D-Bench, outperforming the strongest baseline by 11.0 ODS. Notably, it also generalizes to conventional 3D detection: WorldGround3D remains on par with the state-of-the-art WildDet3D on Omni3D, while surpassing it on WildDet3D-Bench and in zero-shot transfer to unseen Argoverse 2 and ScanNet.",
+      "url": "https://arxiv.org/abs/2612.11709v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11709v1",
+      "published": "2026-12-07T18:59:18Z",
+      "updated": "2026-12-07T18:59:18Z",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "primary_category": "cs.CV"
+    },
+    {
+      "id": "2612.11706v1",
+      "title": "Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation",
+      "authors": [
+        "Zixiang Zhao",
+        "Yanfei Gong",
+        "Hyojun Go",
+        "Ping Liu",
+        "Konrad Schindler"
+      ],
+      "abstract": "Generating visually appealing videos with plausible physical dynamics requires aligning distinct objectives under a limited inference budget. For conventional Best-of-N selection, one must fully generate every candidate, while reward guidance on decoded videos incurs repeated reconstruction and differentiation costs. We propose PALA (Physics-first, Aesthetics-Later Alignment), a framework that reallocates inference compute across denoising stages to efficiently align physical plausibility and visual quality. Motivated by the observation that, during denoising, structure and motion emerge before detailed appearance, PALA separates physics-based selection from aesthetic refinement. Many independent trajectories are explored but ranked and pruned early with the help of a learned surrogate function for a physics reward, derived from a latent world model. Pruning avoids completing implausible candidates, thus enabling a larger initial candidate pool under the same inference budget. PALA then applies late denoising steps with aesthetic gradients only to the best candidate trajectory, limiting interference with structure and motion. Both stages adapt reward stitching to score noisy video latents directly and avoid intermediate video decoding, while keeping the generator parameters fixed. Experiments with Wan2.2 and Cosmos3-Nano demonstrate that PALA improves both physical plausibility and aesthetic quality, while at the same time reducing inference cost. Systematic analyses further support PALA's staged alignment strategy across denoising stages.",
+      "url": "https://arxiv.org/abs/2612.11706v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11706v1",
+      "published": "2026-12-07T18:58:55Z",
+      "updated": "2026-12-07T18:58:55Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "primary_category": "cs.CV"
+    },
+    {
+      "id": "2612.11704v1",
+      "title": "Data-Aware Inductive Miner (Extended Version)",
+      "authors": [
+        "Margarida Ferreira",
+        "In\u00eas Lynce",
+        "Ruben Martins",
+        "Alessandro Gianola"
+      ],
+      "abstract": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task in this setting is process discovery, which aims at automatically synthesizing symbolic process models from execution traces. Algorithms used in practice reconstruct control flow accurately but either ignore the data or fit data conditions to a control-flow structure fixed beforehand, so the data never influences which structure is discovered. We extend the Inductive Miner to discover Data Petri Nets (DPNs) from event logs that record data. We introduce data-aware process trees, which add two kinds of guards to process trees: execution guards, describing how each activity computes the values it writes from the values it reads, and control-flow guards, stating when each branch of a choice or loop is taken. The Data-Aware Inductive Miner (DAIM) requires every branch of a choice or loop cut to have a synthesized guard over the recorded data that clears an accuracy threshold, so the data can reject a decomposition that the activity ordering supports. A portfolio of SMT-based syntax-guided synthesis and decision-tree learning synthesizes the guards from examples, and DAIM records each guard's accuracy on the log. On three real-world logs, the best DAIM configuration per log matches or exceeds the fitness of expert-built DPNs, and its guards reduce decision ambiguity by 20% on average. On a log of road traffic fines, DAIM rejects a choice that would let cases bypass the penalty decision, so its guard on adding a penalty applies to every case, whereas fitting guards after discovery keeps the choice and lets cases bypass the guard.",
+      "url": "https://arxiv.org/abs/2612.11704v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11704v1",
+      "published": "2026-12-07T18:58:19Z",
+      "updated": "2026-12-07T18:58:19Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI"
+    },
+    {
+      "id": "2612.11702v1",
+      "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+      "authors": [
+        "Chaofan Luo",
+        "Zihao Yang",
+        "Wangbo Yu",
+        "Wenbo Hu",
+        "Xiao-Lei Li",
+        "Yiran Wang",
+        "Zhihang Zhong",
+        "Shaofeng Zhang",
+        "Ying Shan",
+        "Yanyong Zhang"
+      ],
+      "abstract": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm requires models to handle diverse proxy types and varying levels of detail while maintaining consistent appearance across long trajectories and repeated visits. However, existing datasets are limited in scale and cover a narrow range of proxy fidelities and modalities, with short trajectories that lack sufficient loop closures for learning long-term consistency. To address these limitations, we introduce WorldRender, a comprehensive dataset for proxy-conditioned world modeling. It pairs RGB videos with colored and white-box proxies at three levels of detail, covering diverse local revisits and long traversals in both first- and third-person views. Each sequence also includes aligned ground-truth depth, normals, optical flow, and material buffers. To improve long-horizon consistency, we also develop a geometry-guided memory mechanism that retrieves complementary historical views as references for subsequent generation. Trained on WorldRender, the resulting model produces high-quality videos and surpasses state-of-the-art closed-source models in revisit consistency. Finally, we introduce a benchmark to evaluate appearance memory across scenes and revisit intervals, enabling systematic comparisons of how well models retain generated content under proxy control.",
+      "url": "https://arxiv.org/abs/2612.11702v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11702v1",
+      "published": "2026-12-07T18:57:21Z",
+      "updated": "2026-12-07T18:57:21Z",
+      "categories": [
+        "cs.CV"
       ],
       "primary_category": "cs.CV"
     }
