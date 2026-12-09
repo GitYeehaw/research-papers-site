@@ -2,144 +2,184 @@
   "category": "robotics",
   "name": "Robotics Research",
   "description": "Robotics \u2014 Motion Planning, Control Systems, Human-Robot Interaction, Autonomous Systems",
-  "scraped_at": "2026-12-08T20:13:36.740341+00:00",
+  "scraped_at": "2026-12-09T23:18:55.626427+00:00",
   "paper_count": 10,
   "papers": [
     {
-      "id": "2612.11710v1",
-      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+      "id": "2612.13645v1",
+      "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
       "authors": [
-        "Shantanu Jaiswal",
-        "Mihir Prabhudesai",
-        "Nikash Bhardwaj",
-        "Zheyang Qin",
-        "Amir Zadeh",
-        "Chuan Li",
-        "Katerina Fragkiadaki",
-        "Deepak Pathak"
+        "Sweta Jena",
+        "Shruthi Muthukumar",
+        "Adithya Casichetty Addepalli",
+        "Likhit Bhogadi",
+        "Ronit Jalihal",
+        "Hemang Jain",
+        "Ponnurangam Kumaraguru"
       ],
-      "abstract": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including sampler-depth scaling, breadth-oriented parallel sampling, step-by-step construction, iterative refinement, and hybrid breadth-depth policies for compositional text-to-image generation. Our results show that the preferred strategy depends on prompt complexity and cost assumptions: parallel sampling remains competitive for simpler prompts and high-throughput settings, while iterative refinement becomes increasingly useful as prompts require more object, spatial, numeric, and relational bindings. Surprisingly, step-by-step generation does not consistently inherit the benefits of step-by-step reasoning in language models, since early visual decisions about field of view, layout, scale, and resolution can constrain later edits. Across fixed budgets, our proposed hybrid policies often provide the strongest accuracy-cost tradeoff through combinations of exploration, construction, and refinement. With only an 8-step Qwen-Image-2.1-Turbo and Inkling 2 Mini, our best hybrid policy beats GPT-Image-2.6 (flare) in prompt adherence on GenEval2 and T2I-CoReBench, and matches Nano Banana 2 and Pro on the latter, at lower cost per prompt. Finally, we show that refinement-based scaling is bottlenecked by verifier and editor reliability, and that adaptive routing can recover much of the benefit of fixed hybrid policies at lower average cost in a proof-of-concept study on Qwen-Image. Together, our findings provide practical guidance for scaling test-time compute in visual generative models.",
-      "url": "https://arxiv.org/abs/2612.11710v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.11710v1",
-      "published": "2026-12-07T18:59:22Z",
-      "updated": "2026-12-07T18:59:22Z",
+      "abstract": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods. We address both challenges via inference-time steering. We apply a Sparse Autoencoder (SAE) based steering method that operates directly on weight vectors rather than activations, disentangling polysemantic features to precisely amplify target concepts without additional training data. Using OpenVLA-Libero10 on long-horizon tasks, we first benchmark prompt based and prior weight space steering baselines. Our proposed SAE based steering reduces execution time by 0.5-1.42 seconds and improves task success at certain steering strengths on LIBERO-10 for the concept \"fast\". Our work establishes the effectiveness of SAE-based weight-space steering framework for VLA models and surfaces fundamental asymmetries in concept controllability, offering key insights for safe, interpretable robot deployment. Code: https://github.com/sweta-98/RSAI_VLA_interp",
+      "url": "https://arxiv.org/abs/2612.13645v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13645v1",
+      "published": "2026-12-08T18:28:55Z",
+      "updated": "2026-12-08T18:28:55Z",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "primary_category": "cs.AI"
+    },
+    {
+      "id": "2612.13621v1",
+      "title": "SimNet++: From Real Captures to Physically Interactive Worlds",
+      "authors": [
+        "Quan Meng",
+        "Snehal Jauhri",
+        "Angela Dai"
+      ],
+      "abstract": "Real scenes capture how people use space through small objects, movable parts, and cluttered arrangements shaped by their interactions. Reconstructing these scenes requires recovering the detailed geometry as well as physical structure reflecting these complex arrangements in these real observations. We introduce SimNet++, a dataset reconstructed from all 1006 ScanNet++ scenes as physically interactive twins, with instance, part, articulation, material, and physical property annotations. From a multi-view image capture of a scene, we reconstruct it as an editable, part-based scene program. The scene programs are constructed by multimodal LLM agents orchestrated to create reusable part-based object programs specifying objects, parts, joints, and physical properties. To achieve accurate alignment to the real observations, we introduce a part-aware geometric alignment to fit rigid alignment, joint states, and local nonrigid corrections. To produce physically interactive reconstructions, we use observation-grounded physical refinement, combining visual, geometric, and physical checks to guide reconstruction at both object and scene levels, addressing penetration, instability, and articulation motion.",
+      "url": "https://arxiv.org/abs/2612.13621v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13621v1",
+      "published": "2026-12-08T18:09:38Z",
+      "updated": "2026-12-08T18:09:38Z",
       "categories": [
         "cs.CV",
-        "cs.AI",
+        "cs.GR",
         "cs.LG",
         "cs.RO"
       ],
       "primary_category": "cs.CV"
     },
     {
-      "id": "2612.11709v1",
-      "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
+      "id": "2612.13616v1",
+      "title": "A Taxonomy of Remote Support Functions for Passenger Road Vehicle Fleets",
       "authors": [
-        "Shihao Wang",
-        "Zhiyuan Qi",
-        "Xinyu Wei",
-        "Yanjun Guo",
-        "Pengfei Wang",
-        "Xuyang Liu",
-        "Zhiding Yu",
-        "Lei Zhang"
+        "Trusna Meher",
+        "Soyeon Kim",
+        "Mariat James Elizebeth",
+        "Siddartha Khastgir",
+        "Paul Jennings"
       ],
-      "abstract": "Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category names, points, boxes) to identify targets. Natural requests, by contrast, often specify targets implicitly: they describe objects by appearance and spatial relations, indicate them through intent, or compose multiple constraints that current detectors struggle to handle. To fill this gap, we present WorldGround3D, an any-prompt monocular 3D grounding system in-the-wild: given an image and a free-form language query, we identify all intended objects and predict their metric 3D boxes. To this end, we develop WorldGround3D-Engine to convert 3D detection annotations into referring and reasoning queries with verified target sets, constructing WorldGround3D-1M (over 1M training queries) and WorldGround3D-Bench, a 17K-query human-reviewed benchmark spanning appearance, spatial referring, intent, and compositional reasoning. Finally, we train WorldGround3D, a VLM-based model that interprets visual and language prompts and decodes the complete target set in parallel. WorldGround3D achieves leading results on WorldGround3D-Bench, outperforming the strongest baseline by 11.0 ODS. Notably, it also generalizes to conventional 3D detection: WorldGround3D remains on par with the state-of-the-art WildDet3D on Omni3D, while surpassing it on WildDet3D-Bench and in zero-shot transfer to unseen Argoverse 2 and ScanNet.",
-      "url": "https://arxiv.org/abs/2612.11709v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.11709v1",
-      "published": "2026-12-07T18:59:18Z",
-      "updated": "2026-12-07T18:59:18Z",
+      "abstract": "Remote humans in passenger-vehicle fleets perform safety-relevant functions that standards and regulations name and bound inconsistently. This paper derives a taxonomy of remote support functions by asking three questions of each documented situation in which a remote human is engaged: what the remote agent does, upon whom or what the behaviour acts, and by what means it reaches them. The questions are applied to an inventory of 38 such situations, of which 37 fall within the declared scope (human agents supporting a commercial passenger-fleet operation as it runs, through remote perception). The resulting taxonomy comprises i) five classes of remote support function (monitoring, advisory, coordination, fleet management and remote driving), ii) sub-classes within each class, formed by a stated principle, iii) seven boundary rules that decide which of two neighbouring classes a case belongs to, iv) an eleven-relation interaction layer recording how work passes between classes, and v) for each class, a name for the work and a name for the agent who performs it, assigned under naming rules declared in advance. Explicit distinctness, falsification, and scoping rules make the classification auditable and extensible. Illustrative applications show how qualifications, training, records and empirical reporting could be specified for each function.",
+      "url": "https://arxiv.org/abs/2612.13616v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13616v1",
+      "published": "2026-12-08T18:08:13Z",
+      "updated": "2026-12-08T18:08:13Z",
+      "categories": [
+        "cs.HC",
+        "cs.CY",
+        "cs.RO"
+      ],
+      "primary_category": "cs.HC"
+    },
+    {
+      "id": "2612.13613v1",
+      "title": "VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms",
+      "authors": [
+        "Chen Wu",
+        "Amirhossein Nourian",
+        "Yubai Wei",
+        "Hashem Haghbayan"
+      ],
+      "abstract": "Vision-Language-Action (VLA) models provide a unified interface for translating visual observations and natural-language instructions into robot manipulation. However, deploying VLA models on resource-constrained embedded platforms introduces computational and timing constraints that can affect closed-loop task performance. Evaluating inference efficiency alone is therefore insufficient to characterize their behavior during robotic execution. We propose VLA-HIL, a closed-loop Hardware-in-the-Loop (HIL) framework that integrates physical embedded computing hardware with physics-based robotic simulation. The framework enables joint evaluation of inference latency, energy consumption, task success, motion smoothness, and collision occurrence under realistic hardware constraints. We implement VLA-HIL using NVIDIA Isaac Sim and evaluate SmolVLA on grasping and pushing tasks with an NVIDIA Jetson Orin NX, including different CPU-GPU frequency configurations and a high-performance hardware baseline. Experimental results demonstrate the importance of jointly evaluating computational efficiency, hardware constraints, and robotic task outcomes when deploying VLA policies on embedded platforms. The source code is available at https://anonymous.4open.science/r/VLA_HIL-4886/",
+      "url": "https://arxiv.org/abs/2612.13613v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13613v1",
+      "published": "2026-12-08T18:04:42Z",
+      "updated": "2026-12-08T18:04:42Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "primary_category": "cs.RO"
+    },
+    {
+      "id": "2612.13611v1",
+      "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
+      "authors": [
+        "Zijing Hu",
+        "Fengda Zhang",
+        "Kesen Zhao",
+        "Jiachun Pan",
+        "Mingze Zhou",
+        "Weijia Wu",
+        "Kun Kuang"
+      ],
+      "abstract": "Recent robot foundation models use high-level policies to decompose complex tasks into executable subtasks, reducing the reasoning burden on low-level vision-language-action (VLA) policies. However, most existing robot datasets provide only episode-level instructions, lacking the temporally aligned subtask annotations needed to supervise high-level planning and subtask-conditioned action generation. Existing approaches based on vision-language models (VLMs) can overlook key events in robot videos, limiting the accuracy of subtask annotations. To address this issue, we propose Visual Action-Grounded subtask Annotation (VAGA). Our key insight is that visual observations around changes in the motion patterns of individual robot body parts provide key evidence of task progress. VAGA detects visual signal changes to localize action event boundaries, then uses visual evidence from boundary frames to guide a VLM in aggregating action events into subtasks. Experiments on our human-annotated VAGA-Bench and downstream robot learning tasks demonstrate improved temporal annotation quality and effective supervision for high-level policies, VLA models, and world models. The project page of this work is available at https://hu-zijing.github.io/VAGA/",
+      "url": "https://arxiv.org/abs/2612.13611v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13611v1",
+      "published": "2026-12-08T18:02:58Z",
+      "updated": "2026-12-08T18:02:58Z",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "primary_category": "cs.RO"
+    },
+    {
+      "id": "2612.13598v1",
+      "title": "A Temporal Geometric-Information Coordination Framework for Smile Authenticity Recognition: Toward Socially Aware Robotics",
+      "authors": [
+        "Seyed Ali Eshtehardian",
+        "Jason Moore",
+        "Christoph Adami"
+      ],
+      "abstract": "Distinguishing genuine from posed smiles is a challenging aspect of facial behavior recognition in socially aware robotics. We propose Temporal Geometric Information Coordination (T-GIC), a compact feature extraction framework that augments conventional facial geometry with signed, symmetric short-lag correlations between eyebrow and cheek trajectories. On PEDFE, T-GIC improves mean ROC-AUC from 0.7905 to 0.8109 under repeated nested subject-disjoint cross-validation, adding only 12 coordination features. Lag-specific ablations, adapted facial-dynamics baselines, temporal surrogate controls, and subject-level robustness analyses provide evidence of its complementary discriminative value on PEDFE. Supplementary feature-level investigations on KDEF-dyn, DISFA, and DISFA+ characterize cross-region temporal dependencies across different facial-expression conditions. These findings highlight the potential of compact, interpretable temporal representations for smile authenticity recognition in socially aware robotic systems.",
+      "url": "https://arxiv.org/abs/2612.13598v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13598v1",
+      "published": "2026-12-08T17:58:01Z",
+      "updated": "2026-12-08T17:58:01Z",
       "categories": [
         "cs.CV",
+        "cs.LG",
         "cs.RO"
       ],
       "primary_category": "cs.CV"
     },
     {
-      "id": "2612.11705v1",
-      "title": "ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model",
+      "id": "2612.13580v1",
+      "title": "FlashRUA: Fast and Safe Robot-Use Agents via Action--Stop Decoupling",
       "authors": [
-        "Lifang Liang",
-        "Leiyao Cui",
-        "Lecheng Ruan",
-        "Zihang Zhao"
+        "Lin Yao"
       ],
-      "abstract": "Learning from human demonstrations is a promising approach to acquiring dexterous robotic skills. However, conventional model-free approaches implicitly encode physical interaction knowledge within policy parameters, limiting its reuse for subsequent skill acquisition. Our key insight is that diverse demonstrations share underlying hand-object contact dynamics that can be leveraged to amortize skill learning. Motivated by this insight, we propose ContactForge, a framework that enables knowledge sharing across demonstration-specific policies through a shared contact-centric differentiable world model. By explicitly forecasting contact evolution, the world model captures reusable hand-object dynamics from interactions collected across policies. Each policy, in turn, is independently optimized by backpropagating through imagined trajectories in the shared model, thereby benefiting from experience acquired by other policies. This design decouples reusable physical knowledge from demonstration-specific control strategies, facilitating subsequent skill acquisition. Experiments on 100 pick-and-place and 60 in-hand rotation trajectories demonstrate that ContactForge reduces the computational cost of dexterous skill acquisition, with more pronounced benefits in complex, contact-rich manipulation tasks. Furthermore, reusing learned contact dynamics substantially accelerates policy learning for unseen demonstrations compared to training from scratch. These results highlight shared contact dynamics as a promising foundation for scalable human-to-robot dexterous skill transfer.",
-      "url": "https://arxiv.org/abs/2612.11705v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.11705v1",
-      "published": "2026-12-07T18:58:35Z",
-      "updated": "2026-12-07T18:58:35Z",
+      "abstract": "Robot-Use Agents (RUAs) enable coding Large Language Models (LLMs) to control robots without end-to-end Vision-Language-Action (VLA) or World-Action Model (WAM) training, yet face a horizon-latency dilemma: generating fresh control code at every short step is prohibitively slow, whereas packing many steps into one script risks blind overruns when execution deviates midway. We introduce FlashRUA, a three-role asynchronous Function-Call architecture that decouples motion execution from visual stopping. While the robot glides along a minimal 3-10 line micro-action, a fast binary Quick Spotter monitors the live RGB stream solely to issue a 1-token stop() interruption. Externalizing termination keeps micro-actions compact and reusable: the Slow Planner selects existing primitives from a dynamically grown harness toolset, invoking code generation with Abstract Syntax Tree (AST) Parameter Lifting only when no candidate matches. On all 10 libero_spatial tasks under strictly non-privileged RGB and proprioception using the retained three-primitive library built from an empty vocabulary, FlashRUA with a local RoboBrain2.0-7B Spotter achieves 60.0% (6/10) success (3.0x Step-Wise RUA) at 3.15x lower wall time (427.0 s vs. 1343.6 s) and zero logged monitor errors.",
+      "url": "https://arxiv.org/abs/2612.13580v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13580v1",
+      "published": "2026-12-08T17:41:43Z",
+      "updated": "2026-12-08T17:41:43Z",
       "categories": [
         "cs.RO"
       ],
       "primary_category": "cs.RO"
     },
     {
-      "id": "2612.11683v1",
-      "title": "STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory",
+      "id": "2612.13548v1",
+      "title": "Is the Source Code There, and Does It Run? Availability and Reproducibility in Robotics",
       "authors": [
-        "Guangdao Zhu",
-        "Xu Chen",
-        "Shuhong Hou",
-        "Weili Guan",
-        "Bin Chen",
-        "Yaowei Wang",
-        "Xiang Deng"
+        "Enric Cervera"
       ],
-      "abstract": "Despite rapid progress in indoor vision-and-language navigation (VLN), its aerial counterpart remains more challenging and underexplored. Unmanned aerial vehicles (UAVs) must interpret free-form instructions and traverse kilometer-scale outdoor environments. Existing UAV-VLN methods often fail to fully exploit contextual signals across modality, time, and prior experience. This limitation manifests in three aspects: predominant reliance on RGB-only inputs, discrete-frame inputs unable to capture temporal dynamics, and lack of episodic memory. To this end, we propose STEMFly, a unified framework grounded in Sensor signals, Temporal diversity, and Episodic Memory. Our framework remedies the above shortcomings with tailored designs. We first incorporate multimodal sensor cues and embed them into semantically grounded language representations to break the reliance on pure RGB inputs. We then select informative observations based on visual diversity to construct temporally enriched sequences and capture underlying temporal dynamics. Finally, we introduce episodic memory retrieval to verify navigation results and produce more reliable termination judgments. Beyond methodological advances, we address systematic annotation inconsistencies in the OpenUAV benchmark and release an updated evaluation protocol. Evaluated on the original OpenUAV benchmark, our approach surpasses the prior state-of-the-art TravelUAV, yielding absolute gains of 7.89% in Success Rate (SR) and 6.32% in Success Weighted by Path Length (SPL), alongside a navigation error reduction of 9.25 meters on the full Test Unseen Object split. Consistent performance improvements are further validated on our rectified benchmark. These results highlight that holistic contextual grounding integrating multimodal sensing, temporal modeling, and episodic memory is essential for advancing UAV-VLN performance.",
-      "url": "https://arxiv.org/abs/2612.11683v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.11683v1",
-      "published": "2026-12-07T18:52:54Z",
-      "updated": "2026-12-07T18:52:54Z",
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO"
-    },
-    {
-      "id": "2612.11668v1",
-      "title": "Can Today's Communication Technologies Support Tomorrow's Connected and Automated Vehicles?",
-      "authors": [
-        "Yuankai He",
-        "Zixuan Wang",
-        "Arpan Bhattacharjee",
-        "Humberto La Roche",
-        "Weisong Shi"
-      ],
-      "abstract": "Intelligent transportation system (ITS) and connected vehicle (CV) applications exchange compact SAE J2735 messages as independent updates. Connected and automated vehicle (CAV) applications also use correlated operations that generate bursts or streams in either direction. Studies of individual applications leave a broader question. Can today's communication technologies support tomorrow's connected and automated vehicles? We investigate this question with controlled real-vehicle measurements in two deployments. One uses commercial LTE C-V2X direct communication over PC5. The other uses private 5G NR communication over Uu. The Intersection Programming Interface (IPI) supports independent J2735 messages and lets developers reuse operation handling across both paths. Endpoint clock drift led us to measure round-trip time (RTT) on the sender's clock. We report completion within selected RTT thresholds over all issued cycles and receiver-validated directional goodput. We vary serialized frame size on PC5 and application-object size on Uu. The experiments also vary direction, radio conditions, adapter, time-division duplex (TDD) configuration, traffic load, and endpoint interruption. Three insights follow. First, the measured PC5 path supports compact J2735 messages within a limited payload and coverage envelope. Second, object size, direction, radio conditions, and network load affect whether CAV communication meets its time budget. Third, future radios and networks must support bursts and streams in both directions within application deadlines. In the measured 5G path, the configuration with more nominal uplink allocation had higher RTTs for large uploads and lower sustained goodput in both directions. Continuing uploads also reduced timely completion of short exchanges.",
-      "url": "https://arxiv.org/abs/2612.11668v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.11668v1",
-      "published": "2026-12-07T18:48:08Z",
-      "updated": "2026-12-07T18:48:08Z",
+      "abstract": "Robotics papers increasingly say that their source code is available, but how many actually point to it, what that code needs in order to run, and whether it still runs, have not been measured at the scale of a whole field. We screened the IEEE Xplore records of all 44,478 papers published in the two flagship robotics conferences, ICRA and IROS, and three IEEE journals, RA-L, T-RO and the Robotics & Automation Magazine, from 2015 to 2026. A keyword pipeline with hand review of every borderline case found 3,471 papers (7.8%) whose abstract says code is, or will be, available. The share grew from about 1% in 2015 to about 20% of ICRA and IROS papers in 2025, while the journals stayed far lower. Looking for each repository in the abstract, on the project website, in the paper's PDF or its arXiv version, and by searching GitHub, we found a link for 92% of the 2,993 papers that say their code is available now, 84% from the authors themselves. We cloned the repositories and inspected them: about one in ten gives Docker instructions, 14-32% require ROS depending on the venue, and ROS 2 reaches half of the ROS repositories only in 2025. Of the code promised for the future, 22% of the repositories that exist still hold no code. Finally, we rebuilt the code of 395 papers without deep-learning training in Docker and ran a headless demo: 188 (48%) ran with the expected output and 154 (39%) built but could be verified only in part, and almost nine in ten of those that built needed at least one fix. All data, scripts, copies of the repositories and replication logs are public.",
+      "url": "https://arxiv.org/abs/2612.13548v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13548v1",
+      "published": "2026-12-08T17:22:57Z",
+      "updated": "2026-12-08T17:22:57Z",
       "categories": [
         "cs.RO",
-        "cs.ET",
-        "cs.NI"
+        "cs.SE"
       ],
       "primary_category": "cs.RO"
     },
     {
-      "id": "2612.11656v1",
-      "title": "UniWAVE: Unifying World as Video for Embodied Intelligence",
+      "id": "2612.13533v1",
+      "title": "AERIS-SLAM: Active-Emitter Robust Infrared Structural SLAM for Extreme Low-Light Scenes",
       "authors": [
-        "Yikun Miao",
-        "Hongrui Yin",
-        "Zhiming Liu",
-        "Teng Xi",
-        "Xiaoyi Pang",
-        "Quanxin Shou",
-        "Ziyu Wang",
-        "Bohai Gu",
-        "Haodong Wang",
-        "Guoxin Zhang",
-        "Pengfei Wan",
-        "Song Guo"
+        "Nathan Shankar",
+        "Hujun Yin",
+        "Pawel Ladosz"
       ],
-      "abstract": "World Action Models (WAMs) have emerged as a promising paradigm for embodied intelligence by leveraging video models to capture physical dynamics and guide robot behavior. However, the representation gap between video and robot actions often requires additional inverse dynamics models (IDMs) or action experts to translate generated videos into executable actions, leaving visual prediction and robot control loosely coupled. Recent approaches seek to bridge this gap by rendering actions directly in pixel space, enabling a shared representation for video generation and robot control. However, these methods typically rely on camera-dependent, multi-view generation capabilities acquired through specialized pretraining to recover 3D actions, limiting their generality across different robotic settings. Moreover, the high computational cost of multi-view video generation introduces substantial inference latency, making these methods impractical for closed-loop control. In this paper, we present UniWAVE (Unifying World As Video for Embodied Intelligence), a general, video-only framework for efficient and accurate closed-loop robot control. Specifically, we propose a robot-centric, compact, and camera-decoupled action video representation that enables direct action prediction through video models without imposing specific requirements on observation or action configurations. Other input modalities, such as point maps, can also be directly incorporated into our framework in video form. UniWAVE also supports policy generation, action-conditioned world modeling, and inverse dynamics modeling within a unified architecture, significantly outperforming respective baselines.",
-      "url": "https://arxiv.org/abs/2612.11656v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.11656v1",
-      "published": "2026-12-07T18:44:17Z",
-      "updated": "2026-12-07T18:44:17Z",
+      "abstract": "Active infrared (IR) stereo cameras provide intensity and depth even when lights are absent, making them an alternative for robots in low-light and unlit environments. Their projector, however, also projects a dense dot pattern onto every IR frame. Because a dot's image position follows the depth of the surface it lands on rather than camera motion, a feature tracker that locks onto the pattern can report almost no movement while the camera travels several metres. We present AERIS-SLAM, a sparse IR-depth SLAM system that removes projector responses with morphological opening and tracks scene boundaries instead. On six Vicon referenced indoor recordings, unmodified ORB-SLAM3 stays initialised on raw IR yet fails to detect any motion over 7.9 to 26.4m paths, while AERIS-SLAM tracks every frame with minimal absolute trajectory error. Component tests show that suppressing the pattern alone is not enough, and that the correlated residual and directional weighting are what make tracking reliable.",
+      "url": "https://arxiv.org/abs/2612.13533v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13533v1",
+      "published": "2026-12-08T17:13:28Z",
+      "updated": "2026-12-08T17:13:28Z",
       "categories": [
         "cs.RO",
         "cs.CV"
@@ -147,97 +187,29 @@
       "primary_category": "cs.RO"
     },
     {
-      "id": "2612.11650v1",
-      "title": "From Words to Rows: Prompt-Conditioned Real-Time Semantic Mapping for Agricultural Robots",
+      "id": "2612.13532v1",
+      "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
       "authors": [
-        "Travimadox Webb",
-        "Paul Amayo",
-        "Talifhani Nemaangani"
+        "Moyang Liu",
+        "Chen Gao",
+        "Yuhang Zheng",
+        "Yujie Zang",
+        "Qingda Hu",
+        "Yupeng Zheng",
+        "Yizhou Hong",
+        "Zhiwei Yang",
+        "Shuicheng Yan",
+        "Si Liu",
+        "Wenchao Ding"
       ],
-      "abstract": "Plant-level agricultural tasks require maps that preserve crop geometry while remaining adaptable to changes in crop type, growth stage, and deployment objective. Conventional semantic mapping systems typically inherit a fixed detector vocabulary, while many open-vocabulary perception models remain too computationally expensive for continuous onboard use. This paper presents Semantic Agricultural Navigation Agent map (SANA-map), a real-time open-vocabulary semantic mapping system that constructs a multichannel bird's-eye-view (BEV) map from RGB-D observations, robot pose, and user-specified semantic categories. Open-vocabulary instance masks are fused with depth, back-projected into a semantic point cloud, voxelised, and collapsed into a metric BEV representation. We evaluate SANA-map on a controlled 20-plant indoor test bed and at Greendale Berry Farm in Klapmuts, South Africa. Onboard benchmarking shows that YOLOE reaches 30.3 fps, while proxy prompts recover a usable crop signal when direct crop prompts fail. The complete pipeline operates at 13.7 Hz indoors and 20.9 Hz outdoors; a controlled logging comparison shows that exporting the map every frame reduces throughput to 6.5 Hz, whereas exporting every 30th frame sustains 22.4 Hz. Conditioned on successful row recovery, SANA-map matches indoor inter-row spacing with 0.062 m mean absolute error (12 of 15 runs) and outdoor within-bed spacing with 0.134 m mean absolute error (3 of 5 traverses) on traversals with coherent pose estimates. Separate drift-degraded traversals show that odometry error propagates directly into global row distortion. These results demonstrate real-time, reconfigurable semantic mapping via visually grounded proxy prompting, without farm- or crop-specific detector retraining.",
-      "url": "https://arxiv.org/abs/2612.11650v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.11650v1",
-      "published": "2026-12-07T18:39:48Z",
-      "updated": "2026-12-07T18:39:48Z",
+      "abstract": "We introduce TouchAtlas, a large-scale vision-tactile-language-action dataset of 32,081 multimodal trajectories across 105 tasks and 26 contact behaviors, capturing diverse within-task strategies, shared contact behaviors under different task constraints, and outcomes spanning success, recovery, partial success, and failure. We further propose TouchCompass, a hierarchical visuo-tactile world action modeling paradigm that closes the tactile feedback loop at both the execution and prediction levels. Specifically, touch is integrated across three timescales. A slow visuo-tactile world action model jointly predicts future visual observations, tactile signals, and actions. A fast module corrects current actions with live touch. An intermediate module aggregates live touch and the resulting corrections into an Interaction State that modulates the ongoing denoising of the next chunk. In real-world experiments, TouchCompass achieves an average task score of 73.75, outperforming the strongest baseline by 23 points, and additional pretraining on TouchAtlas further raises it to 79.75. Experiments show robustness to contact perturbations, as well as generalization to unseen objects and initial positions. Project Page (Data, Code & Models): https://bl9cksheep.github.io/touch-in-the-loop/",
+      "url": "https://arxiv.org/abs/2612.13532v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13532v1",
+      "published": "2026-12-08T17:13:06Z",
+      "updated": "2026-12-08T17:13:06Z",
       "categories": [
         "cs.RO",
         "cs.CV"
-      ],
-      "primary_category": "cs.RO"
-    },
-    {
-      "id": "2612.11634v1",
-      "title": "R-HDLO: Routing Hoses and Tubing Using Learned Predictive Dynamics for Hollow Deformable Linear Objects",
-      "authors": [
-        "Uksang Yoo",
-        "Shamak Gowda",
-        "Nikhil Jain",
-        "Daehwa Kim",
-        "Shutong Jin",
-        "Ziyang Chen",
-        "Holly Dinkel",
-        "Yuki Shirai",
-        "Devesh Jha",
-        "Kris Hauser",
-        "Ken Goldberg"
-      ],
-      "abstract": "Routing hoses and tubing requires predicting dynamics for hollow deformable linear objects (HDLOs) that are difficult to capture reliably with any single simulator. We present R-HDLO, a framework for goal-conditioned hose routing that learns predictive dynamics across heterogeneous physics formulations and adapts them to previously unseen hoses through interaction. R-HDLO trains an object-centric graph dynamics model using data from AVBD, XPBD, articulated capsule-chain, and FEM simulators, then infers and refines a latent mechanics representation from observed hose interactions. Under a matched total training-data budget, multi-physics HDLO training reduces node RMSE across held-out simulation backends by 9.6% relative to the best single-source model and by up to 16.4% across single-source models. We integrate the adapted dynamics model with sampling-based model predictive control for closed-loop routing. In simulation, R-HDLO achieves 81.3% routing success across multiple hose mechanics and routing goals, compared with 25.0% for the best single-source learned model and 20.8% for the fixed-parameter direct-physics reference. On the physical system, R-HDLO achieves 62.5% average success across two routing goals while enabling replanning in approximately 1.07 s per step, over 280x faster than direct simulation. Additional results and experimental details are available on the project website at https://routing-hose.github.io/",
-      "url": "https://arxiv.org/abs/2612.11634v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.11634v1",
-      "published": "2026-12-07T18:29:10Z",
-      "updated": "2026-12-07T18:29:10Z",
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "primary_category": "cs.RO"
-    },
-    {
-      "id": "2612.11631v1",
-      "title": "Who Decides What a Care Robot Does? Healthcare Professionals' Perspectives on Delegating Care to Robots in Aging in Place",
-      "authors": [
-        "Neil Fernandes",
-        "Thomas M. Kwok",
-        "Hisham Khalil",
-        "Ellie Luo",
-        "Sim\u00e9on Capy",
-        "Eiichi Yoshida",
-        "Yue Hu"
-      ],
-      "abstract": "Using robots to support aging in place raises questions about which care tasks to delegate and who should control the robot during patient assistance. This paper examines these questions through perspectives from robotics research and industry. We also report findings from an exploratory questionnaire involving 22 healthcare professionals who work with older adults. Participants were more comfortable with robotic assistance when direct patient interaction was absent and expressed reservations about fully autonomous assistance in patient-facing care. They preferred a semi-autonomous robot that could pursue operator-defined goals while retaining human oversight. Drawing on these findings, we discuss broader questions surrounding autonomy and caregiving delegation in the development and deployment of care robots, and propose future directions for making the conditions of delegation explicit.",
-      "url": "https://arxiv.org/abs/2612.11631v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.11631v1",
-      "published": "2026-12-07T18:27:51Z",
-      "updated": "2026-12-07T18:27:51Z",
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO"
-    },
-    {
-      "id": "2612.11628v1",
-      "title": "SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation",
-      "authors": [
-        "Bin Wang",
-        "Xinyi Chen",
-        "Mengchen Ma",
-        "Pingrui Zhang",
-        "Weipeng Zhong",
-        "Xiaoxu Xu",
-        "Jingli Lin",
-        "Shuai Yang",
-        "Jiafei Cao",
-        "Jingbo Wang",
-        "Kailin Li",
-        "Weinan Zhang"
-      ],
-      "abstract": "Vision-language-action (VLA) models inherit rich semantic knowledge from pretrained vision-language models (VLMs), yet developing 3D spatial understanding and using it to guide action generation remain challenging. We propose SpaVLA, a spatially enhanced VLA model that connects geometric perception to action generation through explicit, manipulation-relevant 3D spatial understanding. To provide manipulation-relevant spatial supervision, we construct ManiSpatial-565K, a trajectory-aligned 3D spatial question-answering (QA) dataset covering scene-level geometry and target-disambiguating manipulation instructions. Complementing this supervision, a 3D-aware module fuses geometric representations into SpaVLA's VLM backbone, while a progressive training strategy aligns the resulting spatial understanding with robotic control. At execution time, the VLM resolves spatial instructions into explicit target- or destination-level answers that directly condition the action expert. To evaluate how well this spatial understanding supports manipulation, we further introduce SimplerEnv-Spatial, a 20-task benchmark for spatial referring and reasoning. SpaVLA achieves 48.6% on MMSI-Bench and 95.1% on MindCube, with manipulation success rates of 83.1% on Google Robot under SimplerEnv's Visual Matching and 65.6% on SimplerEnv-Spatial. Real-world experiments further demonstrate spatial instruction following under object rearrangement, destination relocation, and illumination changes. SpaVLA also serves as an effective System 1 executor for large-model planners in multi-step manipulation.",
-      "url": "https://arxiv.org/abs/2612.11628v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.11628v1",
-      "published": "2026-12-07T18:25:25Z",
-      "updated": "2026-12-07T18:25:25Z",
-      "categories": [
-        "cs.RO"
       ],
       "primary_category": "cs.RO"
     }
