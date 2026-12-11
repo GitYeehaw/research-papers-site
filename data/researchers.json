@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-09T23:23:50.221085+00:00",
+  "scraped_at": "2026-12-11T01:28:50.639581+00:00",
   "researcher_count": 54,
   "researchers": [
     {
@@ -844,6 +844,27 @@
       "paper_count": 5,
       "papers": [
         {
+          "id": "2612.15479v1",
+          "title": "RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
+          "authors": [
+            "Pang-Chi Lo",
+            "Kashu Yamazaki",
+            "Yash Jangir",
+            "Brian Yang",
+            "Yidi Zhang",
+            "Katerina Fragkiadaki"
+          ],
+          "abstract": "Evaluating robot policies at scale remains a fundamental bottleneck: real-world testing is costly and difficult to reproduce, while simulation benchmarks require substantial environment engineering and manually designed task evaluators. We introduce RobotArena$\\infty$ 360, a framework for scalable, simulation-native evaluation of robot policies. Given a single image of a real manipulation environment, RobotArena$\\infty$ 360 constructs a fully 3D interactive digital twin by combining generative Gaussian reconstruction with metric alignment and collision-aware geometry, supporting arbitrary camera viewpoints including wrist cameras and exposing privileged physical state for evaluation. RobotArena$\\infty$ 360 further introduces agentic scoring: rather than using foundation models to evaluate rollout videos directly, we harness a coding agent to translate natural-language tasks into deterministic programs over simulator state. These programs decompose tasks into interpretable physical milestones and measure both binary success and continuous progress without model inference at evaluation time. We instantiate 20 environments from DROID and benchmark six state-of-the-art policies spanning diverse architectures. Our experiments uncover substantial performance differences obscured by binary success alone and show that agent-generated evaluators align more closely with human judgment than VLM-based scoring does. We also pinpoint key sources of simulation-evaluation mismatch, including shadows, controller dynamics, and inference latency. Together, RobotArena$\\infty$ 360 turns existing robot datasets into programmable evaluation platforms even under limited camera views or lack of complete environment or object scans, while substantially reducing human effort and cost.",
+          "url": "https://arxiv.org/abs/2612.15479v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.15479v1",
+          "published": "2026-12-09T18:55:23Z",
+          "updated": "2026-12-09T18:55:23Z",
+          "categories": [
+            "cs.RO"
+          ],
+          "primary_category": "cs.RO"
+        },
+        {
           "id": "2612.11710v1",
           "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
           "authors": [
@@ -934,32 +955,6 @@
           "updated": "2026-11-05T17:24:36Z",
           "categories": [
             "cs.RO"
-          ],
-          "primary_category": "cs.RO"
-        },
-        {
-          "id": "2610.28628v1",
-          "title": "Learning Adaptable Dexterous Skills via Hybrid Dexterous Mimicking",
-          "authors": [
-            "Yuxuan Kuang",
-            "Jiashun Wang",
-            "Yixuan Sun",
-            "Yufei Ye",
-            "Sungjae Park",
-            "Umar Iqbal",
-            "Katerina Fragkiadaki",
-            "Shubham Tulsiani"
-          ],
-          "abstract": "Dexterous multi-finger hands hold promise to unlock diverse skills like functional grasps, in-hand reorientation, and dynamic handover that the human-designed world assumes, yet existing learning recipes force a trade-off. Goal-reaching reinforcement learning generalizes to arbitrary object poses but, lacking any human prior, converges to unnatural and unreliable finger strategies; motion tracking reproduces human-like behavior from a single clip but cannot deviate from it. We present AdaDex, a goal-conditioned RL framework that turns a single hand-object trajectory of a few seconds---from mocap data or HOI reconstruction from in-the-wild RGB(D) video---into an adaptable dexterous skill. At the core of AdaDex is Hybrid Dexterous Mimicking: a shared policy is trained on two populations of massively parallel environments: motion tracking environments trained with dense motion tracking objective, which instill the human prior from human motion; and generalization environments with noised initial states and goals and a sparse object-success reward, which force the skill to work far off the reference. From seconds of human motion per skill, the resulting policies can learn diverse adaptable dexterous skills, such as functional grasping, object reposing, in-hand reorientation with finger gaiting, and dynamic behaviors like throw-and-catch. Our method outperforms baselines in terms of generalization and functionality, and we demonstrate transfer across simulators and to the real world. Project page: https://yuxuank.com/AdaDex/.",
-          "url": "https://arxiv.org/abs/2610.28628v1",
-          "pdf_url": "https://arxiv.org/pdf/2610.28628v1",
-          "published": "2026-10-20T17:59:32Z",
-          "updated": "2026-10-20T17:59:32Z",
-          "categories": [
-            "cs.RO",
-            "cs.CV",
-            "cs.GR",
-            "cs.LG"
           ],
           "primary_category": "cs.RO"
         }
@@ -1266,6 +1261,29 @@
       "paper_count": 5,
       "papers": [
         {
+          "id": "2612.15247v1",
+          "title": "LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze",
+          "authors": [
+            "Fan Yang",
+            "David Hoeller",
+            "Mitja Alge",
+            "Dylan Vogel",
+            "Julian Nubert",
+            "Nikita Rudin",
+            "Cesar Cadena",
+            "Marco Hutter"
+          ],
+          "abstract": "Humanoid navigation on rough terrain often uses perception, planning, and locomotion modules with fixed interfaces, or multi-stage teacher-student training. We present LoNG, which learns locomotion, navigation, and gaze in one policy and one training stage, without human motion references, a teacher policy, or pretrained modules. Learning them at once is hard: decisions range from subsecond balance corrections to route choices rewarded seconds later, and no label says where to look. LoNG separates these time scales in the objective: a dense stability channel and a sparse navigation channel each have their own critic and horizon. Navigation is learned from a goal reward that prescribes no path. Gaze is part of the action, guided by a self-supervised hindsight prior that rewards the head for having looked where the robot walked next. Each depth frame is reprojected into a robot-centric height grid that stays aligned as the head moves. In simulation, LoNG reaches 80.9% of goals on terrain with obstacles and mazes, against at most 20.2% with the same reward at a shared horizon. On the robot, one policy walks over stairs, detours around obstacles, and reaches goals beyond 20 m.",
+          "url": "https://arxiv.org/abs/2612.15247v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.15247v1",
+          "published": "2026-12-09T16:25:49Z",
+          "updated": "2026-12-09T16:25:49Z",
+          "categories": [
+            "cs.RO"
+          ],
+          "primary_category": "cs.RO"
+        },
+        {
           "id": "2612.00607v2",
           "title": "Perceptive whole-body loco-manipulation in the wild",
           "authors": [
@@ -1343,32 +1361,6 @@
           "updated": "2026-11-23T08:58:19Z",
           "categories": [
             "cs.RO"
-          ],
-          "primary_category": "cs.RO"
-        },
-        {
-          "id": "2611.25215v1",
-          "title": "Bridging vision-language reasoning and learned control for legged navigation in the wild",
-          "authors": [
-            "Takahiro Miki",
-            "Robin Schmid",
-            "Manthan Patel",
-            "Turcan Tuna",
-            "Julia Richter",
-            "Julian Nubert",
-            "Joonho Lee",
-            "Matthias M\u00fcller",
-            "Marco Hutter"
-          ],
-          "abstract": "Autonomous navigation in diverse real-world environments remains one of the greatest challenges in robotics. It demands both robust low-level motion control to handle diverse terrain and high-level reasoning to interpret environmental cues. We present ROAM (Robust Open-world Autonomous Mobility), a system that enables legged robots to perform kilometer-scale navigation in complex alpine and urban settings. ROAM combines the world knowledge of a Vision-Language Model (VLM), pre-trained on internet-scale data, with robust locomotion and local planning policies learned in simulation via reinforcement learning (RL). The VLM provides common-sense reasoning and semantic interpretation of the scene, assessing risks, interpreting signs, and producing semantic labels with associated navigation costs. An open-vocabulary segmentation module converts these labels into a dense, real-time risk map, which conditions two pre-trained RL policies responsible for agile locomotion and local navigation, effectively coupling high-level VLM reasoning with low-level physical control. Real-world experiments showed the system's ability to autonomously navigate a wide range of complex real-world environments. The robot completes kilometer-long hikes with minimal intervention, interprets signs to avoid danger, and evaluates its environment to identify safe areas on which to step. This work represents a step toward the reliable deployment of systems in unstructured environments. However, it also underscores the challenges that remain in VLM reliability and spatial reasoning, indicating that foundational models are a crucial component but not yet a complete solution for navigation in the wild.",
-          "url": "https://arxiv.org/abs/2611.25215v1",
-          "pdf_url": "https://arxiv.org/pdf/2611.25215v1",
-          "published": "2026-11-18T21:40:00Z",
-          "updated": "2026-11-18T21:40:00Z",
-          "categories": [
-            "cs.RO",
-            "cs.AI",
-            "cs.CV"
           ],
           "primary_category": "cs.RO"
         }
@@ -2250,7 +2242,7 @@
           "primary_category": "cs.CV"
         },
         {
-          "id": "2610.28594v1",
+          "id": "2610.28594v2",
           "title": "Learning the 4D World through Point Trajectory Forecasting",
           "authors": [
             "Byungwoo Jeon",
@@ -2268,10 +2260,10 @@
             "Jinwoo Shin"
           ],
           "abstract": "Reliable multi-view forecasting requires videos from different cameras to describe the same evolving 3D scene. To this end, we introduce Video-Point Model (VPM), a world model that conditions on multi-view video histories and a language instruction to jointly forecast future videos from arbitrary viewpoints and the 3D trajectories of persistent scene points. We extend a pretrained world model with camera-conditioned multi-view processing that integrates complementary observations across cameras, and add a trajectory head that predicts how physical points move through time. Each trajectory tracks a single point across all views, and supervising these trajectories alongside video generation therefore anchors appearance changes in every camera to a shared description of 3D motion. To support training and evaluation, we build VPM-Data, a simulation corpus pairing synchronized multi-view videos with persistent point trajectories, and VP-WorldBench, a forecasting benchmark spanning simulated and real environments. We further extend VPM to robot control by adding robot actions as a token modality in the generator. Action tokens share the point-supervised backbone and are denoised jointly with future videos, thereby grounding the policy in the same 3D-aware representation. On VP-WorldBench and existing 4D generation benchmarks, point supervision improves both video fidelity and 3D motion accuracy over a video-only counterpart, and in simulated and real-robot experiments, it also raises the manipulation success of the action-enabled model.",
-          "url": "https://arxiv.org/abs/2610.28594v1",
-          "pdf_url": "https://arxiv.org/pdf/2610.28594v1",
+          "url": "https://arxiv.org/abs/2610.28594v2",
+          "pdf_url": "https://arxiv.org/pdf/2610.28594v2",
           "published": "2026-10-20T17:45:45Z",
-          "updated": "2026-10-20T17:45:45Z",
+          "updated": "2026-12-09T16:56:09Z",
           "categories": [
             "cs.CV"
           ],
@@ -4378,6 +4370,26 @@
       "paper_count": 5,
       "papers": [
         {
+          "id": "2612.13865v1",
+          "title": "HARP: Hindsight Reflection Autonomously Improves Robot Policies",
+          "authors": [
+            "Catherine Glossop",
+            "Celine Tan",
+            "Surya Krishnapillai",
+            "Kyle Stachowicz",
+            "Sergey Levine"
+          ],
+          "abstract": "Real-world robot policies must operate in unseen settings and perform tasks beyond the support of their training data. While scaling up pretraining has enabled broadly capable robot policies, learning autonomously from experience allows policies to continually improve as they encounter new scenarios. A central challenge to achieving this is incorporating prior knowledge into the learning process, allowing robots to interpret their mistakes and determine how to improve their behavior with the benefit of hindsight. To address this, we introduce HARP, a general framework for autonomous improvement of language-conditioned robot policies through hindsight reflection. HARP uses the prior knowledge and semantic reasoning capabilities of a vision-language model to reflect on robot experience, determining which decisions led to successful outcomes, caused failures, or introduced risks even when no failure occurred. This feedback is converted into subtask-level corrections, aligned with an overall task strategy. These corrections supervise ongoing updates to a high-level policy, improving its ability to guide the language-conditioned low-level policy through subsequent interactions. To incorporate prior-knowledge guidance at inference time, we apply best-of-N using a VLM-based foresight critic, which we term FLUTE, that judges the policy's outputs and selects the most promising candidate. We instantiate HARP and FLUTE for autonomous driving. Combined, they yield an 8.5% improvement over the base policy in driving performance on a challenging subset of the Bench2Drive benchmark and a 17.5% improvement on a subset of the Fail2Drive benchmark. For code, checkpoints, and more examples, please visit our website: harp-flute.github.io",
+          "url": "https://arxiv.org/abs/2612.13865v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.13865v1",
+          "published": "2026-12-08T19:03:52Z",
+          "updated": "2026-12-08T19:03:52Z",
+          "categories": [
+            "cs.RO"
+          ],
+          "primary_category": "cs.RO"
+        },
+        {
           "id": "2611.39249v1",
           "title": "Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction",
           "authors": [
@@ -4456,26 +4468,6 @@
             "cs.LG"
           ],
           "primary_category": "cs.RO"
-        },
-        {
-          "id": "2611.05266v2",
-          "title": "Stabilizing On-Policy Targeted Guidance in Agentic Reinforcement Learning",
-          "authors": [
-            "Kevin Frans",
-            "Alexander M Rush",
-            "Sergey Levine",
-            "Pieter Abbeel",
-            "Ashvin Nair"
-          ],
-          "abstract": "Naive on-policy RL is often bottlenecked by the capabilities of the base model --- insufficient coverage can result in an inability to learn from certain rewards. At the same time, rewards in modern post-training systems often come from rich textual sources, e.g. judge models with a rubric of criteria. Can we utilize such structures to provide a rich directional signal that enables improving on otherwise difficult to optimize rewards? In this work, we examine a framework we refer to as targeted guidance that learns from per-turn textual feedback via an on-policy self-distillation objective. Our focus is not only on directly improving hard-to-optimize behaviors, but on how to do so throughout the training process without degrading baseline RL performance. Over a range of settings across an agentic multi-turn software engineering environment, we find success by combining targeted self-distillation with a per-criteria RL reward, and by limiting feedback to turns where the policy specifically fails. We further examine the design choices that lead to stable entropy and reduce oscillatory behavior throughout training.",
-          "url": "https://arxiv.org/abs/2611.05266v2",
-          "pdf_url": "https://arxiv.org/pdf/2611.05266v2",
-          "published": "2026-11-03T17:54:33Z",
-          "updated": "2026-11-04T17:41:20Z",
-          "categories": [
-            "cs.LG"
-          ],
-          "primary_category": "cs.LG"
         }
       ]
     },
@@ -5169,7 +5161,7 @@
       "paper_count": 5,
       "papers": [
         {
-          "id": "2612.10470v1",
+          "id": "2612.10470v2",
           "title": "RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation",
           "authors": [
             "Ziyao Zeng",
@@ -5189,10 +5181,10 @@
             "Daniel Rakita"
           ],
           "abstract": "Robots can learn manipulation in simulation, but articulated assets suitable for robotic interaction remain scarce. We present RoboCodeVerse, which generates simulation-ready articulated assets through 3D coding. A coding model writes each asset as a program, while a physics simulator verifies its operability and provides quantitative feedback for iterative refinement. Removing the simulator from the generation loop reduces the asset verification rate from 51.0% to 7.5%. Because each asset is a program with known parts and joints, it also provides supervision for robot learning. First, we train point-cloud manipulation policies using simulator-labeled grasps and part motions. As the asset library scales from 10 to 10,000 objects, success rates increase from 20.5% to 58.1% on held-out RoboCasa fixtures and from 3.1% to 50.6% on PartNet-Mobility objects. Under matched training budgets, policies trained on our assets match or outperform those trained on existing asset libraries and transfer zero-shot to a real robot. Second, we use the program-defined articulation and task regions to generate demonstrations with MimicGen for fine-tuning the vision-language-action model $\u03c0_{0.5}$. Its success rate increases from 15.8% to 45.4% as the number of generated assets per task grows from 10 to 100. Across both settings, scaling the number of simulation-verified assets improves robot manipulation.",
-          "url": "https://arxiv.org/abs/2612.10470v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.10470v1",
+          "url": "https://arxiv.org/abs/2612.10470v2",
+          "pdf_url": "https://arxiv.org/pdf/2612.10470v2",
           "published": "2026-12-07T07:01:27Z",
-          "updated": "2026-12-07T07:01:27Z",
+          "updated": "2026-12-08T22:06:58Z",
           "categories": [
             "cs.RO",
             "cs.AI",
@@ -5793,6 +5785,24 @@
       "paper_count": 5,
       "papers": [
         {
+          "id": "2612.14939v1",
+          "title": "GDGC: Improving Multi-Scene Absolute Pose Regression via Gaussian-Guided Dynamic Graph Construction",
+          "authors": [
+            "Yue Wang",
+            "Yi Zhang",
+            "Chao Huang"
+          ],
+          "abstract": "Effectively modeling spatial information is crucial for accurate absolute camera pose regression. Existing Transformer-based multi-scene absolute pose regression (MS-APR) methods directly flatten 2D CNN activation maps into a 1D token sequence, but do not explicitly exploit the 2D spatial structure preserved in these activation maps, limiting their ability to model pose-relevant spatial relationships. To this end, we propose a Gaussian-Guided Dynamic Graph Construction (GDGC) module that bridges the CNN backbone and the Transformer encoder. Operating on the CNN activation maps, the proposed module predicts adaptive anisotropic Gaussian parameters at each spatial location and then dynamically constructs a global graph based on the predicted Gaussian distributions and visual features, thereby providing the subsequent Transformer with spatially enhanced representations. Extensive experiments on indoor and outdoor benchmarks demonstrate that the proposed GDGC module reduces the average translation and rotation errors of representative Transformer-based MS-APR methods.",
+          "url": "https://arxiv.org/abs/2612.14939v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.14939v1",
+          "published": "2026-12-09T13:09:18Z",
+          "updated": "2026-12-09T13:09:18Z",
+          "categories": [
+            "cs.CV"
+          ],
+          "primary_category": "cs.CV"
+        },
+        {
           "id": "2612.12289v1",
           "title": "AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing",
           "authors": [
@@ -5890,26 +5900,6 @@
             "cs.AI"
           ],
           "primary_category": "cs.AI"
-        },
-        {
-          "id": "2612.06974v1",
-          "title": "AnyAmber++: Diffusion Filtering with Recurrent Conditioning for Versatile Anonymous Bearing and Range based Localization",
-          "authors": [
-            "Si Wang",
-            "Yanjun Cao",
-            "Haojian Lu",
-            "Rong Xiong",
-            "Yue Wang"
-          ],
-          "abstract": "Geometric ambiguity and unknown bearing associations make range-based localization difficult when initial poses are unavailable. We present AnyAmber++, a unified diffusion filter for prior-free single-robot absolute and multi-robot relative localization using ranges, odometry, and optional anonymous bearings. Conditional diffusion represents a non-Gaussian localization belief, while recurrent context retains evidence beyond the observation window to guide pose generation from noise. A typed temporal graph supports pre-training across configurations, coupling pose estimation with anonymous bearing association. Geometry-guided sampling promotes spatial and temporal consistency. Experiments in simulated and real-world scenes unseen during pre-training show that, after fine-tuning on one trajectory per target scene, AnyAmber++ achieves the lowest cross-task average root-mean-square position and rotation errors among the compared methods, including baselines initialized at ground truth. Separate zero-shot evaluations demonstrate localization without target-scene adaptation, and four simulated closed-loop tasks use a frozen pretrained estimator for goal regulation and cooperative motion.",
-          "url": "https://arxiv.org/abs/2612.06974v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.06974v1",
-          "published": "2026-12-04T07:01:09Z",
-          "updated": "2026-12-04T07:01:09Z",
-          "categories": [
-            "cs.RO"
-          ],
-          "primary_category": "cs.RO"
         }
       ]
     },
@@ -6034,6 +6024,32 @@
       "paper_count": 5,
       "papers": [
         {
+          "id": "2612.14252v1",
+          "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
+          "authors": [
+            "Daniel Wang",
+            "Lan Wang",
+            "Yu-Jhe Li",
+            "Ayush Jain",
+            "Phillip Lee",
+            "Ruxiao Duan",
+            "Patrick Rim",
+            "Jui-Hsin Lai",
+            "Leonidas Guibas",
+            "Alex Wong",
+            "Ming-Hsuan Yang"
+          ],
+          "abstract": "We introduce BEEP (Belief over Entities for Embodied Spatial Perception), a spatial model that predicts the state of a scene as a belief over its entities directly from RGB views. Given a query that specifies sets of objects, rooms or cameras, BEEP estimates metric 3D attribute distributions of every matching entity, such as the position, size and orientation of an object, including entities that the views show only in part or not at all. A frozen vision-language model (VLM) agent uses this belief as its single interface for spatial reasoning and active exploration, and the distribution spreads quantify estimation uncertainty, telling it where to look and when to stop. Trained on 3D annotations alone, BEEP leads twelve of thirteen benchmarks of passive spatial question answering, 3D grounding from unposed RGB, and active embodied question answering and goal navigation, including our new BEEP-Bench, and improves on the best prior method by 8.1 points on ReVSI, 5.5 on Multi3DRefer and 24.9 on BEEP-Bench.",
+          "url": "https://arxiv.org/abs/2612.14252v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.14252v1",
+          "published": "2026-12-09T03:39:53Z",
+          "updated": "2026-12-09T03:39:53Z",
+          "categories": [
+            "cs.CV"
+          ],
+          "primary_category": "cs.CV"
+        },
+        {
           "id": "2611.13453v1",
           "title": "Camera3R: Feed-Forward 3D Reconstruction from Heterogeneous Camera Models",
           "authors": [
@@ -6121,31 +6137,6 @@
           "updated": "2026-08-28T19:55:37Z",
           "categories": [
             "cs.CV"
-          ],
-          "primary_category": "cs.CV"
-        },
-        {
-          "id": "2607.22864v2",
-          "title": "Spatial-IQ: Deconstructing Spatial Intelligence via Hierarchical Capability Tests",
-          "authors": [
-            "Patrick Rim",
-            "Tom Long",
-            "Ekta Prashnani",
-            "Ruth Rosenholtz",
-            "Ben Boudaoud",
-            "Peter Xenopoulos",
-            "Alex Wong",
-            "Joohwan Kim",
-            "Jae-Hyun Jung"
-          ],
-          "abstract": "Multimodal large language models (MLLMs) excel at visual interpretation but fail on spatial reasoning tasks that humans solve reliably. Existing benchmarks evaluate these models as black boxes, limiting their ability to identify the underlying causes of lower performance: when a model fails a spatial reasoning task, it remains difficult to ascertain whether the hurdle is perceptual, such as recognizing object boundaries, or cognitive, such as reasoning about occlusion to infer hidden geometry. We introduce Spatial-IQ, a hierarchical diagnostic framework that decomposes object counting in stacked 3D structures into 9 perceptual and cognitive sub-tasks organized by the developmental stages of human spatial cognition, with mental rotation as an additional target probe. Using NVIDIA Isaac Sim, we procedurally generated a diverse dataset of roughly 80,000 stacked 3D structures with per-task ground truth. We evaluate models across three output formats (free-response text, multiple-choice images, and image editing) alongside a human baseline. The Spatial-IQ framework shows that top-performing models often succeed at the target task (object counting) without succeeding on the lower-level sub-tasks intended to support it, and that models differ in how much of these hierarchical chains they preserve, often revealing shortcut behavior that raw target-task accuracy alone would obscure. Finally, we demonstrate that training models with chain-of-thought (CoT) supervision over our hierarchical sub-tasks, combined with reinforcement learning with verifiable rewards, significantly improves both spatial consistency across sub-tasks and target-task accuracy, supporting the value of the proposed decomposition as both a diagnostic tool and a training signal.",
-          "url": "https://arxiv.org/abs/2607.22864v2",
-          "pdf_url": "https://arxiv.org/pdf/2607.22864v2",
-          "published": "2026-07-24T19:09:25Z",
-          "updated": "2026-11-09T18:15:09Z",
-          "categories": [
-            "cs.CV",
-            "cs.AI"
           ],
           "primary_category": "cs.CV"
         }
@@ -6273,7 +6264,7 @@
       "paper_count": 5,
       "papers": [
         {
-          "id": "2612.10470v1",
+          "id": "2612.10470v2",
           "title": "RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation",
           "authors": [
             "Ziyao Zeng",
@@ -6293,10 +6284,10 @@
             "Daniel Rakita"
           ],
           "abstract": "Robots can learn manipulation in simulation, but articulated assets suitable for robotic interaction remain scarce. We present RoboCodeVerse, which generates simulation-ready articulated assets through 3D coding. A coding model writes each asset as a program, while a physics simulator verifies its operability and provides quantitative feedback for iterative refinement. Removing the simulator from the generation loop reduces the asset verification rate from 51.0% to 7.5%. Because each asset is a program with known parts and joints, it also provides supervision for robot learning. First, we train point-cloud manipulation policies using simulator-labeled grasps and part motions. As the asset library scales from 10 to 10,000 objects, success rates increase from 20.5% to 58.1% on held-out RoboCasa fixtures and from 3.1% to 50.6% on PartNet-Mobility objects. Under matched training budgets, policies trained on our assets match or outperform those trained on existing asset libraries and transfer zero-shot to a real robot. Second, we use the program-defined articulation and task regions to generate demonstrations with MimicGen for fine-tuning the vision-language-action model $\u03c0_{0.5}$. Its success rate increases from 15.8% to 45.4% as the number of generated assets per task grows from 10 to 100. Across both settings, scaling the number of simulation-verified assets improves robot manipulation.",
-          "url": "https://arxiv.org/abs/2612.10470v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.10470v1",
+          "url": "https://arxiv.org/abs/2612.10470v2",
+          "pdf_url": "https://arxiv.org/pdf/2612.10470v2",
           "published": "2026-12-07T07:01:27Z",
-          "updated": "2026-12-07T07:01:27Z",
+          "updated": "2026-12-08T22:06:58Z",
           "categories": [
             "cs.RO",
             "cs.AI",
