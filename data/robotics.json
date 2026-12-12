@@ -2,176 +2,72 @@
   "category": "robotics",
   "name": "Robotics Research",
   "description": "Robotics \u2014 Motion Planning, Control Systems, Human-Robot Interaction, Autonomous Systems",
-  "scraped_at": "2026-12-11T01:23:30.210508+00:00",
+  "scraped_at": "2026-12-12T01:21:55.766073+00:00",
   "paper_count": 10,
   "papers": [
     {
-      "id": "2612.15492v1",
-      "title": "One Wheel Is Enough: Control Strategies for the 3+1 Actuator Architecture Across Small Satellite Mission Profiles",
+      "id": "2612.17334v1",
+      "title": "Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations",
       "authors": [
-        "Niclas Scheuer",
-        "Patrick McKeen",
-        "Kerri Cahoy"
+        "Elvis Hsieh",
+        "Wen-Han Hsieh",
+        "Zu Wang",
+        "Jiahe Pan",
+        "Andr\u00e9 Gon\u00e7alves Gomes",
+        "Xiaowen Qiu",
+        "Preston Culbertson",
+        "Zhenjia Xu"
       ],
-      "abstract": "Small satellites commonly employ either magnetorquers alone or a full reaction-wheel set for attitude control, leaving intermediate actuator architectures comparatively unexplored. This paper investigates one such architecture, the \"3+1\" architecture, consisting of three orthogonal magnetorquers and a single variable-speed reaction wheel. Geometric analysis shows that the additional wheel substantially expands the instantaneous control authority of the magnetorquer system: in most attitudes, the combined actuators can generate three-axis torque while the wheel contributes to disturbance rejection. The 3+0, 3+1, and 3+3 architectures are compared in disturbance-inclusive 6U simulations using both vector and quaternion attitude objectives. Across the disturbance-inclusive 6U simulations, median final attitude errors ranged from 89$^\\circ$--135$^\\circ$ for 3+0, 0.72$^\\circ$--0.97$^\\circ$ for 3+1, and 0.72$^\\circ$--0.96$^\\circ$ for 3+3, demonstrating that one reaction wheel recovers most of the full configuration's nominal pointing performance. First-order sizing studies relate actuator authority to disturbance-rejection and momentum-management requirements, providing practical design guidance for the 3+1 architecture. The principal limitation of 3+1 is not nominal pointing authority but momentum management. We compare discrete pointing/desaturation mode switching, continuous pointing-and-unloading co-allocation, and a finite-horizon planner that exploits predicted magnetic geometry to jointly manage attitude error, wheel momentum, and actuator constraints. The results show that the progression from 3+0 to 3+3 is strongly nonlinear: under the conditions studied, a single reaction wheel moves system performance much closer to 3+3 than to 3+0, making 3+1 a potentially attractive SWaP-C architecture for missions whose pointing requirements are compatible with active momentum management.",
-      "url": "https://arxiv.org/abs/2612.15492v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.15492v1",
-      "published": "2026-12-09T18:59:55Z",
-      "updated": "2026-12-09T18:59:55Z",
-      "categories": [
-        "eess.SY"
-      ],
-      "primary_category": "eess.SY"
-    },
-    {
-      "id": "2612.15479v1",
-      "title": "RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
-      "authors": [
-        "Pang-Chi Lo",
-        "Kashu Yamazaki",
-        "Yash Jangir",
-        "Brian Yang",
-        "Yidi Zhang",
-        "Katerina Fragkiadaki"
-      ],
-      "abstract": "Evaluating robot policies at scale remains a fundamental bottleneck: real-world testing is costly and difficult to reproduce, while simulation benchmarks require substantial environment engineering and manually designed task evaluators. We introduce RobotArena$\\infty$ 360, a framework for scalable, simulation-native evaluation of robot policies. Given a single image of a real manipulation environment, RobotArena$\\infty$ 360 constructs a fully 3D interactive digital twin by combining generative Gaussian reconstruction with metric alignment and collision-aware geometry, supporting arbitrary camera viewpoints including wrist cameras and exposing privileged physical state for evaluation. RobotArena$\\infty$ 360 further introduces agentic scoring: rather than using foundation models to evaluate rollout videos directly, we harness a coding agent to translate natural-language tasks into deterministic programs over simulator state. These programs decompose tasks into interpretable physical milestones and measure both binary success and continuous progress without model inference at evaluation time. We instantiate 20 environments from DROID and benchmark six state-of-the-art policies spanning diverse architectures. Our experiments uncover substantial performance differences obscured by binary success alone and show that agent-generated evaluators align more closely with human judgment than VLM-based scoring does. We also pinpoint key sources of simulation-evaluation mismatch, including shadows, controller dynamics, and inference latency. Together, RobotArena$\\infty$ 360 turns existing robot datasets into programmable evaluation platforms even under limited camera views or lack of complete environment or object scans, while substantially reducing human effort and cost.",
-      "url": "https://arxiv.org/abs/2612.15479v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.15479v1",
-      "published": "2026-12-09T18:55:23Z",
-      "updated": "2026-12-09T18:55:23Z",
+      "abstract": "For dexterous hands, kinematic demonstrations from motion-capture gloves and DexUMI-style exoskeletons are easier and faster to collect than demonstrations collected via robot teleoperation, but they record only observed hand motion, not the corresponding joint commands. This missing information is crucial during contact, when applying forces to objects or the environment requires joint commands to differ from the hand's observed configuration. Robot teleoperation data directly capture this missing information through the residual between commanded joint targets and observed hand states. In this work, we propose Generative Action Synthesis (GAS), which trains a conditional generative model of these residuals from robot teleoperation data and uses it to synthesize action labels for kinematic-only demonstrations. For each frame, the model uses past and future visual observations together with observed joint states to sample plausible command residuals for relabeling kinematic-only demonstrations. GAS synthesizes useful actions zero-shot across diverse manipulation tasks beyond its training distribution, including mug grasping, towel folding, cap twisting, test tube insertion, USB unplugging, and Rubik's-cube manipulation. With these synthesized actions, we train policies for mug grasping, test tube insertion, cap twisting, and towel folding that achieve high success rates and outperform both naive state-as-action baselines and constant heuristic offsets. These results suggest that robot data can provide supervision for converting action-free kinematic demonstrations into useful training data for robot policies. More videos are available at https://generative-action-synthesis.github.io",
+      "url": "https://arxiv.org/abs/2612.17334v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17334v1",
+      "published": "2026-12-10T18:59:32Z",
+      "updated": "2026-12-10T18:59:32Z",
       "categories": [
         "cs.RO"
       ],
       "primary_category": "cs.RO"
     },
     {
-      "id": "2612.15470v1",
-      "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+      "id": "2612.17331v1",
+      "title": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering",
       "authors": [
-        "Xvyuan Liu",
-        "Honglin Zhang",
-        "Zhiheng Zheng",
-        "Zhaolu Wang",
-        "Zhuohang Li",
-        "Jingbo Xu",
-        "Yuwei Du",
-        "Jianjie Fang",
-        "Xin Zhang",
-        "Rongze Tang",
-        "Wentao Jiang",
-        "Zinuo Zhang",
-        "Changxi Wen",
-        "Xinchang Zhang",
-        "Zekai Chen",
-        "Lihong Wang",
-        "Liangwei Qin",
-        "Yiping Ma",
-        "Shuohang Zhang",
-        "Haisheng Su",
-        "Fengli Xu",
-        "Chen Gao",
-        "Wei Wu",
-        "Yong Li"
+        "Clinton Enwerem",
+        "John S. Baras",
+        "Calin Belta"
       ],
-      "abstract": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing transcript, spending 33k H100 GPU-hours on LIBERO while hitting 256k context limits, whereas distillation pipelines rely on closed-source teachers and external 3D tools that sacrifice native reasoning. We trace this bottleneck to two root causes: conflating per-turn deliberation depth with cross-turn transcript length, and applying single-state text RL across branching physical trajectories. We present Phycoder, a physical coding model trained directly from binary simulation rewards via SPARK, our efficient robot-use RL framework. Inside a constant Markov state of live RGB views and verified physical receipts, Phycoder compiles scene understanding into executable 6-DoF motion chunks while preserving native <think>, optimized by SPARK through state-aligned credit assignment, balanced thought-action gradients, and frontier self-replay with zero demonstrations, zero 3D tools, and zero manual curricula. Trained from the Qwen3.8-27B base model across all 40 LIBERO tasks from Step 0, Phycoder surpasses PEAR at 75.0% versus 74.4% in 3.1k H100 GPU-hours, using over 10x less compute, 6.8x fewer interaction rounds, and zero context overflow. It further reaches 72.5% zero-shot on LIBERO-Plus, leading PEAR by 10.3 percentage points overall and doubling initial-state robustness to 80.0%.",
-      "url": "https://arxiv.org/abs/2612.15470v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.15470v1",
-      "published": "2026-12-09T18:51:44Z",
-      "updated": "2026-12-09T18:51:44Z",
+      "abstract": "Task-driven multifingered manipulation requires contacts sustaining prescribed task wrenches within friction cones and effort bounds at the reached posture, alongside collision-free acquisition, waypoint transport, receptacle placement, release, and withdrawal. Because contact Jacobians and gravity torques vary across the chain, floating-hand load checks can fail after arm inverse kinematics (IK), leaving downstream constraints unverified until trajectories and feedback barriers are evaluated. We present DexReach, a GPU-accelerated, task-driven whole-body grasp, contact-aware motion, and online safety formulation. DexReach runs batched GPU signed-distance closure, arm IK, posture re-closure, and a batched GPU interior-point LP to certify polyhedral task-wrench sets ($3.01\\times$ faster than C++ HiGHS at 3,584 LPs), ranks grasps lexicographically over receptacle-filtered GPU transfers ($15\\times$ faster detours, 0.72 ms/query) and parallel perturbed rollouts, co-optimizes motion and forces in $O(Tn_b^3)$ work via a banded GPU Gauss-Newton solver over $T$ paired-knot blocks of dimension $n_b$, and reuses the shared GPU primitives in an online tilt, barrier, and wrench safety filter. Across 177 objects and four embodiments, DexReach completed 24% to 182% more transfers than decoupled floating-hand selection (10.9% to 14.6% gain), exceeded static capacity ranking by 2.6% to 9.4% and BODex/FRoGGeR by 12.5% to 45.8%, solved 99.2% vs. 87.5% of constrained motion queries (CAMP), lifted 88% vs. 56% of HOPE trials (GraspGen-X), and raised perturbed concurrent bimanual completion from 49.4% to 65.4%. On a physical 26-DoF bimanual robot, DexReach fused depth onboard an 8 GB Jetson Orin NX in 1.51 s, gated displaced grasps via tactile feedback, and completed closed-loop relocation around moving obstacles on an RTX 5070 Ti (4.3 ms solve, 24.3 ms RTT) and 8 GB Orin NX (36.0 ms solve, 54.2 ms RTT).",
+      "url": "https://arxiv.org/abs/2612.17331v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17331v1",
+      "published": "2026-12-10T18:59:12Z",
+      "updated": "2026-12-10T18:59:12Z",
       "categories": [
         "cs.RO",
-        "cs.LG"
+        "eess.SY",
+        "math.OC"
       ],
       "primary_category": "cs.RO"
     },
     {
-      "id": "2612.15444v1",
-      "title": "Distributed Hybrid Feedback for Global Nash Equilibrium Seeking in Attitude Games on $\\mathrm{SO}(3)$",
+      "id": "2612.17324v1",
+      "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
       "authors": [
-        "Abdelhamid Tayebi",
-        "Yiliang Li",
-        "Miaomiao Wang",
-        "June Feng"
+        "Jieneng Chen",
+        "Ruihong Shen",
+        "Chengxin Qian",
+        "Evans Han",
+        "Haowen Zhou",
+        "Sean Wu",
+        "Joshua B. Tenenbaum",
+        "Zhanpeng He",
+        "James Zou",
+        "Jiajun Wu"
       ],
-      "abstract": "We consider noncooperative games among rigid-body systems, in which the cost of each system depends on its own attitude in $\\mathrm{SO}(3)$ and on those of its neighbors. Since $\\mathrm{SO}(3)$ is not contractible, no time-invariant smooth vector field can render a Nash equilibrium (NE) globally asymptotically stable. We propose a distributed hybrid feedback for weighted potential games on $\\mathrm{SO}(3)$, where each player uses a feedback based on the gradients of its transformed cost and can reset an auxiliary state so that its transformed attitude jumps to a best response. Under a synergy-gap condition, we show that the NE is uniformly globally asymptotically stable. We also propose a smoothing mechanism to make the torques of the rigid-body systems continuous, while preserving the stability property for sufficiently large filter gains. For the subclass in which each player tracks a private target attitude, we provide explicit conditions that guarantee the synergy-gap condition, and hence the uniform global asymptotic stability of the NE. For a single player, the proposed feedback reduces to a hybrid feedback for the global attitude stabilization of a rigid body.",
-      "url": "https://arxiv.org/abs/2612.15444v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.15444v1",
-      "published": "2026-12-09T18:40:28Z",
-      "updated": "2026-12-09T18:40:28Z",
-      "categories": [
-        "eess.SY"
-      ],
-      "primary_category": "eess.SY"
-    },
-    {
-      "id": "2612.15420v1",
-      "title": "Geometry-Aware 3D Scene Graphs for Occlusion Reasoning in Agricultural Robotics",
-      "authors": [
-        "Aurora Rossi",
-        "Rohit Menon",
-        "Petra Mutzel",
-        "Maren Bennewitz"
-      ],
-      "abstract": "Robots that harvest or monitor fruits must consider the visibility of the fruits and occlusions caused by leaves. Although this problem has inherent geometric symmetries, existing learned models do not explicitly exploit them. We analyze how respecting these symmetries affects not only prediction consistency but also the architectural complexity. We show that, with an appropriate geometric representation, a simple per-organ linear projection followed by leaf self-attention matches the leaf-ranking performance of state-of-the-art graph neural network (GNN) architectures. Combined with a Vector Neuron (VN) encoder, the model guarantees invariant occlusion predictions and equivariant viewpoint selection under rotations about gravity. It achieves 0.942 NDCG@3 at both 0\u00b0 and 90\u00b0, whereas the scene-graph model SG-DOR drops from 0.906 to 0.817. Trained only on synthetic peppers, it transfers without fine-tuning to real tomato and maize scans (0.939 and 0.833 versus 0.412 and 0.615), outperforming SG-DOR even after it is fine-tuned on these crops. In iterative viewpoint selection, starting from a single partial view, it finds a view with less than 20\\% occlusion for 96.9\\% of fruits within three choices.",
-      "url": "https://arxiv.org/abs/2612.15420v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.15420v1",
-      "published": "2026-12-09T18:22:17Z",
-      "updated": "2026-12-09T18:22:17Z",
-      "categories": [
-        "cs.RO",
-        "cs.CV"
-      ],
-      "primary_category": "cs.RO"
-    },
-    {
-      "id": "2612.15412v1",
-      "title": "Extended Learning Self-Tuning Regulator: Learning What Repeats and Robust to Changes",
-      "authors": [
-        "Homayoon Beigi"
-      ],
-      "abstract": "Robots repeat their tasks, but the trip, payload, friction, or tempo changes between repetitions. The Learning Self-Tuning Regulator (LSTR) of Li, Beigi, et al. (1990, 1993), tested then on a piezoelectric actuator, learns a local model of the robot at every sampling instant across the repetitions. Its extension, the ELSTR, also learns along the sampling instants. In 54 of 70 simulated conditions on two six-link chains, three robots, and a pneumatic-muscle joint, the task or plant changes from trip to trip. There the ELSTR alone tracked significantly better than the strongest classical iterative learning control (ILC) in 48 and worse in 4, all on the muscle joint. With its model held over a trip, a change of the plant reaches its position error only through its prediction error. Part of the ELSTR's error still repeats. This paper splits its velocity error into a prediction error and a shortfall of its law. The part of their sum that the earlier trips predict leaves a repeatable position error that, for a given mismatch, no proportional gain removes at low frequencies. Two learning layers aim at it: an offset of the law's reference, learned from the position errors as in ILC (ELSTR+ref), and a correction learned from the law's residual (ELSTR+rc). Over the 70, the ELSTR+ref tracked significantly better than the ELSTR alone in 41 and worse in 6. Its gains, down to 0.18 of the ELSTR's error, came on idealized chains and with differenced velocities, except on the Pelican. On the robots a later joint commissioning of the base did as well or better without learning. The ELSTR+ref's worst repetition was significantly higher than the ELSTR's in none of the 54 that change. On the serial chain at its higher noise level, on the repeated task and under a drifting friction, the ELSTR with either layer lost 10 to 14% of the repetitions (error above 0.5 rad). The ELSTR alone lost under 2% there.",
-      "url": "https://arxiv.org/abs/2612.15412v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.15412v1",
-      "published": "2026-12-09T18:18:16Z",
-      "updated": "2026-12-09T18:18:16Z",
-      "categories": [
-        "eess.SY",
-        "cs.RO"
-      ],
-      "primary_category": "eess.SY"
-    },
-    {
-      "id": "2612.15397v1",
-      "title": "The Learning Self-Tuning Regulator Revived and Extended for Robot Tasks That Repeat but Not Exactly",
-      "authors": [
-        "Homayoon Beigi"
-      ],
-      "abstract": "Robots repeat their tasks, but rarely identically. The Learning Self-Tuning Regulator (LSTR) of Li, Beigi, et al. (1990, 1993) learns a local model of the robot at every sampling instant across the repetitions. It was tested then on a piezoelectric actuator, when computers allowed only limited simulation. This paper revives it, with simulations at scale and bounds. It introduces the Extended LSTR (ELSTR), which also learns along the sampling instants, fusing the two priors by covariance intersection, and its hybrid start, the H-ELSTR. Every regulator sets its own gain. Qualitative bounds, under assumed bounded signals, show that beyond the first samples of a trip the information of the ELSTR stays bounded below if each trip excites its regressor. With exact data, the information of the LSTR decays in the directions that a converging identical task stops exciting. The simulations cover six-link chains and three robots with unmodeled friction, under small variations of one motion, task families, payloads, and drifting friction. Specified before the runs, the LSTR and the ELSTR tracked significantly better than the strongest classical iterative learning control (ILC) in 45 and 44 of 48 conditions (46 and 48 at 240 repetitions). Of the three regulators, the LSTR was the most accurate in 33 (38 at 240). Against the baseline hardest for it to beat, a self-tuning regulator that keeps its model and learns a reference offset, the ELSTR was better in 24, worse in 17, and level in 7. While the plant or the task changed, the ELSTR's error over the first 20 repetitions and its worst repetition were significantly lower than the LSTR's in 33 and 31 of 38 conditions. At a payload step on the one robot where the LSTR exhibited a burst, the ELSTR and the H-ELSTR did not. At convergence the LSTR ended significantly lower in 22 of the 48 conditions, the ELSTR in 6.",
-      "url": "https://arxiv.org/abs/2612.15397v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.15397v1",
-      "published": "2026-12-09T18:08:19Z",
-      "updated": "2026-12-09T18:08:19Z",
-      "categories": [
-        "eess.SY",
-        "cs.RO"
-      ],
-      "primary_category": "eess.SY"
-    },
-    {
-      "id": "2612.15352v1",
-      "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
-      "authors": [
-        "Jiaji Deng",
-        "Hao Chen",
-        "Yue Wu",
-        "Zhaoyang Liu",
-        "Bolin Ding"
-      ],
-      "abstract": "Large language models (LLMs) are increasingly deployed as robot-use agents that directly control physical robots. However, most existing embodied benchmarks evaluate only isolated tasks, neglecting continual human interaction, persistent physical state, and cross-day self-improvement. To address this gap, we introduce Robot Daily Exam (RDE), a benchmark in which an agent works 10 consecutive workdays in each of six realistic workplaces: Home, Office, Hospital, Library, Restaurant, and Supermarket. Each workplace includes a stateful user simulator that models daily routines and human-robot collaboration. Agents must operate continuously across workdays and distill interactive feedback into reusable workspace notes and control code, which tests their ability to self-improve in physical environments. We evaluate frontier multimodal large language models (MLLMs) using the same Codex harness. Our main findings are threefold: (1) In the low-level motor-only (motors) mode, GPT-6.2 Astra (31.7%) and GPT-6.2 Sol (31.5%) substantially outperform all other models (0.3%-6.6%), and the top five models all achieve positive cross-day gains (+1.9%-6.1%). (2) Cross-day memory yields consistent improvements across model tiers (+13.2%); keeping workplace constraints as hidden context lowers Day 1 scores relative to upfront disclosure, but interactive feedback drives richer workspace accumulation, and hidden context overtakes disclosed context on Days 6-10. (3) Using the user simulator as a verifier closely tracks physical verification in overall model rankings, yet systematically overestimates subtask completion, underscoring the need to decouple dialogue feedback from physical verification.",
-      "url": "https://arxiv.org/abs/2612.15352v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.15352v1",
-      "published": "2026-12-09T17:36:59Z",
-      "updated": "2026-12-09T17:36:59Z",
+      "abstract": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the test tube,\" but not that water enters only beneath the running spout or that a filled tube spills when tilted, details a robot can learn only by trying. We present PhysHow, which grounds written procedures into simulation environments where such details become physical experience. From a guide, a coding agent writes the scene, subgoals with safety constraints, and physical interaction rules, and revises them from simulation diagnostics until the environment passes a physical fail-to-pass check. The goal must stay unmet when the robot stays still, and a closed-loop expert must reach it in every sampled scene, so environments are verified without human inspection. PhysHow achieves over 90% physical validity and produces PhysHow-Studio, a collection of 500 environments. Frontier agentic policies achieve at most 28.9% success on the evaluation set, revealing their limited ability to handle the diverse physical tasks. Practice in PhysHow-Studio raises average success across two models on unseen tasks from 25.0% to 37.5%, while expert demonstrations improve a $\u03c0_{0.5}$ policy from 0% to 14.5% without human teleoperation. Surprisingly, PhysHow-derived experience also improves real-world robot execution without live human guidance: on tube insertion, two agentic models each succeed in all five trials, compared with three of five for a human-guided baseline, while more than halving mean trial duration. PhysHow paves a way for robots to turn written procedures into physical experience at scale.",
+      "url": "https://arxiv.org/abs/2612.17324v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17324v1",
+      "published": "2026-12-10T18:58:45Z",
+      "updated": "2026-12-10T18:58:45Z",
       "categories": [
         "cs.RO",
         "cs.AI"
@@ -179,40 +75,143 @@
       "primary_category": "cs.RO"
     },
     {
-      "id": "2612.15351v1",
-      "title": "Efficient Real-World RL Post-Training in OOD Environments",
+      "id": "2612.17322v1",
+      "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
       "authors": [
-        "Fan Yang",
-        "Ziqian Wang",
-        "Jialan Wu",
-        "Dmitry Berenson"
+        "Yulun Zhang",
+        "Ren-jian Wang",
+        "Zixiang Jiang",
+        "Haopu Shang",
+        "Shishen Lin",
+        "Chao Qian"
       ],
-      "abstract": "Pretrained robot policies, such as Vision-Language-Action (VLA) models, can fail after supervised fine-tuning (SFT) when the task setup changes, especially on contact-rich tasks. Real-world reinforcement learning (RL) is widely used to adapt such policies, but when the SFT policy rarely succeeds in the target environment, existing real-world RL methods become inefficient and can fail to improve the policy. We study real-world RL in such out-of-distribution (OOD) target environments. Unlike most real-world RL methods, we collect no additional demonstrations in the OOD target environment, and instead reuse the demonstrations already collected for SFT. Our key insight is that the dynamics and the task progress captured by the demonstrations transfer to the OOD target environment even when the demonstrated actions do not. We propose DEPO, Dynamics-guided Exploration and Policy Optimization, which pretrains a dynamics model and a value function from the demonstrations, and uses both models to steer the exploration of the policy and to provide model-based gradients for optimizing flow-matching policies. On two contact-rich real-world tasks where the SFT policy has a near-zero success rate, DEPO reaches a success rate of 96.7% within 75 minutes of wall-clock training time and 73.3% within 54 minutes, while the strongest baseline reaches 56.7% and 13.3% with the same number of training episodes. Project page: https://um-arm-lab.github.io/DEPO/",
-      "url": "https://arxiv.org/abs/2612.15351v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.15351v1",
-      "published": "2026-12-09T17:36:19Z",
-      "updated": "2026-12-09T17:36:19Z",
+      "abstract": "We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another. Previous works have attempted to optimize the system throughput of warehouses by optimizing their layout (e.g., the physical locations of the storage shelves) while assuming a fixed storage capacity (i.e., the number of storage shelves). However, in practice, storage capacity also significantly affects the operating cost of the warehouse, because a smaller storage capacity requires the warehouse to occupy more land. Importantly, there are trade-offs between the storage capacity and throughput, because a larger storage capacity creates more obstacles for robots, complicating the multi-robot coordination and potentially reducing throughput. In this paper, we generalize the state-of-the-art single-objective layout optimization methods based on Quality Diversity (QD) algorithms to multiple objectives, where we optimize for a Pareto front (PF) of throughput and storage capacity. We show that our optimized PF significantly outperforms vanilla multi-objective optimization algorithms across various robot task distributions, robot coordination algorithms, and layout sizes. We additionally present a Mixed Integer Linear Programming Solver (MILP) that enforces the optimized layout to be biconnected, which helps the downstream coordination algorithm move the robots more effectively. Our code will be publicly available upon acceptance.",
+      "url": "https://arxiv.org/abs/2612.17322v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17322v1",
+      "published": "2026-12-10T18:58:23Z",
+      "updated": "2026-12-10T18:58:23Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.NE"
+      ],
+      "primary_category": "cs.RO"
+    },
+    {
+      "id": "2612.17317v1",
+      "title": "CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids",
+      "authors": [
+        "Gaoxiang Zhao",
+        "Geng Chen",
+        "Lingjie Liu"
+      ],
+      "abstract": "Whole-body motion tracking serves as a core foundation for humanoid motor skills and control. Yet as humanoid hardware diversifies rapidly, existing trackers still require per-robot training, motivating a single policy that generalizes across morphologies and transfers zero-shot to unseen humanoids. Prior cross-embodiment methods train one conditioned policy on real or generated bodies to absorb all variation across robots. However, humanoids differ not only in the physical properties that govern motion, but also in arbitrary interface conventions such as action scaling, reference frames, and default poses. When left unaligned, these conventions become entangled with real dynamics, impeding zero-shot transfer to unseen humanoids. We present CanonMimic, which maps observations, actions, and body descriptions into a canonical interface where every quantity carries a consistent physical meaning across humanoids, isolating genuine physical differences. Built on this canonical interface, we combine procedural body generation across physical properties and joint layouts with a morphology-conditioned policy trained through a differentiable world model. On 16 unseen humanoids, CanonMimic reaches 94.4% zero-shot tracking success, compared with 69.9% for a morphology-conditioned baseline trained on the same bodies.",
+      "url": "https://arxiv.org/abs/2612.17317v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17317v1",
+      "published": "2026-12-10T18:57:20Z",
+      "updated": "2026-12-10T18:57:20Z",
       "categories": [
         "cs.RO"
       ],
       "primary_category": "cs.RO"
     },
     {
-      "id": "2612.15343v1",
-      "title": "The impact of technology nonlinearities on capacity expansion models and a tractable linear formulation",
+      "id": "2612.17274v1",
+      "title": "Adaptive Load Balancing with Quadratic Cost: Extended Version",
       "authors": [
-        "Federica Iannucci",
-        "Ruaridh Macdonald"
+        "Erick Mejia Uzeda",
+        "Mireille E. Broucke"
       ],
-      "abstract": "Capacity expansion models (CEMs) typically use linear technology representations to remain computationally tractable, neglecting nonlinear operating characteristics. We quantify how this simplification affects planning and dispatch decisions, examine interactions between technology representations, and present methods for including nonlinear detail while keeping the model a linear program. Our findings inform when and how to include nonlinear detail. In a greenfield ERCOT case study using MacroEnergy.jl, we represent part-load heat rates for natural gas generators with and without carbon capture, load-dependent electrolyzer efficiency, state-of-charge-dependent power of thermal energy storage, degradation and charge stress of lithium-ion batteries, and head-dependent hydropower. We introduce these nonlinearities individually and in combination across emissions caps, using binary-free linear inequalities for certain relationships. Nonlinear details change how the system provides flexible supply. Natural gas assets vary their output less and prefer shutdowns over operating at partial load, so storage provides more flexibility. Batteries are better suited to this role than thermal storage due to state-of-charge power limits. These changes increase total system cost by at most 2.9% but they change investments substantially: battery capacity increases by up to 279% and thermal storage capacity decreases by up to 63%. The effect of a nonlinear detail depends on how other technologies are represented: battery energy capacity decreases by 21% with the lithium-ion nonlinearity alone, increases by 37% with the thermal storage nonlinearity alone, and increases by 28% with both. Linear models may also overstate grid adequacy. Re-dispatching the linear model capacity mix under nonlinear constraints increased costs by 27.5%.",
-      "url": "https://arxiv.org/abs/2612.15343v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.15343v1",
-      "published": "2026-12-09T17:28:34Z",
-      "updated": "2026-12-09T17:28:34Z",
+      "abstract": "When a persistent excitation (PE) condition fails due to redundant information across regressor components, a deleterious situation arises in which the steady-state parameter recovered by adaptation laws is ambiguous. This paper presents the adaptive load balancing (ALB) problem, whose aim is to resolve this ambiguity by placing a cost on the steady-state parameter. We propose a modified gradient law that solves ALB in the case of a quadratic cost, proving parameter convergence, exponential stability, and robustness without a PE condition. Several applications are given to showcase the potential of ALB.",
+      "url": "https://arxiv.org/abs/2612.17274v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17274v1",
+      "published": "2026-12-10T18:42:35Z",
+      "updated": "2026-12-10T18:42:35Z",
+      "categories": [
+        "eess.SY",
+        "math.OC"
+      ],
+      "primary_category": "eess.SY"
+    },
+    {
+      "id": "2612.17272v1",
+      "title": "FACT: Curating Learned Dynamics for MPPI When Most Logs Are Wrong",
+      "authors": [
+        "Apurba Bose",
+        "Soovadeep Bakshi",
+        "Jiachen Li",
+        "Dongmei Chen"
+      ],
+      "abstract": "A dynamics model trained on consistently wrong logs can make MPPI confidently unsafe. When faulty logs form a majority in a regime, the logs alone cannot reliably identify which group matches the deployed robot. FACT (Failure-Anchored Curation of Training logs) uses a short trusted trajectory from that robot, typically a failure, as an attribution target. It removes every log whose mean gradient-alignment score opposes the reference and retrains, with no removal count to tune. On a quadrotor simulated from real NeuroBEM logs, with 67% of descent data faulty, one crash dive lowers the crash rate from 99% to 3.1%; robust fitting leaves 97-98%, and adding the crash leaves 71-95%. A supervisor's takeover also supplies the reference. A gradient-free score obtains similar crash rates, but gradient-based curation improves safe completion on the look-alike fault by 9.3 percentage points. A further 3,240 simulated dives on a thrust-gain fault vary the planner's obstacle penalty with frozen corrected models: learning to reweight completes more dives safely, but its crash rate stays at 7.2-11.1% from half to sixteen times the default penalty, while FACT reaches 1.4-1.9%. The result is a safety-completion tradeoff, alongside FACT's lower measured correction cost and explicit curated dataset. On a battery fault in real Crazyflie logs, curation alone fails and three crashes help mainly as data; on a car whose model cannot represent ice, curation acts as a regime filter. All closed-loop tests are simulated.",
+      "url": "https://arxiv.org/abs/2612.17272v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17272v1",
+      "published": "2026-12-10T18:41:47Z",
+      "updated": "2026-12-10T18:41:47Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "primary_category": "cs.RO"
+    },
+    {
+      "id": "2612.17211v1",
+      "title": "Total Least Squares identification of Kernel Dirac structures",
+      "authors": [
+        "G. J. E. van Otterdijk",
+        "S. Weiland",
+        "M. Schoukens"
+      ],
+      "abstract": "Port-Hamiltonian systems modelling has gained traction in recent years due to its cross-domain modelling, excellent interconnectivity and guaranteed dissipativity. However, existing identification methods for these types of systems focus exclusively on obtaining input-state-output representations of the system, which are restricted to modelling the behaviour of a specific input-output mapping. In this work, an alternative parametrization of port-Hamiltonian systems is considered, focusing on the identification of the systems' Dirac structure instead. By shifting to the Dirac structure, signals are treated equally without having to make an a priori distinction between inputs and outputs. Both an ordinary least squares and total least squares approach are considered to estimate the model parameters, of which a comparison is provided for a simulated example, taking into account varying noise levels.",
+      "url": "https://arxiv.org/abs/2612.17211v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17211v1",
+      "published": "2026-12-10T18:01:15Z",
+      "updated": "2026-12-10T18:01:15Z",
       "categories": [
         "eess.SY"
       ],
       "primary_category": "eess.SY"
+    },
+    {
+      "id": "2612.17206v1",
+      "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
+      "authors": [
+        "Le Liu",
+        "Yuhang Yang",
+        "Xuan Gao",
+        "Zefan Tian",
+        "Yiheng Zhang",
+        "Yuteng Ye",
+        "Xueqiang Lv",
+        "Di Xu",
+        "Shizhou Zhang"
+      ],
+      "abstract": "Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences. Vision-language-action models (VLAs) and world action models (WAMs) often leave spatial structure implicit, while geometric foundation models (GFMs) encode spatial knowledge but lack vision-instruction priors for task-conditioned control. We present WarpGeo-VLA, which combines VLA instruction understanding with geometric prediction and action refinement. To support future prediction under large UAV viewpoint changes, we use current depth and a VLA motion proposal to warp the observed RGB image into a candidate future view. A shared geometric backbone estimates current depth and processes the warped view together with instruction-conditioned action tokens transferred from the VLA. The future stream jointly predicts depth and updates these tokens to generate a refined action chunk. Joint action and depth supervision connects instruction-conditioned control with future geometric reasoning. On UAV-Flow-Sim, WarpGeo-VLA achieves 83.88% overall SR and 82.34% mean SR, outperforming the previous state-of-the-art method WorldVLN by 5.86 and 8.96 percentage points, respectively. On IndoorUAV-VLA, it achieves 61.13% SR and 21.28% NDTW, improving over WorldVLN by 19.37 and 7.80 points, respectively. Ablations and qualitative analyses support the benefits of geometric prediction and action refinement, while training curves show faster convergence.",
+      "url": "https://arxiv.org/abs/2612.17206v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17206v1",
+      "published": "2026-12-10T17:59:09Z",
+      "updated": "2026-12-10T17:59:09Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "primary_category": "cs.RO"
+    },
+    {
+      "id": "2612.17195v1",
+      "title": "Model-Based Reinforcement Learning Through Hybrid Transitions",
+      "authors": [
+        "Noam Smilovich",
+        "Daniel Polani",
+        "Stas Tiomkin"
+      ],
+      "abstract": "First-order model-based reinforcement learning (MBRL) trains robot policies efficiently by propagating gradients through a differentiable simulator. Contact-rich dynamics, however, are hybrid, and even a soft-contact simulator such as MuJoCo switches on contact forces abruptly when a contact engages. For a given policy, a small change in the parameters leads to a small change in the actions that, however, triggers a corresponding shift in contact times. Standard automatic differentiation ignores this effect and holds every contact time fixed. This drops a first-order term at every transition. Hybrid systems theory accounts for shifted transition times with the saltation matrix, which in recent work was chained through open-loop trajectories. We extend this correction to closed-loop policies and show that it reduces to a local change in backpropagation at each transition, applying in principle to any method that differentiates through a simulator. Every quantity needed for the correction is extracted directly from MuJoCo MJX and inserted strictly in the backward pass, leaving the forward physics unchanged. We regularize the correction at grazing and resting contacts, and an ablation study was conducted to show that this regularization is necessary. We demonstrate the method on two commercial robots in simulation. On the Unitree Go1 quadruped and G1 humanoid, the short-horizon actor-critic algorithm (SHAC) reaches about 20% higher mean return with the corrected gradient than with the standard one, and none of its runs fail, against a quarter of the standard runs on the G1. It reaches similar returns with 21-64x fewer samples than PPO and 3-8x fewer than SAC. Project page: https://mbrl-through-hybrid-transitions.netlify.app",
+      "url": "https://arxiv.org/abs/2612.17195v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17195v1",
+      "published": "2026-12-10T17:51:43Z",
+      "updated": "2026-12-10T17:51:43Z",
+      "categories": [
+        "cs.RO",
+        "eess.SY"
+      ],
+      "primary_category": "cs.RO"
     }
   ]
 }
