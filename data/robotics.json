@@ -2,26 +2,25 @@
   "category": "robotics",
   "name": "Robotics Research",
   "description": "Robotics \u2014 Motion Planning, Control Systems, Human-Robot Interaction, Autonomous Systems",
-  "scraped_at": "2026-12-16T03:38:05.845944+00:00",
+  "scraped_at": "2026-12-16T18:49:03.271823+00:00",
   "paper_count": 10,
   "papers": [
     {
-      "id": "2612.24235v1",
-      "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
+      "id": "2612.25144v1",
+      "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
       "authors": [
-        "Mu Huang",
-        "Yubin Hu",
-        "Liangjun Xing",
-        "Kerui Ren",
-        "Tao Lu",
-        "Bo Dai",
-        "Yinghao Xu"
+        "Yuze Cai",
+        "Zehao Wen",
+        "Justin Ely",
+        "Tuhin Basu",
+        "Yash Jangir",
+        "Homanga Bharadhwaj"
       ],
-      "abstract": "Recent agentic manipulation systems pair pretrained robot policies with vision-language models (VLMs) for high-level planning and failure recovery. However, even with accurate planning, execution remains bottlenecked by imprecise action proposals causing irreversible failures beyond post-hoc intervention. In this work, we propose ARISE (Action Rehearsal with Iterative Stage-wise Evolution), in which a VLM inspects each proposed tool-center-point (TCP) trajectory before execution. Using images and on-demand 3D point queries, the VLM assesses the trajectory's expected physical consequences and decides whether to execute it unchanged or revise it. To guide rehearsal, we organize natural-language instructions into a stage-structured skill tree that shares physical stage modules across tasks, specifying what to check, how to revise proposed motions, and when each stage is complete. ARISE automatically builds and evolves this tree from logged rollouts via offline recursive self-improvement (RSI), attributing failures to their causal stages, consolidating recurring corrections into shared modules, and selectively validating revisions before retaining them. After three RSI rounds, ARISE improves frozen $\u03c0_{0.5}$ on RoboTwin 2.0 Hard to 94.2% (+17.4 pp) and InternW0-$\u0394$ on RoboDojo to 58.1% (+34.1 pp), while maintaining a skill tree with only 42% of the words in equivalent flat per-task prompts. The evolved skill tree also transfers zero-shot to unseen action sources, lifting LingBot-VLA2 to 96.0% on RoboTwin and even a frontier VLM (GPT-6.2) from 3/10 under direct control to 10/10 when rehearsing its own action proposals on a physical Franka FR3.",
-      "url": "https://arxiv.org/abs/2612.24235v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.24235v1",
-      "published": "2026-12-15T11:04:56Z",
-      "updated": "2026-12-15T11:04:56Z",
+      "abstract": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and accessible framework which turns human-driven pokes with force reading and single-phone captures into simulator assets rich in interaction physics that are useful for real2sim2real manipulation. PokeBot provides the missing interaction measurements: a person pushing objects with a US$20 force probe and a phone/tablet with LiDAR depth. Our key insight is that foundation vision models can now recover object geometry and motion from a phone's color video and depth, while humans can choose informative pushes from our strong object interaction intuitions. Together, these enable system identification with a single force sensor, without motion capture, multi-axis force/torque sensors or robots. PokeBot scales to complex environments and objects. Paired with recent advances in monocular agentic scene-reconstruction methods, PokeBot identifies and produces entire structured scenes with sliding and articulated objects, such as a kitchen counter or an office desk. Across 404 held-out pokes on 35 objects and articulated parts, 21 of them in 3 scanned scenes, the fitted twins reduce the interaction motion prediction error on unseen pokes by 58-72% compared with assets whose physics come from VLM guesses. We also demonstrate sim2real transfer of PokeBot assets in 129 real robot rollouts across three different embodiments.",
+      "url": "https://arxiv.org/abs/2612.25144v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25144v1",
+      "published": "2026-12-15T18:59:02Z",
+      "updated": "2026-12-15T18:59:02Z",
       "categories": [
         "cs.RO",
         "cs.AI"
@@ -29,40 +28,49 @@
       "primary_category": "cs.RO"
     },
     {
-      "id": "2612.24219v1",
-      "title": "Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels",
+      "id": "2612.25131v1",
+      "title": "Data-driven Safety-critical Control under Additive Disturbances: Safety, Feasibility, and Stability",
       "authors": [
-        "Marko Kozlov",
-        "Ervin Kamenar",
-        "Igor Mezi\u0107",
-        "Jonatan Lerga"
+        "Xiaoyu Luo",
+        "Berrydal Moshe",
+        "Ricardo de Castro"
       ],
-      "abstract": "High-speed path following requires unmanned surface vessels (USVs) to anticipate turns while accounting for vessel dynamics and thrust limits. This work presents bilinear Koopman model predictive contouring control (BK-MPCC) for differential-thrust USVs. The controller jointly optimizes path progress and thruster commands using a sequential quadratic programming with real-time iteration (SQP-RTI) solver. Bilinear predictors identified from simulated and measured vessel data using physics-informed observables and time-delay lifting achieved average displacement errors of 0.094 m and 0.130 m, respectively, over the 2 s prediction horizon. Across three simulated benchmarks, BK-MPCC reduced mean path root-mean-square error (RMSE) by 50-74 % and actuator-command total variation by 78-91 % relative to a line-of-sight guidance and proportional-integral control (LOS-PI) baseline, while shortening completion times on all three paths. Physical trials validated BK-MPCC on the same benchmarks and confirmed real-time onboard operation at a nominal 20 Hz on the NVIDIA Jetson AGX Orin.",
-      "url": "https://arxiv.org/abs/2612.24219v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.24219v1",
-      "published": "2026-12-15T10:56:17Z",
-      "updated": "2026-12-15T10:56:17Z",
+      "abstract": "Safety-critical control of unknown nonlinear systems is challenging when actuator-side disturbances compromise prediction accuracy and limited control authority restricts safety enforcement. In this paper, we develop a robust data-driven safety-critical control framework for unknown nonlinear control-affine discrete-time systems subject to bounded additive disturbances. Specifically, we first construct a data-driven one-step predictor incorporating a residual-driven compensation filter to partially compensate for the lumped disturbance arising from actuator-side disturbances and model mismatch. Then, we derive an explicit upper bound on the prediction error in terms of the disturbance bounds and filter parameters, and incorporate it into a robust discrete-time control barrier function (R-DTCBF) condition to establish forward invariance of the safe set under feasible safety corrections, without requiring an exact model, unbiased disturbance estimation, or vanishing prediction errors. Since this condition is generally nonlinear in the control input, we derive conservative affine sufficient conditions for the R-DTCBF constraints and establish necessary and sufficient feasibility criteria for both individual and simultaneous affine safety constraints under box-constrained inputs. Furthermore, we characterize the maximum admissible prediction uncertainty, revealing the interplay among prediction uncertainty, safety requirements, and available control authority. Finally, under a nominal tracking-contraction condition and bounded safety-correction variations, we establish uniform ultimate boundedness of the closed-loop tracking error, explicitly quantifying the effects of prediction uncertainty and safety-filter interventions. Physics-based simulations of a six-joint robotic manipulator validate the effectiveness of the proposed control strategy.",
+      "url": "https://arxiv.org/abs/2612.25131v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25131v1",
+      "published": "2026-12-15T18:56:53Z",
+      "updated": "2026-12-15T18:56:53Z",
       "categories": [
-        "cs.RO",
-        "eess.SY"
+        "eess.SY",
+        "math.OC"
       ],
-      "primary_category": "cs.RO"
+      "primary_category": "eess.SY"
     },
     {
-      "id": "2612.24210v1",
-      "title": "Towards Continually Adaptable and Physically Grounded Motion Agents for Extended Reality",
+      "id": "2612.25122v1",
+      "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
       "authors": [
-        "Gabriele Bleser-Taetz",
-        "Florian Simroth",
-        "Janki Dodiya",
-        "Armin Grasnick",
-        "Bertram Taetz"
+        "Weiye Hu",
+        "Baijun Chen",
+        "Zhangzheng Tu",
+        "Chen Jing",
+        "Zeming Yang",
+        "Zihuan Peng",
+        "Zanxin Chen",
+        "Yuhao Wang",
+        "Shengfang Zhai",
+        "Zihan Yang",
+        "Jiaheng Zhang",
+        "Mingyu Ding",
+        "Weinan Zhang",
+        "Xiaokang Yang",
+        "Yao Mu"
       ],
-      "abstract": "Embodied agents in extended reality (XR) should be able to understand and generate movement, respond to complex requests, and acquire new skills from demonstrations. We propose (1) a modular target architecture connecting multimodal capture, an XR application with a reasoning-enabled motion-language AI core, and embodied output, and (2) a demonstration-based personalization workflow for extending the AI core with new motion skills. Building on Motion-Agent, the AI core combines a reasoning model with a motion-language model for motion-to-text and text-to-motion. An initial offline implementation connects kinematic capture and text input to a HumanML3D-pretrained Motion-Agent and a Unity application through the SMPL-X model, supporting general motion classes represented in the training data. Applying the personalization workflow to six recorded Pilates exercises (released as a dataset) exposed a bottleneck before expert training: Motion-Agent's discrete motion representation failed to preserve exercise-specific kinematic details. Exploratory retargeting and physics-based execution tests with recorded demonstrations on a simulated humanoid provide a first step toward physical embodiment, also relevant for humanoid robots. Previous benchmark results support the continual-learning component separately, while end-to-end skill acquisition remains open. These findings motivate investigating continuous motion representations and completing the demonstration-to-deployment learning loop.",
-      "url": "https://arxiv.org/abs/2612.24210v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.24210v1",
-      "published": "2026-12-15T10:47:08Z",
-      "updated": "2026-12-15T10:47:08Z",
+      "abstract": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). However, rising success rates on a repeatedly practiced task can reflect narrow trajectory memorization rather than generalizable competence. To separate transferable capability growth from single-task overfitting, we introduce RoboRSIBench, a benchmark and evaluation framework for embodied RSI. Built on continuous simulation environments, RoboRSIBench comprises 30 dynamic, time-critical, and mobile manipulation tasks across kitchen, biological laboratory, and supermarket domains, organized into a three-tier skill-dependency directed acyclic graph (DAG) with fine-grained physical verification. Under a two-stage Playground-Exam protocol, agents allocate a 6,000-control-step practice budget with graded reset feedback, freeze updated experience as versioned snapshots, and undergo isolated single-attempt evaluation. By contrasting Zero-Shot, Direct Practice, and DAG Transfer across two representative RSI agents -- EmbodiedEvo and RPent -- RoboRSIBench reveals when autonomous practice produces reusable skills versus brittle specialization. Project page: https://scalelab-evolve.github.io/roborsibench.github.io.",
+      "url": "https://arxiv.org/abs/2612.25122v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25122v1",
+      "published": "2026-12-15T18:54:04Z",
+      "updated": "2026-12-15T18:54:04Z",
       "categories": [
         "cs.RO",
         "cs.AI"
@@ -70,145 +78,145 @@
       "primary_category": "cs.RO"
     },
     {
-      "id": "2612.24176v1",
-      "title": "Learning What Not to See: Saliency-Guided Counterfactual Recomposition for Robust Vision-Language-Action Policies",
+      "id": "2612.25117v1",
+      "title": "World Model Planning for Autonomous Mobile Energy Storage in Distribution Network Restoration",
       "authors": [
-        "Lei Zhao",
-        "Yongsheng Zhao",
-        "Ji Ge",
-        "Han Gao",
-        "Gongxin Yao",
-        "Deng Liang",
-        "Huimin Chen",
-        "Jiayin Deng",
-        "Ze'an Liu",
-        "Jingyao Tang",
-        "Xuanzhang Wen",
-        "Baoping Cheng"
+        "Taoyuan Yu",
+        "Kui Wang",
+        "Jian Zhong",
+        "Zongdian Li",
+        "Tao Yu",
+        "Chen Chen"
       ],
-      "abstract": "Vision-language-action (VLA) policies are fine-tuned on demonstrations recorded in tidy workspaces, yet often fail among clutter, unfamiliar surfaces and changing light. We argue that this failure is one of \\emph{underspecification}: clean demonstrations say little about which visual content the action should ignore, so nothing prevents the policy from depending on it. We introduce \\emph{Saliency-Guided Counterfactual Recomposition} (\\method), which imposes the missing invariance through interventions chosen by the policy itself. The gradient of the action loss, a by-product of the training backward pass, noisily indicates which image regions matter for the current action; \\method resamples the content of low-attribution regions from other training scenes, jointly perturbs the illumination, and requires the action to stay unchanged, without segmentation, generative models, simulators, external data or changes at inference. Trained only on clean demonstrations, \\method raises clean-to-randomized success on the 50 RoboTwin~2.0 tasks from 40.0% to 61.5% for \\dmz, from 48.1% to 64.0% for \\pifive and from 14.1% to 25.3% for \\groot with a frozen backbone, outperforming prior saliency- and overlay-based augmentation while maintaining or improving in-distribution success. On a real robot, it raises the average closed-loop success with unseen objects on the table from 41.4% to 88.0% over five task settings, while matching or improving clean success. Analyses show that attribution-guided placement outperforms random placement, and also an encoder saliency that localizes objects more accurately, and that on \\pifive the gains grow with the number of frames the content can come from.",
-      "url": "https://arxiv.org/abs/2612.24176v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.24176v1",
-      "published": "2026-12-15T10:28:55Z",
-      "updated": "2026-12-15T10:28:55Z",
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO"
-    },
-    {
-      "id": "2612.24143v1",
-      "title": "Reliability-Map-Guided Cooperative UAV Control in Secondary-Disaster-Affected Environments",
-      "authors": [
-        "Ying Han",
-        "Zhuohui Yao",
-        "Wenchi Cheng",
-        "Liping Liang",
-        "Tao Zhang"
-      ],
-      "abstract": "Cooperative unmanned aerial vehicles (UAVs) are widely recognized as an effective solution for rapidly restoring connectivity. However, secondary disasters may induce rapidly varying and spatially heterogeneous channel conditions. In such environments, links with similar geometric conditions may exhibit substantially different reliability due to composite fading and irregular shadowing, which fundamentally limits geometry- and rate-based control strategies. To address this challenge, we first characterize the link reliability using outage probability derived from Fisher-Snedecor $F$ composite fading, and define a low-outage reliability event that captures service feasibility. We then establish a probabilistic mapping between reliability states and observable channel features, enabling Bayesian inference of link reliability without full channel reconstruction. This formulation reveals that UAV motion control not only affects instantaneous communication performance, but also shapes the quality of reliability inference through spatially dependent observations. Building on this insight, we formulate a cooperative multi-UAV control problem that jointly optimizes reliability-aware service provisioning and uncertainty-aware exploration, and cast it as a decentralized partially observable Markov decision process. An uncertainty-adaptive multi-agent proximal policy optimization (UA-MAPPO) solution is employed to balance reliability learning and service exploitation. Simulation results demonstrate that the proposed method outperforms link-state estimation accuracy and reliable effective throughput over representative baselines.",
-      "url": "https://arxiv.org/abs/2612.24143v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.24143v1",
-      "published": "2026-12-15T10:06:35Z",
-      "updated": "2026-12-15T10:06:35Z",
+      "abstract": "Autonomous electric vehicles (AVs) offer zero dispatch delay for rapid critical load restoration during distribution outages. However, the dispatcher must operate under telemetry packet loss and delay while contending with reduced vehicle mobility from traffic signals darkened by outages and operational design domain (ODD) limits. We formulate AV dispatch on a coupled power, road, and fleet system as a partially observable Markov decision process (POMDP) and propose a world model planner grounded in network physics. A recurrent state-space model (RSSM) trained on logged episodes samples belief particles of the hidden system states from lossy telemetry. Candidate plans are scored across particles using a single step of network physics plus the continuation value from complete-information mixed-integer linear programming (MILP), while a trust region retains an expected-state MILP anchor unless most particles favor switching. On a coupled IEEE 33-bus and Sioux Falls testbed, the planner reduces weighted energy not served (wENS) by 52.9 kWh, or 14.7\\%, compared with rolling MILP on stale telemetry, outperforms learned filtering and recurrent multi-agent reinforcement learning (MARL), closes 56\\% of the gap to a complete-information oracle, and transfers to an IEEE 69-bus system without retuning. Further diagnostics confirm that physical plan scoring restores true decision rankings where purely neural value estimates rank nearly at random.",
+      "url": "https://arxiv.org/abs/2612.25117v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25117v1",
+      "published": "2026-12-15T18:52:45Z",
+      "updated": "2026-12-15T18:52:45Z",
       "categories": [
         "eess.SY"
       ],
       "primary_category": "eess.SY"
     },
     {
-      "id": "2612.24127v1",
-      "title": "Realtime-VLA TURBO: Unlocking Faster-than-Demonstration Execution Without Retraining",
+      "id": "2612.25113v1",
+      "title": "Certified Local Refinement of Neural Abstractions",
       "authors": [
-        "Silong Zhang",
-        "Wenyi Tan",
-        "Tiancai Wang",
-        "Yucheng Zhao"
+        "El Houssine Bakhori",
+        "Sadek Belamfedel Alaoui",
+        "Yassine Kali",
+        "Adnane Saoud"
       ],
-      "abstract": "Faster inference alone does not guarantee faster task completion on real robots. We present Realtime-VLA TURBO, a systems framework that accelerates the physical execution of vision-language-action (VLA) policies without speed-specific training. Specifically, TURBO stabilizes visual observations across speeds via fixed exposure and dense sampling, adapts chunk pacing from demonstration motion statistics without altering waypoint positions or order, and tracks timed references with feedforward control. On a real-world three-pen pick-and-place task, TURBO completed all 30 trials (100% success) in 10.88 s on average, achieving a $2.67\\times$ speedup over human demonstrations and a $2.43\\times$ speedup over nominal-rate policy execution. Videos and additional demonstrations are available at https://dexmal.github.io/realtime-vla-turbo/.",
-      "url": "https://arxiv.org/abs/2612.24127v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.24127v1",
-      "published": "2026-12-15T09:54:52Z",
-      "updated": "2026-12-15T09:54:52Z",
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO"
-    },
-    {
-      "id": "2612.24082v1",
-      "title": "From Visual Priors to Actions: Vision-First Language-Conditioned Manipulation",
-      "authors": [
-        "Zijian Song",
-        "Jinyang Xiao",
-        "Dianmo Sheng",
-        "Jiaze Li",
-        "Zhenlong Yuan",
-        "Liang Lin",
-        "Guangrun Wang"
-      ],
-      "abstract": "Vision-Language-Action (VLA) models connect language instructions, visual observations, and robot actions, yet reliable manipulation still depends on representations that preserve fine-grained object structure and spatial relations. We study a vision-first language-conditioned policy in which pretrained Vision Transformers (ViTs) serve as the principal policy workspace, while language provides task-level conditioning. We instantiate this design with DINO-v3 and PE-Spatial, which provide dense correspondence and spatially structured visual features, respectively. A standard Mixture-of-Transformers mechanism lets the two visual backbones exchange information across depth, and a hierarchical action readout converts their visual representations into continuous action chunks. Without large-scale robot-action or embodied pretraining, our policy reaches 96.95\\% average success on LIBERO and 68.3\\% aggregate success on the complete LIBERO-Plus benchmark. On the first 12 RoboTwin tasks under single-task training, it reaches 69.25\\% clean and 26.75\\% randomized success. On a Franka real-robot platform, it achieves 73.64\\% average success across five tasks and tested out-of-distribution scene variations, exceeding both baselines fine-tuned on the same demonstrations. These results support pretrained visual representations as a strong policy workspace for language-conditioned physical manipulation, while the remaining gap under language perturbations and broader multi-task evaluation identifies the next evidence needed for a complete robustness claim.",
-      "url": "https://arxiv.org/abs/2612.24082v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.24082v1",
-      "published": "2026-12-15T09:28:23Z",
-      "updated": "2026-12-15T09:28:23Z",
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO"
-    },
-    {
-      "id": "2612.24042v1",
-      "title": "Strike and Release: Proximity-Guided Transient-Contact Control for Robotic Percussion",
-      "authors": [
-        "Hongyi Yang",
-        "Ran Duan",
-        "Chenxi Xiao"
-      ],
-      "abstract": "Robotic percussion requires precisely timed impacts followed by rapid mallet retraction to produce clear, repeatable tones. Contact-feedback strategies initiate retraction only after impact and are therefore affected by sensing and actuation delays, whereas fixed joint-position triggering is sensitive to calibration and tracking errors as well as variations in the relative geometry of the robot and instrument. To address these limitations, we propose a proximity-guided transient-contact framework that triggers retraction relative to the observed instrument surface. A wrist-mounted time-of-flight sensor monitors the final approach and generates a pre-contact event that reverses the commanded distal-joint velocity. Residual momentum completes the strike, while joint-space impedance control accommodates impact and geometric uncertainty. Minimum-jerk interpolation generates smooth transitions from the terminal configuration of one strike to the ready configuration of the next. We evaluated the framework on a Franka Research 3 robot performing five multi-note sequences comprising 1,580 commanded strikes. In the evaluated setup, the proposed method increased the aggregate strike success rate from 74.18% to 97.34% compared with a fixed joint-position-triggering baseline. Across 122 paired transitions, minimum-jerk interpolation reduced the median terminal joint-velocity root-mean-square (RMS) from 0.1553 rad/s to 0.0049 rad/s. These results demonstrate that pre-contact proximity triggering provides an effective execution primitive for repeated transient-contact percussion.",
-      "url": "https://arxiv.org/abs/2612.24042v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.24042v1",
-      "published": "2026-12-15T09:00:05Z",
-      "updated": "2026-12-15T09:00:05Z",
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO"
-    },
-    {
-      "id": "2612.24038v1",
-      "title": "Certified Capability Identification in Controlled Probabilistic Automata",
-      "authors": [
-        "Armita Kazeminajafabadi",
-        "Tian Lan",
-        "Mohsen Imani",
-        "Nathaniel D. Bastian",
-        "Mahdi Imani"
-      ],
-      "abstract": "A probing agent interacting with a system to decide which of its hidden properties is active often faces constraints that standard active testing ignores. For instance, a probe could become available only after earlier actions establish it, and it may irreversibly destroy evidence that a later decision would need. Despite usual setup with freely repeatable queries, this analysis focuses on identification through action relations within a single realized run. While the information a policy gather may increase indefinitely in expectation, in a single run the necessary evidence may remain unattainable. This highlights a fundamental challenge in the problem's complexity. We capture an agent's knowledge with a controlled probabilistic automaton and make three contributions. First, a stopping rule that declares the target property with a prescribed error rate under any policy. Second, a completion analysis showing that a positive per-run evidence rate suffices to decide, while mutually exclusive irreversible branches make such a rate unattainable for all policies. Third, we formulate worst-case probe planning as a linear program over automaton node-edge visit counts and approximate it with a receding-horizon planner. On a synthetic cyber-defense task, the planner identifies the active capability from fewer probes than strong baselines and adapts as the target property changes.",
-      "url": "https://arxiv.org/abs/2612.24038v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.24038v1",
-      "published": "2026-12-15T08:57:59Z",
-      "updated": "2026-12-15T08:57:59Z",
-      "categories": [
-        "cs.AI",
-        "eess.SY"
-      ],
-      "primary_category": "cs.AI"
-    },
-    {
-      "id": "2612.24036v1",
-      "title": "Optimal Operation Strategy III: Transient Performance for the Optimal Cost",
-      "authors": [
-        "Qianxi Tang"
-      ],
-      "abstract": "When does a better inverter transient lower a microgrid's operating cost? At fixed dispatch, we price the missed delivery at each device, the worst overshoot across devices, and system standby until settling. In a 180-ms fault, one setting settles .25~s sooner yet raises the event bill by EUR~.00116 because its peak increases. When dispatch can change, we select the least-cost schedule and damping that meet the operator's transient limits. In a four-inverter simulation, retuning reduces the worst overshoot of a 1.00-MW offer from .640 to .561~MW, below a .600-MW ceiling. The operator can buy .15~MW more from the cheaper generator and save EUR~8.71 in an hour with free tuning. We test 48 combinations of load, line impedance, fault duration, generation price and tuning fee. Over an illustrative 24-hour schedule with priced damping, joint selection costs EUR~2270.41. It saves EUR~75.00 (3.20\\%) against transient-screened economic dispatch at the installed damping ($k=.50$) and EUR~9.00 (0.39\\%) against dispatch with small-signal damping optimization. The best constant damping setting ($k=.75$) costs EUR~3.00 more than joint selection. The saving against installed damping comes principally from substituting cheaper generation. The saving against modal tuning comes from purchasing only the damping needed in each hour. With free damping, modal tuning and joint selection attain the same daily cost. Independent nonlinear simulation verifies the feasible choices.",
-      "url": "https://arxiv.org/abs/2612.24036v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.24036v1",
-      "published": "2026-12-15T08:56:53Z",
-      "updated": "2026-12-15T08:56:53Z",
+      "abstract": "A neural abstraction of a function is a ReLU network together with a certified bound on the approximation error. The input domain is covered by boxes, each with its own certified bound, and the global bound is the largest of them. To reduce this bound, one retrains the network and re-certifies every box, at a cost that grows with the number of boxes and the dimension. In this paper, we propose a new refinement strategy where we reduce the certified bound only on a selected region and leave the network unchanged everywhere else. A bottleneck adapter is added to the frozen network, and its correction is constrained during training to be exactly zero outside the region, so only the boxes that intersect it are re-certified. This locality constraint is generated on demand by a mixed-integer program, one inequality at a time, without enumerating the linear regions of the network. On the Van der Pol numerical example, the bound of the worst box falls from 0.822 to 0.316, the network is proved unchanged outside the region, and 4 of the 36 boxes are re-certified, with 1,893 certifier queries against 16,109 for a full re-certification. On 2,304 boxes, the query ratio reaches 19 at about half the wall-clock time. Global fine-tuning aimed at the region loosens 15 boxes outside it and raises the global bound to 0.959. Repeated worst-box corrections lower the global bound from 0.822 to 0.416, and from 0.120 to 0.094 on a three-dimensional system. The locality constraint is built in up to seven dimensions.",
+      "url": "https://arxiv.org/abs/2612.25113v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25113v1",
+      "published": "2026-12-15T18:51:42Z",
+      "updated": "2026-12-15T18:51:42Z",
       "categories": [
         "eess.SY"
+      ],
+      "primary_category": "eess.SY"
+    },
+    {
+      "id": "2612.25062v1",
+      "title": "Dynamic Modeling of Lettuce Growth Responses to Time-Varying Light Inputs: A Nonlinear State-Space Approach",
+      "authors": [
+        "Sajad Ahmadi",
+        "Eric J. Stallknecht",
+        "Javad Mohammadpour Velni"
+      ],
+      "abstract": "Daily images can reveal how greenhouse crops respond to changing light conditions before harvest. This paper reports the results of combining camera measurements and light records to estimate projected canopy area and harvest biomass of Hydrolique and Rabello lettuce. Separate cultivar models use records of photosynthetic photon flux density (PPFD) from sunlight and supplemental light, sampled every five minutes, together with an index of recent light exposure. These inputs are used to estimate daily changes in mean projected canopy area per plant, with final projected canopy area subsequently related to harvest mass. Model performance is evaluated by withholding complete growth records and estimating them with models fitted to the remaining data. Representing the dynamic light environment using the full PPFD time series reduced root mean squared error (RMSE) by approximately 17\\% compared with representing light using only daily light integral (DLI). Incorporating processed daily camera measurements to update model estimates further reduced RMSE by approximately 83\\%, resulting in an RMSE of 1.34 cm$^2$ per plant across cultivars. These daily errors quantify agreement between estimated projected canopy area from the model and the corresponding projected canopy area values derived from camera images. The workflow provides a reproducible link among plant images, intraday light profiles, growth dynamics, and harvest outcomes.",
+      "url": "https://arxiv.org/abs/2612.25062v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25062v1",
+      "published": "2026-12-15T18:33:58Z",
+      "updated": "2026-12-15T18:33:58Z",
+      "categories": [
+        "eess.SY",
+        "eess.IV"
+      ],
+      "primary_category": "eess.SY"
+    },
+    {
+      "id": "2612.25046v1",
+      "title": "Modeling Interaction-Aware Driving Behavior using Graph-Based Representations and Multi-Agent Reinforcement Learning",
+      "authors": [
+        "Fabian Konstantinidis",
+        "Moritz Sackmann",
+        "Ulrich Hofmann",
+        "Christoph Stiller"
+      ],
+      "abstract": "Modeling the driving behavior of traffic participants in highly interactive traffic situations, such as roundabouts, poses a significant challenge due to the complex interactions and the variety of traffic situations. To address this task, we propose a combination of graph-based representations of the environment with MARL. By utilizing a graph-based representation of the local environment of each vehicle, our approach efficiently accounts for road structures and a varying number of surrounding vehicles interacting with each other. Building upon this representation, MARL enables us to learn a driving policy based on a minimal set of principles: drivers want to move along the road while avoiding collisions and maintaining comfortable accelerations. Sharing the learned policy among all agents allows us to leverage PPO, a policy gradient RL algorithm. To evaluate our proposed model, we conduct experiments in a roundabout scenario from the INTERACTION dataset and compare it to a model learned via BC. The results demonstrate that our proposed model is capable of maneuvering through dense traffic, indicating that our graph-based representation is well suitable for modeling and understanding complex road layouts and interactions between agents.",
+      "url": "https://arxiv.org/abs/2612.25046v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25046v1",
+      "published": "2026-12-15T18:25:18Z",
+      "updated": "2026-12-15T18:25:18Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "primary_category": "cs.RO"
+    },
+    {
+      "id": "2612.25045v1",
+      "title": "NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models",
+      "authors": [
+        "Zeyu Jiang",
+        "Xinhao Liu",
+        "Yubin Kuang",
+        "Yunsheng Tian",
+        "Jiayuan Mao",
+        "Jitendra Malik",
+        "Chen Feng"
+      ],
+      "abstract": "Vision-language models (VLMs) are increasingly used for robot navigation, yet evaluating them in the open world remains difficult: indoor simulations lack real-world visual complexity, real-robot trials are costly to scale, and episode-level success rates hide individual decision errors. We introduce NavMoments, a benchmark that decomposes navigation into step-level decisions across three core questions: where the robot can go now, where it should go next, and whether it remains on track. NavMoments spans six tasks and over 10K questions drawn from both real-world recordings and indoor simulators. To evaluate open-ended path planning without relying on reference trajectories, we annotate about 20K real frames with layered image-space masks of traversable terrain, embodiment-specific obstacles, and occluded ground. Evaluating sixteen proprietary and open-weight VLMs, we find that while simulation broadly preserves model rankings, it obscures critical failure modes that emerge on real footage. In real scenes, only six models outperform image-blind baselines across all tasks, and the strongest open-weight models still trail leading proprietary ones by 14 to 38 percentage points. Even the top-performing models frequently fail on partially occluded paths and need an estimated 6 to 110 seconds per decision, highlighting challenges in accurate open-world reasoning and real-time deployment.",
+      "url": "https://arxiv.org/abs/2612.25045v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25045v1",
+      "published": "2026-12-15T18:25:14Z",
+      "updated": "2026-12-15T18:25:14Z",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "primary_category": "cs.CV"
+    },
+    {
+      "id": "2612.25028v1",
+      "title": "Parameter Sharing Reinforcement Learning for Modeling Multi-Agent Driving Behavior in Roundabout Scenarios",
+      "authors": [
+        "Fabian Konstantinidis",
+        "Moritz Sackmann",
+        "Oliver De Candido",
+        "Ulrich Hofmann",
+        "J\u00f6rn Thielecke",
+        "Wolfgang Utschick"
+      ],
+      "abstract": "Modeling other drivers' behavior in highly interactive traffic situations, such as roundabouts, is a challenging task. We address this task using a MARL approach that learns a driving policy based on a minimal set of assumptions: drivers want to move forward and avoid collisions while maintaining low accelerations. Each agent's actions depend only on his observation of the local environment; no explicit communication between agents is possible. In order to teach the agents to safely interact with each other, and for example, respect right-of-way rules, we use parameter sharing: During training all vehicles are controlled by the same policy and the aggregated experiences are used to improve the policy. Moreover, parameter sharing enables us to use the efficient SAC algorithm for training. The approach is evaluated in a roundabout setting with different traffic densities. Furthermore, the ability of the model to generalize is assessed in an untrained roundabout. In both settings, success rates above 97% demonstrate that a safe and transferable policy is learned.",
+      "url": "https://arxiv.org/abs/2612.25028v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25028v1",
+      "published": "2026-12-15T18:16:01Z",
+      "updated": "2026-12-15T18:16:01Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "primary_category": "cs.RO"
+    },
+    {
+      "id": "2612.25017v1",
+      "title": "Interacting particle systems for discrete-time Kullback--Leibler (KL) control",
+      "authors": [
+        "Anant A. Joshi",
+        "Sambhu Karumanchi",
+        "Naira Hovakimyan",
+        "Amirhossein Taghvaei",
+        "Prashant G. Mehta"
+      ],
+      "abstract": "We consider the discrete-time Kullback--Leibler (KL) control problem, in which the control cost is the KL divergence between the path measures of the controlled and uncontrolled systems. We extend the discrete-time framework of Ito and Kashima (2022) to dynamics that are only measurable in the state and control, and characterize the value function and the optimal policy by dynamic programming. The KL control problem is shown to be dual to Bayesian smoothing, wherein, the value function and the optimal policy are expressed in terms of the likelihood and the posterior distribution of the HMM, respectively. An interacting particle system (IPS) based on the ensemble Rauch--Tung--Striebel smoother is used to sample from the smoothing distribution. For linear quadratic problems, we show that the mean squared error of the IPS algorithm grows polynomially with the state dimension, whereas that of Model Predictive Path Integral control (MPPI) algorithm grows exponentially.",
+      "url": "https://arxiv.org/abs/2612.25017v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25017v1",
+      "published": "2026-12-15T18:10:39Z",
+      "updated": "2026-12-15T18:10:39Z",
+      "categories": [
+        "eess.SY",
+        "math.OC"
       ],
       "primary_category": "eess.SY"
     }
