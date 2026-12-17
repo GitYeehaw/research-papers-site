@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-16T18:53:51.159389+00:00",
+  "scraped_at": "2026-12-17T15:05:06.014354+00:00",
   "researcher_count": 54,
   "researchers": [
     {
@@ -2547,28 +2547,21 @@
           "primary_category": "cs.RO"
         },
         {
-          "id": "2610.06290v1",
-          "title": "GAMBIT: Learning to Plan Continuous Multi-Robot Trajectories",
+          "id": "2612.25186v1",
+          "title": "Ad hoc Protocols with Code-as-Policy for Decentralized Multi-Robot Control",
           "authors": [
-            "Rishabh Jain",
-            "Akmaral Moldagalieva",
-            "Lorenzo Magnino",
-            "Michael Amir",
-            "Keisuke Okumura",
+            "Maksymilian Wolski",
+            "Eduardo Sebasti\u00e1n",
             "Ajay Shankar",
-            "Wolfgang H\u00f6nig",
             "Amanda Prorok"
           ],
-          "abstract": "GAMBIT is an opening chess move in which a player sacrifices a piece, typically a pawn, to gain a positional advantage later in the game. Analogously, in multi-robot coordination, individual robots may need to forgo locally reward-maximising behaviours to improve overall team performance. Such self-sacrificial behaviours are difficult to capture with manually designed heuristics, particularly in dense, interaction-rich environments. Focusing on double-integrator continuous dynamics, this work studies how to learn such coordinated heuristics over motion primitives for multi-robot trajectory execution. Our framework, GAMBIT, first learns coordinated motion-primitive selection through imitation learning and subsequently fine-tunes the policy through reinforcement learning. We further introduce a safeguarded rollout mechanism with backup trajectories that guarantees collision-free execution at all times. Experiments demonstrate that GAMBIT substantially outperforms a range of baselines, including centralised motion planners and decentralised reactive planners, while exhibiting strong scalability. In particular, it coordinates over a thousand robots with planning latency below a few hundred milliseconds in continuous domains.",
-          "url": "https://arxiv.org/abs/2610.06290v1",
-          "pdf_url": "https://arxiv.org/pdf/2610.06290v1",
-          "published": "2026-10-05T13:14:57Z",
-          "updated": "2026-10-05T13:14:57Z",
+          "abstract": "Robots deployed in the wild will often need to collaborate with robots they have never encountered before. Successful coordination may require going beyond high-level planning to establishing coupled low-level control to overcome partial observability, information asymmetry, or heterogeneity, all while staying safe and robust to asynchronous and dynamic deployment conditions. To address this, we present Protocols with Code-as-Policy (P-CaP). P-CaP enables robots to develop and deploy ad hoc communication protocols according to task demands, achieving coordinated control while remaining fully decentralized. Each robot relies on an LLM that first negotiates the message schema and content with its peers in natural language. Then, each robot implements its side of the agreed protocol directly in its control code. Once deployed, policies and protocols run inside each individual robot's control loop, decoupled from the LLM, which keeps reasoning, renegotiating, and redeploying code as the task unfolds. We evaluate P-CaP on four asynchronous coordination tasks that involve private information and complementary sensing under partial observability. P-CaP matches or outperforms language-only and communication-free baselines on every task, solves time-critical situations, completes tasks faster than language-only coordination, and exhibits good performance when teams mix robots driven by different LLMs. Website --- https://www.proroklab.org/protocols-with-cap/",
+          "url": "https://arxiv.org/abs/2612.25186v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.25186v1",
+          "published": "2026-10-14T10:06:14Z",
+          "updated": "2026-10-14T10:06:14Z",
           "categories": [
-            "cs.RO",
-            "cs.AI",
-            "cs.LG",
-            "cs.MA"
+            "cs.RO"
           ],
           "primary_category": "cs.RO"
         }
@@ -5616,6 +5609,35 @@
       "paper_count": 5,
       "papers": [
         {
+          "id": "2612.27226v1",
+          "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+          "authors": [
+            "Tingyi Yang",
+            "Yinghua Zhou",
+            "Hao Gu",
+            "Hao Dong",
+            "Maulik Bhatt",
+            "Thang Vu",
+            "Charles Ochoa",
+            "Rowan McAllister",
+            "Igor Vasiljevic",
+            "Vitor Guizilini",
+            "Junjie Ye",
+            "Yue Wang"
+          ],
+          "abstract": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful. Existing memory policies typically process the full history, yet more history is not better. Irrelevant past events distract execution while driving up GPU memory use and latency. To this end, prior methods commonly compress the entire history, which is lossy and drops fine details before the task is known. To study this problem, we introduce MOSAIC, a benchmark that pairs a shared history and starting state with different later instructions, along with ground-truth annotations of the relevant events. We further introduce ReWAM, a sparse-retrieval framework for world-action modeling, with three baselines (ReWAM-Native, ReWAM-Sup, and ReWAM-Agent). Each baseline retains detailed visual history in memory and reads a few task-relevant chunks at inference. Experiments show that full-history conditioning works for simple tasks, whereas temporal, relational, and trajectory tasks benefit from selective recall. Controlled interventions further separate failures in finding past evidence from failures in using it, while sparse access keeps inference latency nearly constant over long histories.",
+          "url": "https://arxiv.org/abs/2612.27226v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.27226v1",
+          "published": "2026-12-16T18:59:31Z",
+          "updated": "2026-12-16T18:59:31Z",
+          "categories": [
+            "cs.RO",
+            "cs.AI",
+            "cs.CV"
+          ],
+          "primary_category": "cs.RO"
+        },
+        {
           "id": "2612.25037v1",
           "title": "Towards a Mechanistic Understanding of Delusional Belief Formation during Interactions with AI Chatbots: An Experimental Study",
           "authors": [
@@ -5706,27 +5728,6 @@
             "cs.CV"
           ],
           "primary_category": "cs.CV"
-        },
-        {
-          "id": "2612.16946v1",
-          "title": "Learning When to Stiffen: Online Spine Impedance Scheduling for Quadrupedal Bounding",
-          "authors": [
-            "Yue Wang",
-            "Yanran Xu",
-            "Wenbo Wu",
-            "Zhaoxing Li",
-            "Klaus-Peter Zauner"
-          ],
-          "abstract": "A galloping cheetah arches its back as its legs gather under its body, then straightens it as they stretch out. The back acts as a spring and adds length to every stride. Some legged robots mimic this motion with a flexible spine, but its stiffness is not adjusted in real time. Here we show that adjusting spinal stiffness and damping within the stride makes a bounding quadruped robot faster. A learned policy sets the gains of a three-degree-of-freedom spine and leaves the gait generator and leg controller unchanged. The robot is about 10% faster in simulation than with the best fixed gains, and on hardware the improvement is even larger (42% in the best case). The policy keeps the spine stiff around each touchdown and softens it later in the stance phase. In simulation, the spine does almost all of its positive work while a leg pair is on the ground. Both the degree of stiffness and its timing affect bounding speed.",
-          "url": "https://arxiv.org/abs/2612.16946v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.16946v1",
-          "published": "2026-12-10T15:38:40Z",
-          "updated": "2026-12-10T15:38:40Z",
-          "categories": [
-            "cs.RO",
-            "eess.SY"
-          ],
-          "primary_category": "cs.RO"
         }
       ]
     },
