@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-17T15:05:06.014354+00:00",
+  "scraped_at": "2026-12-18T14:56:49.205295+00:00",
   "researcher_count": 54,
   "researchers": [
     {
@@ -2954,6 +2954,29 @@
       "paper_count": 5,
       "papers": [
         {
+          "id": "2612.29411v1",
+          "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+          "authors": [
+            "Tian Gao",
+            "Zhengxu Yan",
+            "Anubha Mahajan",
+            "Rohan Tan Bhowmik",
+            "Joey Hejna",
+            "Dorsa Sadigh",
+            "Chelsea Finn"
+          ],
+          "abstract": "Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data curation. We introduce FOCUS, an information-theoretic framework for quantifying observability in offline robot demonstrations, defined as the extent to which policy observations contain the action-relevant information needed to determine an appropriate action. Our key idea is to test whether an auxiliary observation provides information about the demonstration action beyond what is contained in the policy observation. We instantiate this idea using conditional mutual information between the auxiliary observation and actions given policy observations. We use the resulting observability scores to rank demonstrations, filter those with low observability, and train imitation learning policies on the retained data. Empirically, our scores generally rank demonstrations in agreement with human observability judgments across two simulated and four real-robot manipulation tasks. Across six manipulation tasks, FOCUS improves closed-loop policy success by an average of 20.5 percentage points over training on the full dataset while retaining only 60% of the demonstrations.",
+          "url": "https://arxiv.org/abs/2612.29411v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.29411v1",
+          "published": "2026-12-17T18:56:28Z",
+          "updated": "2026-12-17T18:56:28Z",
+          "categories": [
+            "cs.RO",
+            "cs.AI"
+          ],
+          "primary_category": "cs.RO"
+        },
+        {
           "id": "2612.16126v1",
           "title": "Live Imitation: Robot Learning in Minutes",
           "authors": [
@@ -3034,27 +3057,6 @@
             "cs.RO"
           ],
           "primary_category": "cs.LG"
-        },
-        {
-          "id": "2611.37735v1",
-          "title": "Reinforcement Learning for VLAs Requires Updating Only a Single Layer",
-          "authors": [
-            "Yueru Jia",
-            "Perry Dong",
-            "Dorsa Sadigh",
-            "Chelsea Finn",
-            "Shanghang Zhang"
-          ],
-          "abstract": "Online reinforcement learning (RL) has shown promise for improving vision-language-action (VLA) models and unlocking new manipulation capabilities. While selective VLA fine-tuning has been studied under supervised learning, the trainable capacity required during online RL remains less understood. Unlike behavior cloning on fixed demonstrations, the action distribution used to train the VLA continually evolves through environment interaction. This raises the question: How much of a pretrained VLA must remain trainable during online RL? To investigate this question, we conduct a systematic layer-wise study in an online RL framework, where the VLA is fine-tuned alongside an edit policy and critic. Across five LIBERO tasks, updating a single action expert layer of $\u03c0_{0.5}$ at higher relative depth achieves performance comparable to full VLA transformer-block fine-tuning, with several layers exhibiting competitive results. Further analyses show that individual components within a single layer can support online adaptation, while localized updates induce attention redistribution across downstream frozen layers, revealing changes in network computation beyond the updated layer. We observe similar trends across two additional VLA architectures, MolmoAct2 and GR00T-N1.6. On three real-world precision manipulation tasks, single-layer adaptation achieves 30/30 successful trials per task, matching full VLA fine-tuning under the same online RL framework.",
-          "url": "https://arxiv.org/abs/2611.37735v1",
-          "pdf_url": "https://arxiv.org/pdf/2611.37735v1",
-          "published": "2026-11-27T16:48:53Z",
-          "updated": "2026-11-27T16:48:53Z",
-          "categories": [
-            "cs.RO",
-            "cs.LG"
-          ],
-          "primary_category": "cs.RO"
         }
       ]
     },
@@ -3400,6 +3402,44 @@
       "paper_count": 5,
       "papers": [
         {
+          "id": "2612.27404v1",
+          "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+          "authors": [
+            "Jin Hyeon Kim",
+            "Seonghu Jeon",
+            "Hyunkoo Lee",
+            "Tongmin Kim",
+            "Junsu Kim",
+            "MinSeo Kim",
+            "Jiwon Kang",
+            "Junhyeok Choi",
+            "Suhwan Choi",
+            "Jaeyoon Jung",
+            "Woojin Cheong",
+            "Jaeeun Lee",
+            "Kyochul Jang",
+            "Jisang Han",
+            "Hyeongmin Lee",
+            "Yuke Zhu",
+            "Danfei Xu",
+            "Jiajun Wu",
+            "Marc Pollefeys",
+            "Sunghwan Hong",
+            "Youngjae Yu",
+            "Seungryong Kim",
+            "Yunsung Lee"
+          ],
+          "abstract": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear. We introduce COOK-E (COllaborative Open Kitchen-Evaluation), an HRC benchmark comprising five long-horizon kitchen tasks designed to capture the diverse challenges of real-world collaboration, including sequential and parallel collaboration, fine-grained manipulation, time-dependent constraints, and shared-resource constraints. We develop an adaptive human partner that integrates a vision-language model (VLM) with a custom-built state engine to facilitate dynamic collaboration. Evaluations of frontier generalist embodied agents, including GPT-6 Astra, Gemini 4 Argon, Claude Opus 5.5, and Claude Fable 5.2, as well as vision-language-action (VLA) models, show that, on average, human-robot teams perform worse than humans working alone in both simulation and the real world. These robot failures do not arise from a single capability bottleneck but rather from the compounding effects of imprecise manipulation, insufficient planning, and high inference latency, which collectively obstruct shared workspaces and require human recovery. Our metrics capture episode completion, team efficiency, human burden, human delayed time, robot contribution, and robot response, providing a comprehensive assessment of collaborative performance.",
+          "url": "https://arxiv.org/abs/2612.27404v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.27404v1",
+          "published": "2026-12-16T19:04:53Z",
+          "updated": "2026-12-16T19:04:53Z",
+          "categories": [
+            "cs.RO"
+          ],
+          "primary_category": "cs.RO"
+        },
+        {
           "id": "2612.23368v1",
           "title": "What Does an LLM Know about a Corgi? Discovering Interpretable Visual Properties through Self-Guided Counterexample Reasoning",
           "authors": [
@@ -3540,29 +3580,6 @@
             "cs.RO"
           ],
           "primary_category": "cs.RO"
-        },
-        {
-          "id": "2612.01356v1",
-          "title": "VeriScope: Measuring Verification-Ready Verilog Artifacts",
-          "authors": [
-            "Wei Zhang",
-            "Jian Yang",
-            "Jiajun Wu",
-            "Junhang Cheng",
-            "Chufan He",
-            "Yihang Lou",
-            "Xianglong Liu"
-          ],
-          "abstract": "Large language models (LLMs) are increasingly used in hardware-oriented coding workflows, yet open resources for evaluating first-pass RTL beyond execution remain limited. We present VeriScope, an open benchmark and evaluation suite of 568 problems spanning basic combinational gates through module-level designs and a 95-task L4+ top-end slice (92 L4 system tasks plus 3 L5 stress tests). A developer agent receives a natural-language task brief, returns a single RTL draft, and that artifact is evaluated through objective execution plus RTL-level and artifact-level review incorporating waveform and circuit evidence. Across 26 public models plus two 32B calibration baselines, the best systems reach about 84/100 combined score on the full benchmark but drop to the high 70s on L3-L4+. The 60/40 combined leaderboard largely tracks functional execution (Spearman 0.998 with a functional-only ranking), while artifact scores are most useful as a post-simulation screening signal: 29.6% of L3-L4+ simulation-passing submissions receive artifact score below 6 and therefore need additional verification evidence. A 100-sample manual taxonomy of such disagreements finds 70% testbench coverage gaps, 12% real RTL defects, and 18% judge hallucinations (Wilson 95% intervals reported in the analysis), showing that artifact review surfaces both under-tested passes and model defects, but should not be treated as a standalone leaderboard refinement.",
-          "url": "https://arxiv.org/abs/2612.01356v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.01356v1",
-          "published": "2026-12-01T09:21:38Z",
-          "updated": "2026-12-01T09:21:38Z",
-          "categories": [
-            "cs.SE",
-            "cs.AI"
-          ],
-          "primary_category": "cs.SE"
         }
       ]
     },
@@ -3850,6 +3867,28 @@
       "paper_count": 5,
       "papers": [
         {
+          "id": "2612.28126v1",
+          "title": "Acoustic-Video Perception for Robot Manipulation with Occluded Contact Dynamics",
+          "authors": [
+            "Daehwa Kim",
+            "Yolanda X. Zhu",
+            "Shuangyu Xie",
+            "Uksang Yoo",
+            "Justin Kerr",
+            "Kaiyuan Chen",
+            "Ken Goldberg"
+          ],
+          "abstract": "Almost all manipulation tasks involve occluded contact dynamics: it is inherently difficult to visually observe detailed surface contacts as they are created and changed. Consider grasping, assembly, or pushing -- even a planar task like \"Push T\" hides the contact between object and surface. In some cases, occluded contact generates perceptible vibroacoustic sound through friction and provides useful contact information. In this paper, we explore how a low-cost \"acoustic camera\" can perceive occluded contact dynamics to enhance robot manipulation. We use microphone array beamforming to localize sound over time onto the 2D image plane of an RGB camera, producing a spatially aligned representation we call Acoustic Video. We present two approaches, AV-Attention and AV-History, for training manipulation policies with Acoustic Video using an encoder-only Action Chunking Transformer. Across five contact-rich manipulation tasks, experiments suggest that acoustic video can improve task success rate by 21.0% and progress by 16.1% on average compared to a vision-only baseline and a conventional mono-channel audio approach. Video figures are available at https://daehwakim.com/av-robot.",
+          "url": "https://arxiv.org/abs/2612.28126v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.28126v1",
+          "published": "2026-12-17T07:54:41Z",
+          "updated": "2026-12-17T07:54:41Z",
+          "categories": [
+            "cs.RO"
+          ],
+          "primary_category": "cs.RO"
+        },
+        {
           "id": "2612.23116v1",
           "title": "AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing",
           "authors": [
@@ -3940,76 +3979,6 @@
           "pdf_url": "https://arxiv.org/pdf/2612.06252v2",
           "published": "2026-12-03T18:43:37Z",
           "updated": "2026-12-07T18:57:35Z",
-          "categories": [
-            "cs.RO"
-          ],
-          "primary_category": "cs.RO"
-        },
-        {
-          "id": "2612.04362v1",
-          "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
-          "authors": [
-            "Chengyang Li",
-            "Bai Xu",
-            "Chi Su",
-            "Anqi Li",
-            "Haowen Sun",
-            "Kui Wu",
-            "Li Lin",
-            "Yiming Shi",
-            "Jinshan Ren",
-            "Fengrui Tian",
-            "Chenhao Li",
-            "Maximilian Schmitz",
-            "Zhiyang Dou",
-            "Zhen Wu",
-            "Zihan Wang",
-            "Shuangyu Xie",
-            "Kaiyuan Chen",
-            "Yuxin Chen",
-            "Thomas Tian",
-            "Boris Ivanovic",
-            "Yi Ru Wang",
-            "Kolento Hou",
-            "Yuxuan Kuang",
-            "Xiangtong Yao",
-            "Yi Xie",
-            "Jiahui Lei",
-            "Wentao Zhu",
-            "Yizhou Wang",
-            "Yueqi Duan",
-            "Mingsheng Long",
-            "Mingyu Ding",
-            "Alois Knoll",
-            "Jan Peters",
-            "Danica Kragic",
-            "Aude Billard",
-            "Robert Katzschmann",
-            "Dhruv Shah",
-            "Wojciech Matusik",
-            "Marco Pavone",
-            "Abhishek Gupta",
-            "Dieter Fox",
-            "Masayoshi Tomizuka",
-            "Ken Goldberg",
-            "Jitendra Malik",
-            "Zhaoshuo Li",
-            "C. Karen Liu",
-            "Jiajun Wu",
-            "Jianfei Yang",
-            "Shuran Song",
-            "Linxi \"Jim\" Fan",
-            "Ming-Yu Liu",
-            "Pieter Abbeel",
-            "Jialong Wu",
-            "Fangfu Liu",
-            "Jiangran Lyu"
-          ],
-          "abstract": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.",
-          "url": "https://arxiv.org/abs/2612.04362v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.04362v1",
-          "published": "2026-12-02T18:59:55Z",
-          "updated": "2026-12-02T18:59:55Z",
           "categories": [
             "cs.RO"
           ],
@@ -4756,6 +4725,28 @@
       "paper_count": 5,
       "papers": [
         {
+          "id": "2612.27881v1",
+          "title": "AutoGGO: LLM-Driven Auto Discovery of Guidance Graph for Lifelong Multi-Agent Path Finding",
+          "authors": [
+            "Yulun Zhang",
+            "Yimin Tang",
+            "Erdem B\u0131y\u0131k",
+            "Sven Koenig",
+            "Jiaoyang Li"
+          ],
+          "abstract": "Multi-Agent Path Finding (MAPF) seeks collision-free paths from agents' starts to their goals. Lifelong MAPF (LMAPF) continuously assigns agents new goals upon reaching their current ones. Prior work shows that optimizing a \\emph{guidance graph} can mitigate congestion and improve throughput, measured in goals reached per timestep. A guidance graph is a directed weighted graph encoding moves in both directions and waits, with edge weights specifying action costs. Existing Guidance Graph Optimization (GGO) methods use evolutionary algorithms (EAs), treating the multi-robot system as a black box and optimizing edge weights through random mutation to maximize throughput. However, EA struggles in high dimensions, and optimized graphs lack explainability. We investigate large language models (LLMs) for automatically generating guidance graphs and ask three questions. (1) Can LLMs understand GGO and discover novel GGO methods that outperform the state of the art? (2) Can these methods transfer zero-shot to unseen larger graphs with similar topology? (3) Can LLMs discover explainable GGO methods that inform future GGO and LMAPF research? We present AutoGGO, a framework using LLMs to discover and test GGO methods that construct guidance graphs directly or iteratively refine them using LMAPF simulation feedback. The best LLM-discovered guidance graphs improve throughput over the state of the art on five of six maps, by up to 36.5\\%. One discovered warehouse method generalizes to larger warehouses with similar layouts, improving throughput by up to 24.0\\% over the state of the art. We summarize and discuss the key insights discovered by LLMs while designing these methods.",
+          "url": "https://arxiv.org/abs/2612.27881v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.27881v1",
+          "published": "2026-12-17T04:23:39Z",
+          "updated": "2026-12-17T04:23:39Z",
+          "categories": [
+            "cs.MA",
+            "cs.AI",
+            "cs.RO"
+          ],
+          "primary_category": "cs.MA"
+        },
+        {
           "id": "2612.21253v1",
           "title": "Mix and Match: Amplifying Human Demonstrations with Mixed-Embodiment Data",
           "authors": [
@@ -4835,26 +4826,6 @@
             "cs.RO",
             "cs.CV",
             "cs.LG"
-          ],
-          "primary_category": "cs.RO"
-        },
-        {
-          "id": "2610.14577v1",
-          "title": "In View or Out of View? A Vision-Aware Filter that Infers and Reacts to the Human's Field of View",
-          "authors": [
-            "Mengxue Fu",
-            "Ya-Chuan Hsu",
-            "Yinlong Dai",
-            "Erdem B\u0131y\u0131k",
-            "Dylan P. Losey"
-          ],
-          "abstract": "During human-robot interaction, sight plays an important role. When the human sees a robot, they can observe the robot's actions and better predict the robot's future behaviors. Conversely, when the human cannot see the robot, they become uncertain about the robot's intent and plans. In this paper, we focus on the human's field of view. Existing human-aware planners either ignore this field of view and assume the human can observe the entire scene, or intentionally design their interactions so the robot is always visible to the human. By contrast, we enable robots to infer what the human has and has not seen during interaction, i.e., the human's field of view. We then apply this estimate as a vision-aware filter on the robot's actions. Given a nominal robot policy and a model of the interaction, we roll out the policy over a short horizon to see how the robot's state updates. We then reweight the actions based on how those actions impact the robot's predicted visibility: higher weights are assigned to actions that bring the robot into (or away from) the human's line of sight. In practice, our framework provides an online estimation and filtering process that repeatedly updates its understanding of the human's field of view and then locally perturbs robot actions based on the human's vision. We evaluate our vision-aware filter on robots that assist humans in collaborative cooking and coordinate with them in driving environments. Across simulations and a 12-participant user study, we find that our vision-aware filter changes both performance and preference: participants completed over three times as many subtasks with in-view assistance while cooking, and had fewer collisions with cars that purposely stayed out of their view while driving.",
-          "url": "https://arxiv.org/abs/2610.14577v1",
-          "pdf_url": "https://arxiv.org/pdf/2610.14577v1",
-          "published": "2026-10-10T04:52:04Z",
-          "updated": "2026-10-10T04:52:04Z",
-          "categories": [
-            "cs.RO"
           ],
           "primary_category": "cs.RO"
         }
@@ -5852,7 +5823,7 @@
       "paper_count": 5,
       "papers": [
         {
-          "id": "2612.22483v2",
+          "id": "2612.22483v3",
           "title": "Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents",
           "authors": [
             "Zhaolin Sun",
@@ -5865,11 +5836,11 @@
             "Hui Qian",
             "Alex Wong"
           ],
-          "abstract": "Language models can now operate robots: they look through the robot's cameras, write control code, and read back what happened. Yet manipulation is metric. A plug meets its socket within millimetres, and images do not say where things are. We present Uni-StereoX, a robot-use agent whose perception, planning and manipulation share one state: a metric 3D point cloud that the robot builds online from the ordinary motion of its RGB wrist cameras, without a depth sensor. Every point records how precisely and how recently it was measured, points contradicted by newer views are removed, and space that was never seen stays empty. The controller moves and grasps against this cloud, and the language-model planner queries the same cloud as measurements and as metric views. On the RoboDojo Agent tasks, without task-specific training, Uni-StereoX with GPT-6.3 Astra obtains a graded score of 91.02 out of 100, and 92.13 on the precision tasks, where contact, insertion and alignment depend most on local geometry.",
-          "url": "https://arxiv.org/abs/2612.22483v2",
-          "pdf_url": "https://arxiv.org/pdf/2612.22483v2",
+          "abstract": "Language models can now operate robots: they look through the robot's cameras, write control code, and read back what happened. Yet manipulation is metric. A plug meets its socket within millimetres, and images do not say where things are. We present Uni-MapX, a robot-use agent whose perception, planning and manipulation share one state: a metric 3D point cloud built online from RGB wrist-camera motion, without a depth sensor. Each point records its precision and recency; contradicted points are removed, and unseen space stays empty. The controller acts and previews against this cloud, while the planner queries it as measurements and metric views before committing to motion. On the RoboDojo Agent tasks without task-specific training, Uni-MapX scores 98.58/100 with GPT-6.3 Astra (98.7% success) and 92.36 with Gemini 4 Neon, both above all entries on the public Agent board. Complete code and raw evaluation data are available at https://github.com/zhaolin-Sun-AI/Uni-MapX.",
+          "url": "https://arxiv.org/abs/2612.22483v3",
+          "pdf_url": "https://arxiv.org/pdf/2612.22483v3",
           "published": "2026-12-14T15:26:21Z",
-          "updated": "2026-12-15T06:44:21Z",
+          "updated": "2026-12-17T07:21:38Z",
           "categories": [
             "cs.RO",
             "cs.AI",
