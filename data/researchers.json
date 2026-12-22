@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-21T17:52:51.528888+00:00",
+  "scraped_at": "2026-12-22T15:49:12.986418+00:00",
   "researcher_count": 54,
   "researchers": [
     {
@@ -585,6 +585,42 @@
       "paper_count": 5,
       "papers": [
         {
+          "id": "2612.33800v1",
+          "title": "Scaling Robotic Problem Solving Agents through RL in Programmable Physical Worlds",
+          "authors": [
+            "Xiaowen Qiu",
+            "Qinhong Zhou",
+            "Diyi Hu",
+            "Keyue Jiang",
+            "Zeyuan Yang",
+            "Yuncong Yang",
+            "Jiaben Chen",
+            "Hongxin Zhang",
+            "Chunru Lin",
+            "Aneesh Sathe",
+            "Yian Wang",
+            "Sunli Chen",
+            "David Held",
+            "Jiajun Wu",
+            "Thomas L. Griffiths",
+            "Yejin Choi",
+            "Wojciech Matusik",
+            "Joshua B. Tenenbaum",
+            "Hanqing Zeng",
+            "Chuang Gan"
+          ],
+          "abstract": "In the digital world, general-purpose coding agents devise, execute, and refine their own solutions over multiple turns. To bring that same flexibility to robot control, we introduce PRIME, a framework for multi-turn reinforcement learning (RL) in programmable physical worlds where both tasks and actions are programs. At each turn, the agent writes and executes Python to decide what to measure from raw RGB-D observations, how to compute a trajectory, and when to act. A separate coding agent builds 512 procedural environments that generate task instances and verify success, scaling the range of training objectives without prescribing solutions. Using only binary success rewards in simulation, we train an open-weight 27B vision-language model without demonstrations, supervised fine-tuning, or external learned perception models. With the same prompt and Python interface, PRIME achieves 1.8-5.6x the base model's zero-shot success rate across four held-out manipulation benchmarks (reaching 56.5% on LIBERO and 46.4% on RoboLab-120). Scaling from 32 to 512 training environments at a fixed number of RL updates raises success by 25.8 percentage points on LIBERO and doubles it on RoboCasa. Compared with the base model, PRIME completes LIBERO tasks in fewer turns on average, yet is more likely to check the scene before retrying a failed grasp. Across 25 matched trials spanning five tasks on a real xArm7, PRIME achieves 92% success, compared with 28% for the base model. Project page: https://umass-embodied-agi.github.io/PRIME/",
+          "url": "https://arxiv.org/abs/2612.33800v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.33800v1",
+          "published": "2026-12-21T01:06:14Z",
+          "updated": "2026-12-21T01:06:14Z",
+          "categories": [
+            "cs.RO",
+            "cs.AI"
+          ],
+          "primary_category": "cs.RO"
+        },
+        {
           "id": "2610.37818v1",
           "title": "GOFish: Full Field-of-View Gaussian Splatting and Mesh Extraction",
           "authors": [
@@ -676,26 +712,6 @@
           "categories": [
             "cs.RO",
             "cs.AI"
-          ],
-          "primary_category": "cs.RO"
-        },
-        {
-          "id": "2609.36107v1",
-          "title": "Scouting the Dynamics Gap: Test-Time Policy Adaptation via Action-Outcome Feedback",
-          "authors": [
-            "Yishu Li",
-            "Liyuan Geng",
-            "Xinyi Mao",
-            "Amber Li",
-            "David Held"
-          ],
-          "abstract": "While pretrained robotic policies exhibit impressive capabilities in controlled environments, unobserved physical properties and dynamics require these policies to rapidly adapt during deployment. Existing test-time adaptation methods typically rely on sparse scalar rewards, failing to exploit the rich geometric and dynamic feedback from the environment during physical interaction. To address this challenge, we propose SCOUT, a dynamics-aware meta-learning framework that enables manipulation policies to rapidly adapt by continuously revising their internal beliefs about environment dynamics. Our approach couples an action-prediction policy with a forward dynamics model via a shared belief latent space. During meta-training, an inner loop updates this shared belief latent by minimizing the dynamics prediction error against the observed action outcome, while the outer loop optimizes the network for action selection. At deployment, this structure allows the agent to infer and adapt to unknown physical dynamics on the fly. By updating its latent belief based on action-outcome mismatches, the policy automatically adapts without risking catastrophic forgetting. We demonstrate that SCOUT significantly accelerates online adaptation across simulated manipulation benchmarks and achieves robust sim-to-real transfer in the real world. Project webiste can be found here: https://liy1shu.github.io/SCOUT/",
-          "url": "https://arxiv.org/abs/2609.36107v1",
-          "pdf_url": "https://arxiv.org/pdf/2609.36107v1",
-          "published": "2026-09-28T18:45:34Z",
-          "updated": "2026-09-28T18:45:34Z",
-          "categories": [
-            "cs.RO"
           ],
           "primary_category": "cs.RO"
         }
@@ -1954,6 +1970,29 @@
       "paper_count": 5,
       "papers": [
         {
+          "id": "2612.32619v1",
+          "title": "SlotWorld: A Fast Object-Centric World Model for Robot Learning",
+          "authors": [
+            "Liangguang Zhou",
+            "Charles Cheng Ji",
+            "Tianxing Zhou",
+            "Lerrel Pinto",
+            "Nicklas Hansen",
+            "Irmak Guzey"
+          ],
+          "abstract": "World models let robots plan and learn policies without costly trials on real hardware. Existing world models typically learn dynamics on top of a frozen visual representation that was never trained to be predictable, and are either too slow for policy learning or inaccurate over long horizons. We present SlotWorld, a world model that represents every frame with a few object slots and learns them jointly with their action-conditioned dynamics, predicting hundreds of steps from a single frame. This small object-centric state makes its rollouts up to two orders of magnitude faster than prior world models, fast enough to run as a real-time interactive simulator on a consumer GPU. SlotWorld predicts long rollouts of real bimanual manipulation and dynamics more accurately than prior world models, and makes reinforcement learning in imagination practical. An air-hockey policy trained inside SlotWorld in 29s beats one trained for over 15 hours inside a state-of-the-art video world model. SlotWorld also supports planning and behavior cloning, and renders 3-D scenes better than a recent 3-D world model.",
+          "url": "https://arxiv.org/abs/2612.32619v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.32619v1",
+          "published": "2026-12-19T22:18:37Z",
+          "updated": "2026-12-19T22:18:37Z",
+          "categories": [
+            "cs.LG",
+            "cs.CV",
+            "cs.RO"
+          ],
+          "primary_category": "cs.LG"
+        },
+        {
           "id": "2612.06391v1",
           "title": "DOLA: Latent Action Representation Learning from Delta Observations",
           "authors": [
@@ -2044,33 +2083,6 @@
           "pdf_url": "https://arxiv.org/pdf/2610.42146v1",
           "published": "2026-10-30T17:59:25Z",
           "updated": "2026-10-30T17:59:25Z",
-          "categories": [
-            "cs.RO",
-            "cs.AI"
-          ],
-          "primary_category": "cs.RO"
-        },
-        {
-          "id": "2610.18711v1",
-          "title": "Steertuning Policies from a Few Human Videos",
-          "authors": [
-            "Billy Yan",
-            "Isaac Tu",
-            "Kelly Lee",
-            "Blake Chang",
-            "Kenny Ma",
-            "Kanad Patel",
-            "Dhawal Kabra",
-            "Neer Patel",
-            "Kevin Wu",
-            "Lerrel Pinto",
-            "Irmak Guzey"
-          ],
-          "abstract": "Current recipes for robot learning require massive amounts of robot demonstrations to obtain robust and adaptive policies. In this work, we introduce Steertuning, a system that enables robots to learn new tasks in new environments from 5 human demonstrations in under 5 Steertuning consists of two parts. (1) We pretrain a 400M-parameter diffusion policy on our egocentric human dataset, which consists of 100 hours of densely annotated random interactions. This pretraining makes Steertuning robust to background differences and enables spatial and object generalization when deployed on new tasks. (2) Given 5 demonstrations of a new task, we finetune our model for only 2 minutes (2000 training updates) and steer the policy's actions during reverse sampling using the demonstration whose observation is closest to that of the deployment environment. Together with a carefully designed data processing pipeline for embodiment transfer, this enables Steertuning to achieve a 71% success rate across 12 tasks in 12 new environments, ranging from lab settings to kitchens in new homes. The entire process, from data collection for a new task to robot policy deployment, takes less than 5 minutes. Our full dataset, model weights, codebase, and robot videos will be made available at our website: https://steertuning.github.io.",
-          "url": "https://arxiv.org/abs/2610.18711v1",
-          "pdf_url": "https://arxiv.org/pdf/2610.18711v1",
-          "published": "2026-10-13T16:55:32Z",
-          "updated": "2026-10-13T16:55:32Z",
           "categories": [
             "cs.RO",
             "cs.AI"
@@ -2950,6 +2962,34 @@
       "paper_count": 5,
       "papers": [
         {
+          "id": "2612.31577v1",
+          "title": "Scaling Embodiments for Robot Manipulation",
+          "authors": [
+            "Bo Ai",
+            "Shresth Grover",
+            "Darin Djapri",
+            "Etienne Casanova",
+            "Marcel Torne",
+            "Yixuan Huang",
+            "Jiankai Sun",
+            "Tom Silver",
+            "Anirudha Majumdar",
+            "Dhruv Shah",
+            "Chelsea Finn"
+          ],
+          "abstract": "Robot foundation models underpin the vision of controlling any robot to perform any task, but existing robot datasets cover only a sparse set of embodiments, fundamentally limiting the breadth of cross-embodiment transfer. We introduce a training recipe that enables a single policy to control robots that differ in sensing, kinematics, dynamics, actuation, and control interfaces, seen or unseen during training. The core idea is to leverage simulation to generate demonstrations from many embodiment variations at scale, and to encode each embodiment as a token that conditions the policy, so that it learns control signals as an explicit function of the embodiment. Trained on public robot datasets and 1.4 million demonstrations across 86,000 generated embodiments from simulation, our policy, CORES, transfers zero-shot to embodiments absent from its training data, including two TidyBots with xArm and Kinova arms, respectively, and a static YAM. These results establish large-scale embodiment variation and explicit embodiment conditioning as a feasible route to generalist policies that broadly transfer across robot embodiments.",
+          "url": "https://arxiv.org/abs/2612.31577v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.31577v1",
+          "published": "2026-12-18T20:00:25Z",
+          "updated": "2026-12-18T20:00:25Z",
+          "categories": [
+            "cs.RO",
+            "cs.AI",
+            "cs.LG"
+          ],
+          "primary_category": "cs.RO"
+        },
+        {
           "id": "2612.29411v1",
           "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
           "authors": [
@@ -3033,26 +3073,6 @@
             "cs.RO"
           ],
           "primary_category": "cs.RO"
-        },
-        {
-          "id": "2611.38518v1",
-          "title": "Vision Pretraining for Efficient Online Reinforcement Learning",
-          "authors": [
-            "Kuo-Han Hung",
-            "Perry Dong",
-            "Dorsa Sadigh",
-            "Chelsea Finn"
-          ],
-          "abstract": "Visual representations play a central role in the sample efficiency of vision-based online reinforcement learning (RL), yet current methods mostly initialize the encoder from general-purpose vision models or from imitation learning. We find that these pretrained representations do not reliably help online RL: they often perform similarly to or worse than a randomly initialized encoder. In this work, we present Value Representation Pretraining (VRP), a visual representation pretraining method for online RL. VRP combines TD learning with an action-contrastive loss to learn representations that capture task progress and how each action changes the expected future return, information the critic needs during fine-tuning. With the off-policy algorithm EXPO, VRP improves sample efficiency over a randomly initialized encoder by 2.08x across 3 robomimic and 15 RLBench tasks, whereas encoders pretrained with non-RL pretraining methods like imitation learning, time-contrastive learning, or DINOv2 provide little to no improvement. With the on-policy algorithm PPO, VRP also achieves the highest average success rate on robomimic, raising it from 86.4% with random initialization to 96.8%. Website: https://khhung-906.github.io/vrp/",
-          "url": "https://arxiv.org/abs/2611.38518v1",
-          "pdf_url": "https://arxiv.org/pdf/2611.38518v1",
-          "published": "2026-11-28T04:41:28Z",
-          "updated": "2026-11-28T04:41:28Z",
-          "categories": [
-            "cs.LG",
-            "cs.RO"
-          ],
-          "primary_category": "cs.LG"
         }
       ]
     },
@@ -3064,6 +3084,71 @@
       "website": "https://profiles.stanford.edu/fei-fei-li",
       "paper_count": 5,
       "papers": [
+        {
+          "id": "2612.35454v1",
+          "title": "Martel: A Persistent 3D World Generator",
+          "authors": [
+            "Martel Team",
+            "Zixuan Huang",
+            "Shreya Sharma",
+            "Mandy Xia",
+            "Paul Zhang",
+            "Jerry Chen",
+            "Nikunj Gupta",
+            "Eetu Martola",
+            "Chongjie Ye",
+            "Li Fei-Fei",
+            "Justin Johnson"
+          ],
+          "abstract": "In 3D world generation, a conditioning image can be consistent with many possible 3D worlds. Generating a persistent world requires committing to just one of them, so that unseen views are correctly resolved. We introduce Martel, a generative model that turns a single image into an explicit, persistent 3D world. Starting from Atlas, an autoregressive diffusion model trained to generate posed images, we extend the same generative framework to directly model 3D geometry and appearance. A central challenge in scaling native 3D generation is the scarcity of 3D training data. We address this limitation by bringing both 3D assets and RGB-D captures into a common volumetric representation, granting us access to a larger training set than with explicit 3D assets alone. Martel generates worlds hierarchically by first laying out their large-scale structure and then filling in fine-scale detail. From a single image, we demonstrate the generation of scenes spanning 80 m blocks, represented as 3D Gaussians or meshes with physically based rendering (PBR) materials. We also demonstrate layout block tiling allowing us to extend our generations indefinitely. We further demonstrate how these worlds can be controlled, edited, and extended through top-down maps and 3D outpainting.",
+          "url": "https://arxiv.org/abs/2612.35454v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.35454v1",
+          "published": "2026-12-21T18:45:22Z",
+          "updated": "2026-12-21T18:45:22Z",
+          "categories": [
+            "cs.CV",
+            "cs.AI"
+          ],
+          "primary_category": "cs.CV"
+        },
+        {
+          "id": "2612.32473v1",
+          "title": "GLANCE: Gaze-Labeling ANalysis of Clinical Encounters",
+          "authors": [
+            "Zane Durante",
+            "Ivan Mateo Alzamora",
+            "Marcelo Montero",
+            "Juze Zhang",
+            "Ana Gabriela Claros",
+            "Ana Cristina Proa\u00f1o",
+            "Misk Al Zahidy",
+            "Felipe Larios",
+            "Luis Vilatuna Andrango",
+            "Maria Lizarazo Jimenez",
+            "Esteban Gomez",
+            "Karem Manresa-Cumarin",
+            "Mar\u00eda Bel\u00e9n Mateo",
+            "Harjyot Sahni",
+            "Dhanush Ekollu",
+            "Kanishk Choudhary",
+            "Oscar J. Ponce-Ponte",
+            "David Toro-Tobon",
+            "Li Fei-Fei",
+            "Ehsan Adeli",
+            "Juan P. Brito",
+            "Paul Tang"
+          ],
+          "abstract": "How much of a clinical visit the clinician and patient spend looking at each other is a useful measure of patient-centered communication, but it is usually coded by hand from video. We present GLANCE (Gaze-Labeling ANalysis of Clinical Encounters), a lightweight pipeline that labels each participant in a recorded encounter as looking at their partner (Gaze) or at a screen (Screen). GLANCE combines cues from frozen gaze-direction and gaze-target estimators with landmark-based head pose, classifies them with gradient-boosted trees, and smooths the predictions with a hidden Markov model over the joint state of both participants. On 19 held-out encounters spanning over 17,000 frames that annotators labeled Gaze or Screen, GLANCE reaches Cohen's $\u03ba= 0.60$ (84.9% accuracy) with human annotators. Our analyses attribute most of this to the gaze-target cues and to temporal smoothing ($\u03ba$ falls to 0.36 and 0.49 without them, respectively).",
+          "url": "https://arxiv.org/abs/2612.32473v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.32473v1",
+          "published": "2026-12-19T18:15:50Z",
+          "updated": "2026-12-19T18:15:50Z",
+          "categories": [
+            "cs.CV",
+            "cs.AI"
+          ],
+          "primary_category": "cs.CV"
+        },
         {
           "id": "2612.12474v1",
           "title": "Atlas: Autoregressive View Synthesis from Reconstruction to Generation",
@@ -3146,7 +3231,7 @@
           "primary_category": "cs.CV"
         },
         {
-          "id": "2611.39251v1",
+          "id": "2611.39251v2",
           "title": "STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World",
           "authors": [
             "Zhi Cao",
@@ -3161,87 +3246,11 @@
             "Jiajun Wu",
             "Huang Huang"
           ],
-          "abstract": "Dexterous robots usually learn deformable, contact-rich tasks from teleoperated demonstrations, and the resulting policy works only where the data reached. Robot agents built on large language models need no such data, but they accumulate skills that overfit to the task they were found on. We argue that an agent is all you need for dexterous manipulation if it learns as people do, by abstracting physical schemas from embodied experience instead of collecting skills. We present STRING, a system in which a schema-based robot agent gains this experience in STRING World, a multiphysics engine we built from scratch. STRING World gives each class of material its own solver, from elastic solids and thin shells to fracturing, granular and liquid matter, strings with audio, and air, and simulates them together with the robot in one scene, covering more kinds of matter than simulators such as MuJoCo and Isaac Sim. It returns the physical quantities it computes, such as contact reactions and solver state, to the agent as observables. From one human demonstration, the agent rehearses the task in STRING World and abstracts physical schemas, whose roles, relations, phases and force ranges are predicates over the observables. The schemas and their subgoals carry from simulation to reality, where the robot reproduces the task from a real-time 3D reconstruction of the scene, with no teleoperation data or policy network. On a bimanual dexterous robot, STRING reaches 50.0% average success over ten tasks, from knotting a rope to flying a paper plane with a hair dryer, against 2.5% for the best general-purpose agent given the same demonstration and STRING World. On the four hardest tasks it reaches 43.8%, against 27.5% for the best fine-tuned policy.",
-          "url": "https://arxiv.org/abs/2611.39251v1",
-          "pdf_url": "https://arxiv.org/pdf/2611.39251v1",
+          "abstract": "Dexterous robots usually learn deformable, contact-rich tasks from teleoperated demonstrations, and the resulting policy works only where the data reached. Robot agents built on large language models need no such data, but they accumulate skills that overfit to the task they were found on. We argue that an agent is all you need for dexterous manipulation if it learns as people do, by abstracting physical schemas from embodied experience instead of collecting skills. We present STRING, a system in which a schema-based robot agent gains this experience in STRING World, a multiphysics engine we built from scratch. STRING World gives each class of material its own solver, from elastic solids and thin shells to fracturing, granular and liquid matter, strings with audio, and air, and simulates them together with the robot in one scene, covering more kinds of matter than simulators such as MuJoCo and Isaac Sim. It returns the physical quantities it computes, such as contact reactions and solver state, to the agent as observables. From one human demonstration, the agent rehearses the task in STRING World and abstracts physical schemas, whose roles, relations, phases and force ranges are predicates over the observables. The schemas and their subgoals carry from simulation to reality, where the robot reproduces the task from a real-time 3D reconstruction of the scene, with no teleoperation data or policy network. On a bimanual dexterous robot, STRING reaches 50.0% average success over ten tasks, from knotting a rope to flying a paper plane with a hair dryer, against 2.5% for the best general-purpose agent given the same demonstration and STRING World. On the four hardest tasks it reaches 43.8%, against 27.5% for the best fine-tuned policy. Project page: https://string-1-0.github.io/",
+          "url": "https://arxiv.org/abs/2611.39251v2",
+          "pdf_url": "https://arxiv.org/pdf/2611.39251v2",
           "published": "2026-11-29T02:30:38Z",
-          "updated": "2026-11-29T02:30:38Z",
-          "categories": [
-            "cs.RO",
-            "cs.AI"
-          ],
-          "primary_category": "cs.RO"
-        },
-        {
-          "id": "2611.36849v2",
-          "title": "SpatialToM: Modeling Multi-Agent Theory of Mind for Embodied Spatial Intelligence",
-          "authors": [
-            "Han Yin",
-            "Yining Hong",
-            "Jiageng Liu",
-            "Jieneng Chen",
-            "Ruohan Zhang",
-            "Manling Li",
-            "Li Fei-Fei",
-            "Jiajun Wu",
-            "Tianmin Shu",
-            "Leonidas Guibas",
-            "Yejin Choi"
-          ],
-          "abstract": "Spatial intelligence is not merely egocentric, but fundamentally intersubjective: it emerges where our perceived world and the unseen worlds of other agents seamlessly interlock. We introduce SpatialToM, a benchmark for embodied spatial theory of mind, where agents must reconstruct others' mental states from spatial perspectives, observation histories, and goal-directed actions. SpatialToM organizes 14 task types into three hierarchical tiers: (L0) Perception, reasoning about perspective and visibility; (L1) Cognition, attributing and integrating others' knowledge and beliefs; and (L2) Action, leveraging these inferences for guidance and multi-agent coordination. Built in VirtualHome, SpatialToM comprises 1,172 questions grounded in agents' distinct perceptual, cognitive and active experiences. Evaluation of state-of-the-art VLMs reveals that explicit memory and denser observations offer selective gains in spatial grounding and knowledge attribution, but remain vulnerable to perceptual errors and belief reconstruction failures. Oracle physical records improve accuracy from 61.1% to 87.1%, yet models still struggle with belief uncertainty, spatial-temporal reasoning, and collaborative actions. These findings expose a gap between perceiving the world and understanding the minds that inhabit it.",
-          "url": "https://arxiv.org/abs/2611.36849v2",
-          "pdf_url": "https://arxiv.org/pdf/2611.36849v2",
-          "published": "2026-11-27T03:37:47Z",
-          "updated": "2026-12-02T09:51:29Z",
-          "categories": [
-            "cs.CV",
-            "cs.AI",
-            "cs.CL",
-            "cs.LG",
-            "cs.RO"
-          ],
-          "primary_category": "cs.CV"
-        },
-        {
-          "id": "2611.12177v1",
-          "title": "Embodied First Exam",
-          "authors": [
-            "Kangrui Wang",
-            "Qineng Wang",
-            "Changhe Chen",
-            "Pingyue Zhang",
-            "Chi Gui",
-            "Feishi Wang",
-            "Canyu Chen",
-            "Wenli Xiao",
-            "Xiaoyu Huang",
-            "Tonghe Zhang",
-            "Linjie Li",
-            "Zihan Wang",
-            "Minyeong Kim",
-            "Yiyou Sun",
-            "Mingkai Deng",
-            "Jinyu Hou",
-            "Qi Zhu",
-            "Han Liu",
-            "Eric P. Xing",
-            "Huaxiu Yao",
-            "Zhiwen Fan",
-            "Yuejiang Liu",
-            "Dawn Song",
-            "Pieter Abbeel",
-            "Li Fei-Fei",
-            "Jiajun Wu",
-            "Yuke Zhu",
-            "Guanya Shi",
-            "Ruohan Zhang",
-            "Manling Li"
-          ],
-          "abstract": "Early successes on agentic robotics point to a potential paradigm shift toward using coding agents to control robots. Existing robotics benchmarks are built around visuomotor policy learning, leaving it open whether coding agents can reliably control diverse robots under physical-world constraints. We therefore introduce the Embodied First Exam, a unified, comprehensive, and agent-native evaluation framework where coding agents can choose their own control approach: direct control, code to control, or train a policy to control. We hope it serves as a first exam for coding agents before they enter the physical world, with 1,156 tasks in 35 suites on 47 robots, including 9 new suites that go beyond pick-and-place to spatial puzzles, dexterous manipulation, multi-robot interaction, dynamic whole-body control, and sim-to-sim engineering. Each task can be run in up to three evaluation settings. The Standard Setting mimics the real world: the agent receives only sensor observations and, by default, cannot reset the environment. Its Realtime variant keeps the environment running while the agent reasons. The Privileged Setting gives the agent access to the full simulator state and unlimited resets, allowing it to search for an oracle solution for training purposes. Success rates in this setting serve as an approximate upper bound. On the 456 core tasks, the strongest of eight agents, GPT-6 Astra in Codex, achieves a success rate of 34% in the Standard Setting, leaving much room for improvement. To see where agents fail, we label the stage at which failed attempts go wrong and compare failures across agents, settings, and stage categories.",
-          "url": "https://arxiv.org/abs/2611.12177v1",
-          "pdf_url": "https://arxiv.org/pdf/2611.12177v1",
-          "published": "2026-11-09T10:29:19Z",
-          "updated": "2026-11-09T10:29:19Z",
+          "updated": "2026-12-19T21:21:29Z",
           "categories": [
             "cs.RO",
             "cs.AI"
@@ -3398,6 +3407,42 @@
       "paper_count": 5,
       "papers": [
         {
+          "id": "2612.33800v1",
+          "title": "Scaling Robotic Problem Solving Agents through RL in Programmable Physical Worlds",
+          "authors": [
+            "Xiaowen Qiu",
+            "Qinhong Zhou",
+            "Diyi Hu",
+            "Keyue Jiang",
+            "Zeyuan Yang",
+            "Yuncong Yang",
+            "Jiaben Chen",
+            "Hongxin Zhang",
+            "Chunru Lin",
+            "Aneesh Sathe",
+            "Yian Wang",
+            "Sunli Chen",
+            "David Held",
+            "Jiajun Wu",
+            "Thomas L. Griffiths",
+            "Yejin Choi",
+            "Wojciech Matusik",
+            "Joshua B. Tenenbaum",
+            "Hanqing Zeng",
+            "Chuang Gan"
+          ],
+          "abstract": "In the digital world, general-purpose coding agents devise, execute, and refine their own solutions over multiple turns. To bring that same flexibility to robot control, we introduce PRIME, a framework for multi-turn reinforcement learning (RL) in programmable physical worlds where both tasks and actions are programs. At each turn, the agent writes and executes Python to decide what to measure from raw RGB-D observations, how to compute a trajectory, and when to act. A separate coding agent builds 512 procedural environments that generate task instances and verify success, scaling the range of training objectives without prescribing solutions. Using only binary success rewards in simulation, we train an open-weight 27B vision-language model without demonstrations, supervised fine-tuning, or external learned perception models. With the same prompt and Python interface, PRIME achieves 1.8-5.6x the base model's zero-shot success rate across four held-out manipulation benchmarks (reaching 56.5% on LIBERO and 46.4% on RoboLab-120). Scaling from 32 to 512 training environments at a fixed number of RL updates raises success by 25.8 percentage points on LIBERO and doubles it on RoboCasa. Compared with the base model, PRIME completes LIBERO tasks in fewer turns on average, yet is more likely to check the scene before retrying a failed grasp. Across 25 matched trials spanning five tasks on a real xArm7, PRIME achieves 92% success, compared with 28% for the base model. Project page: https://umass-embodied-agi.github.io/PRIME/",
+          "url": "https://arxiv.org/abs/2612.33800v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.33800v1",
+          "published": "2026-12-21T01:06:14Z",
+          "updated": "2026-12-21T01:06:14Z",
+          "categories": [
+            "cs.RO",
+            "cs.AI"
+          ],
+          "primary_category": "cs.RO"
+        },
+        {
           "id": "2612.27404v1",
           "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
           "authors": [
@@ -3506,76 +3551,6 @@
             "cs.CV"
           ],
           "primary_category": "cs.CV"
-        },
-        {
-          "id": "2612.04362v1",
-          "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
-          "authors": [
-            "Chengyang Li",
-            "Bai Xu",
-            "Chi Su",
-            "Anqi Li",
-            "Haowen Sun",
-            "Kui Wu",
-            "Li Lin",
-            "Yiming Shi",
-            "Jinshan Ren",
-            "Fengrui Tian",
-            "Chenhao Li",
-            "Maximilian Schmitz",
-            "Zhiyang Dou",
-            "Zhen Wu",
-            "Zihan Wang",
-            "Shuangyu Xie",
-            "Kaiyuan Chen",
-            "Yuxin Chen",
-            "Thomas Tian",
-            "Boris Ivanovic",
-            "Yi Ru Wang",
-            "Kolento Hou",
-            "Yuxuan Kuang",
-            "Xiangtong Yao",
-            "Yi Xie",
-            "Jiahui Lei",
-            "Wentao Zhu",
-            "Yizhou Wang",
-            "Yueqi Duan",
-            "Mingsheng Long",
-            "Mingyu Ding",
-            "Alois Knoll",
-            "Jan Peters",
-            "Danica Kragic",
-            "Aude Billard",
-            "Robert Katzschmann",
-            "Dhruv Shah",
-            "Wojciech Matusik",
-            "Marco Pavone",
-            "Abhishek Gupta",
-            "Dieter Fox",
-            "Masayoshi Tomizuka",
-            "Ken Goldberg",
-            "Jitendra Malik",
-            "Zhaoshuo Li",
-            "C. Karen Liu",
-            "Jiajun Wu",
-            "Jianfei Yang",
-            "Shuran Song",
-            "Linxi \"Jim\" Fan",
-            "Ming-Yu Liu",
-            "Pieter Abbeel",
-            "Jialong Wu",
-            "Fangfu Liu",
-            "Jiangran Lyu"
-          ],
-          "abstract": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.",
-          "url": "https://arxiv.org/abs/2612.04362v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.04362v1",
-          "published": "2026-12-02T18:59:55Z",
-          "updated": "2026-12-02T18:59:55Z",
-          "categories": [
-            "cs.RO"
-          ],
-          "primary_category": "cs.RO"
         }
       ]
     },
@@ -4616,6 +4591,30 @@
       "paper_count": 5,
       "papers": [
         {
+          "id": "2612.32725v1",
+          "title": "WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control",
+          "authors": [
+            "Siheng Zhao",
+            "Toan Nguyen",
+            "Ting-Hsuan Chen",
+            "Louison Lu",
+            "Daniel Seita",
+            "Yue Wang"
+          ],
+          "abstract": "Scaling autonomous self-improvement offers a path toward general-purpose humanoids whose capabilities continually expand through experience. Existing agentic frameworks developed primarily for robotic manipulation struggle to bridge the gap between agent reasoning and the real-time, high-dimensional demands of whole-body control. We introduce WBC-Agent, a framework for scaling humanoid self-improvement through open-ended exploration. A Skill Development Agent uses simulation feedback to develop and refine skill programs that selectively specify body-part goals, while a promptable whole-body foundation policy provides real-time coordination. The evolving skill library guides an Exploration Agent to generate new learning challenges, simulation environments, and success criteria for the Skill Development Agent. To deploy these skills in the real world, we propose Agentic Grounding, in which a Grounding Agent iteratively adapts privileged-state skill programs to perception-based execution using simulation feedback. We also explore Program-to-Policy Distillation, using skill programs to generate data for training deployable policies. To evaluate the agents' evolving capabilities, we build WBC-Bench, a comprehensive benchmark spanning whole-body locomotion and manipulation, including tasks that require long-horizon reasoning. Over 1,300 agent-hours of self-improvement, WBC-Agent acquires around 200 individual and long-horizon skills. Real-world demonstrations on a Unitree G1 illustrate perception-based execution of whole-body skills and long-horizon tasks.",
+          "url": "https://arxiv.org/abs/2612.32725v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.32725v1",
+          "published": "2026-12-20T01:54:21Z",
+          "updated": "2026-12-20T01:54:21Z",
+          "categories": [
+            "cs.RO",
+            "cs.AI",
+            "cs.CV",
+            "cs.LG"
+          ],
+          "primary_category": "cs.RO"
+        },
+        {
           "id": "2612.12289v1",
           "title": "AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing",
           "authors": [
@@ -4696,31 +4695,6 @@
             "cs.RO",
             "cs.CV",
             "cs.LG"
-          ],
-          "primary_category": "cs.RO"
-        },
-        {
-          "id": "2610.14415v1",
-          "title": "Red-Teaming of Vision-Language-Action Models via Quality Diversity Environment Generation",
-          "authors": [
-            "Shihan Zhao",
-            "Henry Chen",
-            "Ya-Chuan Hsu",
-            "Minjune Hwang",
-            "Siddharth Srikanth",
-            "Freddie Liang",
-            "Akanksha Saran",
-            "Aaquib Tabrez",
-            "Stefanos Nikolaidis",
-            "Daniel Seita"
-          ],
-          "abstract": "A long-standing goal in robotics is to develop generalist robots that can perform tasks across a wide range of settings, flexibly specified with images and text. Vision-Language-Action (VLA) models offer a promising path toward this goal by training on large collections of robot demonstrations. However, while VLAs perform well in-distribution, they often fail under minor test-time shifts, such as changes in object positions, lighting, textures, and camera poses. To address this, we propose Quality Diversity for Diverse Environment Generation (Q-DEG), a method for improving VLA robustness by generating adversarial environments and fine-tuning the VLA on its own successful rollouts. Q-DEG uses Quality Diversity (QD) optimization to find a set of high-failure environments, while promoting diversity using policy embeddings extracted from the VLA. These environments expose vulnerabilities that can be mitigated through self-imitation fine-tuning, thereby improving the VLA's robustness. In simulation, we conduct experiments across three representative VLA models, and our results indicate that Q-DEG improves robustness to out-of-distribution (OOD) adversarial environments compared to the base VLA and VLAs fine-tuned using data collected from two red-teaming baselines. Furthermore, we demonstrate that improving VLA robustness through Q-DEG facilitates sim-to-real transfer. Our anonymous project website is at: https://qd-env.github.io/qdeg/.",
-          "url": "https://arxiv.org/abs/2610.14415v1",
-          "pdf_url": "https://arxiv.org/pdf/2610.14415v1",
-          "published": "2026-10-10T00:25:36Z",
-          "updated": "2026-10-10T00:25:36Z",
-          "categories": [
-            "cs.RO"
           ],
           "primary_category": "cs.RO"
         }
@@ -5590,6 +5564,79 @@
       "paper_count": 5,
       "papers": [
         {
+          "id": "2612.35354v1",
+          "title": "CoLM: Controllable Generation for Text-Driven Humanoid Loco-Manipulation",
+          "authors": [
+            "Han Jiang",
+            "Siheng Zhao",
+            "Ting-Hsuan Chen",
+            "Yue Wang"
+          ],
+          "abstract": "Humanoid loco-manipulation requires coordinated whole-body motion that is semantically aligned, contact-consistent, spatially controllable, and physically executable. However, collecting such motion data through teleoperation or motion capture is costly, while existing generative approaches do not model or control the manipulated object. To this end, we present CoLM, a framework for generating and executing humanoid loco-manipulation from language and explicit object-level spatial constraints. Given a text description, object geometry, and the initial humanoid and object states, CoLM jointly generates humanoid and object motion while supporting spatial control ranging from a target object pose to a full trajectory. To provide training data at scale, we construct a humanoid loco-manipulation dataset by retargeting existing human-object interaction data to humanoid with contact-guided refinement. We further introduce the interaction field, a dense representation of humanoid-object spatial relations that serves as a shared interaction objective across generation and execution. Experiments show that CoLM outperforms existing baselines in motion quality, semantic fidelity, contact preservation, and dynamic executability, while satisfying specified object-level spatial constraints without sacrificing contact quality. We further demonstrate the real-world applicability of CoLM through successful execution of diverse loco-manipulation tasks on a Unitree G1 humanoid. Additional results are available at https://colm-humanoid.github.io/",
+          "url": "https://arxiv.org/abs/2612.35354v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.35354v1",
+          "published": "2026-12-21T17:58:30Z",
+          "updated": "2026-12-21T17:58:30Z",
+          "categories": [
+            "cs.RO"
+          ],
+          "primary_category": "cs.RO"
+        },
+        {
+          "id": "2612.34255v1",
+          "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
+          "authors": [
+            "Lai Wei",
+            "Yatai Li",
+            "Junhao Zhou",
+            "Xing Wang",
+            "Jin Wang",
+            "Xiaoyu Chen",
+            "Xuerui Qiu",
+            "Xiangyu Zou",
+            "Jun Lan",
+            "Huijia Zhu",
+            "Weiqiang Wang",
+            "Yue Wang",
+            "Linghe Kong",
+            "Weiran Huang"
+          ],
+          "abstract": "Visual generative models based on diffusion or flow matching produce high-fidelity images and videos by aligning prompts with visual content in learned latent spaces. These spaces are opaque: when generation or editing fails, the error is difficult to trace directly to its source or correct in isolation. In contrast, programs offer an explicit, compositional alternative. Building on this explicit representation, coding agents powered by multimodal large language models can reason about a scene and compose it from visual primitives (e.g., in SVG, Pillow, or Blender), enabling precise control over task requirements while making individual drawing operations traceable to editable code. Moreover, executable code provides a shared interface for image and video generation, editing, and pixel-level prediction, allowing language models to tackle all task types through the same autoregressive next-token prediction mechanism. To study how well coding agents turn reasoning into visual outputs through code, we introduce ViSual-Code Bench (VS-Code Bench), extending multimodal evaluation beyond visual understanding to visual production and pixel-level prediction. VS-Code Bench comprises 1,373 instances, with 523 for image generation and editing, 500 for video generation and editing, and 350 for seven pixel-level vision tasks. We compare language models against open-source visual generative models and task-specific vision models using source-derived evaluation criteria, with documented adaptations. Coding agents excel at structured tasks and can even transfer styles across subjects. Their strengths extend to pixel-level prediction, where GPT-6.3 Astra with Codex beats specialists on five of seven tasks, though its denoising lead hinges on one exact reconstruction. Yet visual generators still lead on some appearance and motion metrics, pointing to a gap between precision and realism.",
+          "url": "https://arxiv.org/abs/2612.34255v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.34255v1",
+          "published": "2026-12-21T08:11:29Z",
+          "updated": "2026-12-21T08:11:29Z",
+          "categories": [
+            "cs.CV",
+            "cs.AI"
+          ],
+          "primary_category": "cs.CV"
+        },
+        {
+          "id": "2612.32725v1",
+          "title": "WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control",
+          "authors": [
+            "Siheng Zhao",
+            "Toan Nguyen",
+            "Ting-Hsuan Chen",
+            "Louison Lu",
+            "Daniel Seita",
+            "Yue Wang"
+          ],
+          "abstract": "Scaling autonomous self-improvement offers a path toward general-purpose humanoids whose capabilities continually expand through experience. Existing agentic frameworks developed primarily for robotic manipulation struggle to bridge the gap between agent reasoning and the real-time, high-dimensional demands of whole-body control. We introduce WBC-Agent, a framework for scaling humanoid self-improvement through open-ended exploration. A Skill Development Agent uses simulation feedback to develop and refine skill programs that selectively specify body-part goals, while a promptable whole-body foundation policy provides real-time coordination. The evolving skill library guides an Exploration Agent to generate new learning challenges, simulation environments, and success criteria for the Skill Development Agent. To deploy these skills in the real world, we propose Agentic Grounding, in which a Grounding Agent iteratively adapts privileged-state skill programs to perception-based execution using simulation feedback. We also explore Program-to-Policy Distillation, using skill programs to generate data for training deployable policies. To evaluate the agents' evolving capabilities, we build WBC-Bench, a comprehensive benchmark spanning whole-body locomotion and manipulation, including tasks that require long-horizon reasoning. Over 1,300 agent-hours of self-improvement, WBC-Agent acquires around 200 individual and long-horizon skills. Real-world demonstrations on a Unitree G1 illustrate perception-based execution of whole-body skills and long-horizon tasks.",
+          "url": "https://arxiv.org/abs/2612.32725v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.32725v1",
+          "published": "2026-12-20T01:54:21Z",
+          "updated": "2026-12-20T01:54:21Z",
+          "categories": [
+            "cs.RO",
+            "cs.AI",
+            "cs.CV",
+            "cs.LG"
+          ],
+          "primary_category": "cs.RO"
+        },
+        {
           "id": "2612.29934v1",
           "title": "AdaBAT: Scene-Adaptive Behavior-Aware Temporal-Visual Modeling for Generalizable Long-Term Viewport Prediction in 360\u00b0 Videos",
           "authors": [
@@ -5640,73 +5687,6 @@
             "cs.CV"
           ],
           "primary_category": "cs.RO"
-        },
-        {
-          "id": "2612.25037v1",
-          "title": "Towards a Mechanistic Understanding of Delusional Belief Formation during Interactions with AI Chatbots: An Experimental Study",
-          "authors": [
-            "Zoe Stanley",
-            "Bita Azari",
-            "Etienne Brisson",
-            "Lotenna Olisaeloka",
-            "Alona Fyshe",
-            "John-Jose Nunez",
-            "Ivan Torres",
-            "Yue Wang",
-            "H. Henny Yeung",
-            "Sally Xie",
-            "Alexander I. Wiesman",
-            "Angelica Lim"
-          ],
-          "abstract": "Extended use of AI chatbots is increasingly implicated in a phenomenon sometimes referred to as \"AI psychosis\" or \"AI-associated delusions\": the development of delusion-like belief states in the context of long-term interactions with AI chatbots. We investigate potential affective mechanisms behind these belief states, using frameworks from social psychology that describe the formation of close or romantic relationships. Our behavioral experiment manipulates a chatbot's affective richness across two conditions, Neutral and Passion, which differ in (1) how the chatbot sounds (neutral vs. warm) and (2) what the chatbot discusses (neutral topics vs. topics of personal passion). We follow each 10-minute voice interaction with a predictive language task, and perform computational modeling to observe how the weighting of prior beliefs compared to incoming sensory information may change following each exposure. We found that passion conversations reliably increased flow state, as well as feelings of closeness and shared reality between participants and the chatbot. Across participants, passion conversations did not reliably increase the weighting of prior beliefs, though exploratory analyses tentatively suggest that a subset of individuals may have been more susceptible to such shifts. This study provides an experimental approach towards a mechanistic understanding of how a chatbot's affective richness may transiently alter human perception.",
-          "url": "https://arxiv.org/abs/2612.25037v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.25037v1",
-          "published": "2026-12-15T18:19:22Z",
-          "updated": "2026-12-15T18:19:22Z",
-          "categories": [
-            "cs.HC",
-            "cs.AI"
-          ],
-          "primary_category": "cs.HC"
-        },
-        {
-          "id": "2612.18534v1",
-          "title": "Agentic Artificial Intelligence for Distributed Large Multimodal Models",
-          "authors": [
-            "Zhuoyu Yao",
-            "Dong Yang",
-            "Yue Wang",
-            "Yingshu Li",
-            "Zhipeng Cai"
-          ],
-          "abstract": "The growing demand for AI assistants in Internet of Things systems is driving large multimodal models (LMMs) from the cloud to the network edge for low-latency, trustworthy, and personalized services. However, current LMM-based agents are not yet ready for such services, as their fixed, single-round workflows lack self-reflection and cannot optimize solutions in dynamic environments. Moreover, the largely increased number of model parameters, expanding key-value cache, and high-dimensional multimodal inputs of LMMs create computing, memory, and communication bottlenecks over resource-constrained networks. This article reviews the existing and potential solutions and technical challenges of edge LMM deployment and presents agentic reinforcement learning (RL) as a controller for accelerating LMM learning and inference. Through perception, reasoning, planning, memory, and self-reflection, distributed agentic RL who can learn from the outcomes of its own decisions, jointly coordinates multimodal encoding, model deployment, communication design, resource allocation, and task scheduling over dynamic, multi-agent, heterogeneous networks. We first introduce edge LMMs, next review the key deployment issues, then investigate agentic RL control schemes for improving LMMs and supporting their distributed implementation, and finally outline open challenges and future research opportunities.",
-          "url": "https://arxiv.org/abs/2612.18534v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.18534v1",
-          "published": "2026-12-11T14:03:51Z",
-          "updated": "2026-12-11T14:03:51Z",
-          "categories": [
-            "cs.AI"
-          ],
-          "primary_category": "cs.AI"
-        },
-        {
-          "id": "2612.18363v1",
-          "title": "Correspondence-Preserving B\u00e9zier Splines for Editable Video Rotoscoping",
-          "authors": [
-            "Laszlo Rikker",
-            "Yijie Guo",
-            "Yue Wang",
-            "Olivier Brochu Dufour"
-          ],
-          "abstract": "Modern segmentation models produce accurate video mattes, but their rasterized outputs lack the editability of spline-based representations, limiting adoption in professional rotoscoping for visual effects. We present a two-stage matte-to-spline model that converts matte sequences into temporally coherent B\u00e9zier splines. Stage A predicts a fixed, ordered set of contour anchors that remain stable across frames. Stage B completes them into editable B\u00e9zier handles conditioned on the input matte and local contour geometry. On a synthetic benchmark, our method preserves contour fidelity while substantially improving temporal stability over frame-wise fitting and differentiable vector optimization baselines.",
-          "url": "https://arxiv.org/abs/2612.18363v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.18363v1",
-          "published": "2026-12-11T11:27:52Z",
-          "updated": "2026-12-11T11:27:52Z",
-          "categories": [
-            "cs.CV"
-          ],
-          "primary_category": "cs.CV"
         }
       ]
     },
@@ -5831,6 +5811,30 @@
       "paper_count": 5,
       "papers": [
         {
+          "id": "2612.32778v1",
+          "title": "On-Demand Feed-Forward 4D Gaussian Splatting",
+          "authors": [
+            "Ruxiao Duan",
+            "Daniel Wang",
+            "Patrick Rim",
+            "Qian Zhang",
+            "Zhengyang Shen",
+            "Eric Turner",
+            "Federico Tombari",
+            "Alex Wong",
+            "Dongxu Zhao"
+          ],
+          "abstract": "Feed-forward 4D Gaussian splatting models have been introduced to directly predict 4D Gaussian primitives from a video for dynamic novel view synthesis. However, current methods predominantly produce per-pixel, transient Gaussians with linear motion, without establishing persistent, nonlinear trajectories across the video. Even among persistent designs, pixel-aligned approaches introduce severe redundancy across spacetime, while token-aligned methods lack per-scene adaptivity. To address all these limitations, we propose feed-forward 4D Gaussian splatting from on-demand spatiotemporal queries, decoding Gaussian trajectories from a video by querying Gaussians adaptively across spacetime according to the scene complexity. Across eight standardized benchmarks, while prior models achieve an average PSNR of 18.7-24.5, our method improves it to 30.5.",
+          "url": "https://arxiv.org/abs/2612.32778v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.32778v1",
+          "published": "2026-12-20T03:10:34Z",
+          "updated": "2026-12-20T03:10:34Z",
+          "categories": [
+            "cs.CV"
+          ],
+          "primary_category": "cs.CV"
+        },
+        {
           "id": "2612.22483v3",
           "title": "Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents",
           "authors": [
@@ -5927,24 +5931,6 @@
           "updated": "2026-10-30T19:54:56Z",
           "categories": [
             "cs.CV"
-          ],
-          "primary_category": "cs.CV"
-        },
-        {
-          "id": "2608.27860v2",
-          "title": "From Perspective to Fisheye Depth Estimation and Open-Vocabulary Segmentation",
-          "authors": [
-            "Rit Gangopadhyay",
-            "Alex Wong"
-          ],
-          "abstract": "Vision foundation models are capable of generalizing across 3-dimensional (3D) scenes with high-fidelity estimates; their empirical success can be attributed to training on large-scale datasets of perspective images. However, when transferred to wide field-of-view (FoV) images, such as those captured by fisheye cameras, they return erroneous outputs due to a covariate shift stemming from the radial distortion on the image pixels. We propose a method to generalize vision foundation models to fisheye cameras. The crux of our method lies in a set of learnable parameters, termed Distortion Extenders (DEX), that model the fisheye distortion coefficients and the distributional shift between fisheye and perspective images encoded in the latent space. By minimizing a self-supervised alignment loss, DEX transforms the latent embeddings of fisheye images to resemble those of perspective images to recover high-fidelity estimates. DEX is architecture- and task-agnostic: We demonstrate DEX on monocular depth estimation and open-vocabulary segmentation for convolution- and Transformer-based architectures, where we consistently improve over baselines across indoor and outdoor fisheye datasets. As a byproduct, the activations of DEX can also be decoded to distortion coefficients to support camera calibration. Code available at: https://github.com/Suchisrit/DEX.",
-          "url": "https://arxiv.org/abs/2608.27860v2",
-          "pdf_url": "https://arxiv.org/pdf/2608.27860v2",
-          "published": "2026-08-28T03:10:18Z",
-          "updated": "2026-10-26T21:50:37Z",
-          "categories": [
-            "cs.CV",
-            "cs.AI"
           ],
           "primary_category": "cs.CV"
         }
