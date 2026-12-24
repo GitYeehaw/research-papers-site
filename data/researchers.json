@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-23T15:48:48.262798+00:00",
+  "scraped_at": "2026-12-24T15:41:51.616742+00:00",
   "researcher_count": 54,
   "researchers": [
     {
@@ -356,8 +356,111 @@
       "field": "Machine learning, interactive learning, robotics decision-making",
       "institution": "California Institute of Technology",
       "website": "https://www.yisongyue.com/",
-      "paper_count": 0,
-      "papers": []
+      "paper_count": 5,
+      "papers": [
+        {
+          "id": "2612.35662v1",
+          "title": "Online Conformal Risk Control with Regret Guarantees via Constrained Online Optimization",
+          "authors": [
+            "Christopher Yeh",
+            "Natalia Zhang",
+            "Yisong Yue",
+            "Adam Wierman"
+          ],
+          "abstract": "We study online decision-making under conformal risk constraints, where decisions must remain safe despite potentially adversarial distribution shift. Existing online conformal prediction and online conformal risk control methods provide long-run guarantees on miscoverage or a safety loss, but generally do not account for the quality of the decisions used to achieve them. We introduce an explicit objective for decision quality and characterize performance by regret on this objective, which we call decision regret. Our key perspective is to optimize decision quality while treating risk control as a constraint, connecting online conformal risk control to constrained online optimization and yielding simultaneous sublinear decision regret and long-run safety guarantees for convex decision and safety losses. We further develop algorithms for monotone, potentially discontinuous safety losses, including indicator-type losses common in conformal prediction, and show that the resulting decision-regret and safety guarantees extend to optimized certainty equivalent risk measures such as conditional value-at-risk (CVaR). Experiments across several online decision-making tasks show that explicitly optimizing decision quality can substantially reduce cost while maintaining long-run risk control.",
+          "url": "https://arxiv.org/abs/2612.35662v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.35662v1",
+          "published": "2026-12-21T19:01:56Z",
+          "updated": "2026-12-21T19:01:56Z",
+          "categories": [
+            "cs.LG"
+          ],
+          "primary_category": "cs.LG"
+        },
+        {
+          "id": "2612.30221v1",
+          "title": "FOCO: Test-Time Refinement for PDE Surrogates via Flow Corrector",
+          "authors": [
+            "Yaozhong Shi",
+            "Zichang Wang",
+            "Siavash Rahimi",
+            "Zachary E. Ross",
+            "Yisong Yue"
+          ],
+          "abstract": "Neural PDE surrogates have emerged as powerful tools for accelerating scientific and engineering simulations, but are typically deployed as single-pass predictors with limited ability to refine their initial predictions. Inspired by flow-based learning and on-policy training, we introduce Flow Corrector (FOCO), a computationally-efficient general framework that improves frozen PDE surrogates through iterative test-time refinement. FOCO learns a shared corrector from self-generated on-policy states in solution space and stochastic detached rollouts, avoiding backpropagation through long correction trajectories while substantially reducing training computation and activation-memory requirements. Across global weather super-resolution and next-state prediction for 2D and 3D spatiotemporal PDE systems, FOCO consistently improves frozen surrogates and outperforms matched baselines, reducing normalized MSE by 78.6% on 3D magnetohydrodynamic turbulence and by 84.8% over a 20-step rollout on the Wave Layer benchmark. The learned corrector further transfers zero-shot across neural-operator architectures without retraining.",
+          "url": "https://arxiv.org/abs/2612.30221v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.30221v1",
+          "published": "2026-12-18T07:33:26Z",
+          "updated": "2026-12-18T07:33:26Z",
+          "categories": [
+            "cs.LG"
+          ],
+          "primary_category": "cs.LG"
+        },
+        {
+          "id": "2612.23740v1",
+          "title": "Controlling False Discoveries via Auditing Scientific Agents",
+          "authors": [
+            "Ziang Liu",
+            "Ryan Ye",
+            "Yuan Sui",
+            "Lauren Hyoseo Yoon",
+            "Adriane Otopalik",
+            "Yisong Yue",
+            "Kristin Branson",
+            "Jennifer J. Sun"
+          ],
+          "abstract": "Scientific discovery agents can test hundreds of hypotheses on a single dataset, but the same agent typically decides what to report. We evaluate five agent systems in synthetic and semi-synthetic environments with known ground truth. Although the agents find many true candidates, 18-66% of their reported claims are false. To control false discoveries, we introduce Audited Discovery, an agent-agnostic protocol that separates exploration from reporting. The agent explores one portion of the data and registers candidate claims for an audit. The audit tests these candidates on data withheld from exploration and selects claims to report under false discovery rate (FDR) control. Across all five agents, auditing reduces observed FDR to at most 1.3%. Auditing also improves the reliability-yield frontier. At a matched observed FDR, it reports more true discoveries than correction on the exploration data or the agents' own reporting, partly by recovering true claims the agents omitted. Compared with the agents' own reports without FDR control, the audit reports 63% more true discoveries for one agent but 5.5-35% fewer for the other four. On real neuroscience data, blinded experts judge claims selected by the audit more credible than claims passing only an individual holdout test. Together, these results support audited discovery as a way to scale exploration while keeping reported discoveries reliable.",
+          "url": "https://arxiv.org/abs/2612.23740v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.23740v1",
+          "published": "2026-12-15T05:04:43Z",
+          "updated": "2026-12-15T05:04:43Z",
+          "categories": [
+            "cs.AI",
+            "cs.LG"
+          ],
+          "primary_category": "cs.AI"
+        },
+        {
+          "id": "2612.10834v1",
+          "title": "How to Train Your Swarm: Counterfactual Credit for Scalable Communication",
+          "authors": [
+            "Xuefei Julie Wang",
+            "Yisong Yue"
+          ],
+          "abstract": "Agent swarms have demonstrated the ability to scale intelligence through parallel computation. In many systems, collaboration emerges from prompting or orchestrator training, and agents are rarely trained to communicate. We ask how much more effective swarms become when agents are post-trained to do so. To this end, we formulate counterfactual message rewards (CMRs) that credit agents for helping others achieve higher task rewards. By exploiting the conditional independence of messages within each communication round, we show that a broad family of CMRs induces the same expected message policy gradient. This insight leads to Counterfactual Message Optimization (CoMO), which estimates this gradient using the rollouts already sampled by standard approaches such as GRPO. We find that communication skills learned in small decentralized swarms transfer far beyond the training setting. A 27B model post-trained in swarms of just 4 agents generalizes zero-shot to inputs of up to 4 million tokens and to 512-agent swarms; on an unseen 4M-token reasoning task, it outperforms the strongest baseline by 13 points. The same model also improves orchestrated swarms zero-shot, yielding 4x the gains of orchestrator post-training on a distributed aggregation task. Our findings suggest that communication is a general capability that standard post-training leaves underdeveloped, and that post-training it directly benefits swarms well beyond the setting in which it was learned.",
+          "url": "https://arxiv.org/abs/2612.10834v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.10834v1",
+          "published": "2026-12-07T11:02:05Z",
+          "updated": "2026-12-07T11:02:05Z",
+          "categories": [
+            "cs.LG",
+            "cs.AI",
+            "cs.MA"
+          ],
+          "primary_category": "cs.LG"
+        },
+        {
+          "id": "2610.28943v1",
+          "title": "Multi-Objective Protein Optimization via Modular Diffusion Steering",
+          "authors": [
+            "Meir Roketlishvili",
+            "Felix Huber",
+            "Wenda Chu",
+            "Yisong Yue",
+            "Raul Astudillo"
+          ],
+          "abstract": "Protein engineering often requires improving several properties simultaneously, motivating the search for high-performing sequences that represent useful fitness tradeoffs. Discovering these sequences is challenging because the design space is combinatorially large and experimental campaigns often permit only a few rounds of batched measurements. We introduce \\textit{MODS}, a modular framework for multi-objective protein optimization via inference-time diffusion steering. For each proposal, MODS samples augmented Chebyshev scalarization weights and a fitness-surrogate ensemble member to define a scalar steering reward. Varying the weights directs generation toward different objective tradeoffs, while varying ensemble members diversifies the predictions used for guidance. Because MODS expresses multi-objective acquisition through scalar rewards, it can be paired with different diffusion models and compatible steering procedures. After each evaluation batch, MODS updates the surrogates without retraining the generative model. We evaluate MODS on six protein optimization tasks using predictive oracles trained on experimental assay data, with two diffusion models and two steering procedures. MODS achieves competitive final hypervolume across all six tasks with both diffusion models, and substantially outperforms the best evaluated baseline on several tasks. Our results demonstrate a flexible and effective approach to multi-objective protein optimization with limited feedback.",
+          "url": "https://arxiv.org/abs/2610.28943v1",
+          "pdf_url": "https://arxiv.org/pdf/2610.28943v1",
+          "published": "2026-10-20T21:36:35Z",
+          "updated": "2026-10-20T21:36:35Z",
+          "categories": [
+            "cs.LG"
+          ],
+          "primary_category": "cs.LG"
+        }
+      ]
     },
     {
       "id": "gupta_a",
@@ -1453,8 +1556,8 @@
           "primary_category": "cs.LG"
         },
         {
-          "id": "2612.08046v1",
-          "title": "Comparing Symbolic Representations for Situation Awareness of Robot Behavior",
+          "id": "2612.08046v2",
+          "title": "Comparing Symbolic Representations of Robot Behavior: A Situation Awareness Study with Verified Information Equivalence",
           "authors": [
             "Pulkit Verma",
             "Anirudh Voruganti",
@@ -1462,11 +1565,11 @@
             "Aishetri Das",
             "Julie A. Shah"
           ],
-          "abstract": "Robots that plan and act must often explain themselves to people who did not build them. Finite state machines, decision trees, temporal logic, and planning languages are all defended as human readable, but the defenses rest on properties of the notation rather than on measurements of what people understand, and the few empirical results evaluate a single formalism against raw behavior. A designer choosing between them has little to work from. We report a between-subjects study in which 68 participants each saw one of five displays beside the same robot execution, namely PDDL, LTL, a decision tree, a finite state machine, or a no-notation baseline, with every probe item checked against an equivalence matrix confirming that the fact it targets is encoded in all four notations. Using freeze probes we measure situation awareness at the levels of perception, comprehension, and projection, together with workload, trust, and perceived utility. We find that no notation improved on the no-notation baseline at comprehension, and at projection the decision tree improved on it while PDDL carried a comparable effect without reaching significance after correction. That comparison is the one the study turns on, and panel length does not explain it, since the baseline carries no notation panel and still loses at projection. The ordering among the four notations is less secure. It did not reverse across the levels, with PDDL and the decision tree ahead and LTL behind, but it tracks how much text each panel carries, so we report it rather than claim it.",
-          "url": "https://arxiv.org/abs/2612.08046v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.08046v1",
+          "abstract": "Robots that plan and act must often explain themselves to people who did not build them. Finite state machines, decision trees, temporal logic, and planning languages are all defended as human readable, but the defenses rest on properties of the notation rather than on measurements of what people understand, and the few empirical results evaluate a single formalism against raw behavior. A designer choosing between them has little to work from. We report a between-subjects study in which 68 participants each saw one of five displays beside the same robot execution, namely PDDL, LTL, a decision tree, a finite state machine, or a no-notation baseline, with every probe item checked against an equivalence matrix confirming that the fact it targets is encoded in all four notations. Using freeze probes we measure situation awareness at the levels of perception, comprehension, and projection, together with workload, trust, and perceived utility. Our results show that the notations did not consistently produce detectable improvements over the baseline under the tested conditions. We detected no improvement at comprehension. At projection, the decision tree and PDDL each scored above the baseline, but only the tree's contrast survives the pre-registered correction, and our sample does not separate the two. Panel length does not explain this comparison, as the baseline carries no notation panel and still trails both at projection. The ordering among the four notations did not reverse across the levels, but it tracks how much text each panel carries, so we report it rather than claim it. These results describe four specific displays read by novices in one short task, and encoding the same information in every display does not make it equally easy to find.",
+          "url": "https://arxiv.org/abs/2612.08046v2",
+          "pdf_url": "https://arxiv.org/pdf/2612.08046v2",
           "published": "2026-10-24T07:57:13Z",
-          "updated": "2026-10-24T07:57:13Z",
+          "updated": "2026-12-22T21:43:04Z",
           "categories": [
             "cs.RO",
             "cs.HC"
@@ -1937,13 +2040,11 @@
           "primary_category": "q-bio.NC"
         },
         {
-          "id": "2611.03520v1",
+          "id": "2611.03520v2",
           "title": "PanoTac: A Dense Three-Axis Tactile Sensor for Robust Touch-Centric Manipulation",
           "authors": [
-            "Binglin",
-            "Wang",
-            "Xiaole",
-            "Jiang",
+            "Binglin Andre Wang",
+            "Xiaole Alex Jiang",
             "Zicheng Teng",
             "Xinqi Liu",
             "Yunzhu Li",
@@ -1952,10 +2053,10 @@
             "Binghao Huang"
           ],
           "abstract": "Contact-rich manipulation benefits from tactile feedback that captures both detailed contact geometry and interaction forces. When scooping grains, contact patterns help infer spoon orientation, while resistance transmitted through the grasp guides motion. To provide these complementary sensing capabilities, we present PanoTac, a low-cost, compliant tactile fingertip designed for dense three-axis tactile sensing. Each fingertip provides a $12 \\times 32 \\times 3$ tactile representation, with one normal ($z$) and two shear ($x$, $y$) response components at each taxel. The sensor operates at 60 Hz and costs less than $50 per fingertip. Sensor characterization quantifies response repeatability and consistency across sensor instances and contact locations. We integrate PanoTac into a robotic system with a visuo-tactile pipeline. Across test-tube preparation, grain scooping, and salt pouring, the resulting policies outperform vision-only baselines by an average of 46.7 percentage points. Ablations show that removing either spatial contact information or shear feedback reduces overall performance across the task suite. Our project page is available at https://panotac.github.io.",
-          "url": "https://arxiv.org/abs/2611.03520v1",
-          "pdf_url": "https://arxiv.org/pdf/2611.03520v1",
+          "url": "https://arxiv.org/abs/2611.03520v2",
+          "pdf_url": "https://arxiv.org/pdf/2611.03520v2",
           "published": "2026-11-02T17:55:07Z",
-          "updated": "2026-11-02T17:55:07Z",
+          "updated": "2026-12-22T19:51:39Z",
           "categories": [
             "cs.RO",
             "cs.AI",
@@ -3301,6 +3402,29 @@
       "paper_count": 5,
       "papers": [
         {
+          "id": "2612.38641v1",
+          "title": "Not Your Average Joe: Role-Guided Robot Acclimation at Deployment",
+          "authors": [
+            "Jadelynn Dao",
+            "Milan Ganai",
+            "Yasmina Abukhadra",
+            "Mozhgan Nasr Azadani",
+            "Clark Barrett",
+            "Jiajun Wu",
+            "Marco Pavone"
+          ],
+          "abstract": "Generalist robot policies transfer skills across environments, but effective deployment requires site-specific knowledge, such as where things are kept, that can only be acquired by physically exploring the site. Exploration before any task is given is typically task-agnostic and aims at coverage, which spends a limited budget on knowledge no future decision will use. We propose to condition this pre-task exploration, a stage we call acclimation, on coarse prior knowledge of the decisions the robot will face. Even information as generic as the robot's role suffices: a foundation model turns it into a prior over the object categories future tasks will involve, and a value-of-information objective under this prior decides which places to inspect and which experiences to retain to specialize the embodied planner, with the skill policy unchanged. Across about 440,000 simulated task evaluations and 255 real-world trials on a Franka DROID arm and a GALAXEA R1 Pro, conditioning on anticipated decisions yields its largest gains exactly when budgets are tight, nearly tripling task success over coverage-based exploration at the smallest warehouse budget and approaching exploration that knows the future tasks. Our findings suggest that coarse information about anticipated decisions is an effective and inexpensive way to specialize exploration to a deployment.",
+          "url": "https://arxiv.org/abs/2612.38641v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.38641v1",
+          "published": "2026-12-23T09:08:45Z",
+          "updated": "2026-12-23T09:08:45Z",
+          "categories": [
+            "cs.RO",
+            "cs.AI"
+          ],
+          "primary_category": "cs.RO"
+        },
+        {
           "id": "2612.36404v1",
           "title": "Swivel: Learning Rotation-Aware Video Motion Control from Real-World Videos",
           "authors": [
@@ -3425,32 +3549,6 @@
             "cs.GR"
           ],
           "primary_category": "cs.CV"
-        },
-        {
-          "id": "2612.17324v1",
-          "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
-          "authors": [
-            "Jieneng Chen",
-            "Ruihong Shen",
-            "Chengxin Qian",
-            "Evans Han",
-            "Haowen Zhou",
-            "Sean Wu",
-            "Joshua B. Tenenbaum",
-            "Zhanpeng He",
-            "James Zou",
-            "Jiajun Wu"
-          ],
-          "abstract": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the test tube,\" but not that water enters only beneath the running spout or that a filled tube spills when tilted, details a robot can learn only by trying. We present PhysHow, which grounds written procedures into simulation environments where such details become physical experience. From a guide, a coding agent writes the scene, subgoals with safety constraints, and physical interaction rules, and revises them from simulation diagnostics until the environment passes a physical fail-to-pass check. The goal must stay unmet when the robot stays still, and a closed-loop expert must reach it in every sampled scene, so environments are verified without human inspection. PhysHow achieves over 90% physical validity and produces PhysHow-Studio, a collection of 500 environments. Frontier agentic policies achieve at most 28.9% success on the evaluation set, revealing their limited ability to handle the diverse physical tasks. Practice in PhysHow-Studio raises average success across two models on unseen tasks from 25.0% to 37.5%, while expert demonstrations improve a $\u03c0_{0.5}$ policy from 0% to 14.5% without human teleoperation. Surprisingly, PhysHow-derived experience also improves real-world robot execution without live human guidance: on tube insertion, two agentic models each succeed in all five trials, compared with three of five for a human-guided baseline, while more than halving mean trial duration. PhysHow paves a way for robots to turn written procedures into physical experience at scale.",
-          "url": "https://arxiv.org/abs/2612.17324v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.17324v1",
-          "published": "2026-12-10T18:58:45Z",
-          "updated": "2026-12-10T18:58:45Z",
-          "categories": [
-            "cs.RO",
-            "cs.AI"
-          ],
-          "primary_category": "cs.RO"
         }
       ]
     },
@@ -3866,6 +3964,29 @@
       "paper_count": 5,
       "papers": [
         {
+          "id": "2612.39768v1",
+          "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+          "authors": [
+            "Yen-Jen Wang",
+            "Shuying Deng",
+            "Haozhe Jiang",
+            "S. Shankar Sastry",
+            "Haozhi Qi",
+            "Pieter Abbeel"
+          ],
+          "abstract": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds, making repeated full-library physics evaluation too slow, and because learned world models degrade near self-contact, compromising gradient-based policy updates. MimicNow addresses both bottlenecks with the same world model. A world-model-guided curriculum screens the full library more than 10x faster than physics simulation and pairs Thompson sampling with carried-state resets and exact reflection equivariance to target recurring failures. A reliable-region barrier built from robot collision geometry penalizes close approaches before contact, keeping imagined updates where the model is accurate. Across ten 15-minute runs on one RTX 5090, MimicNow achieves 0/129,514 simulated failures (78.4x fewer GPU-hours than SuperMimic) and transfers zero-shot to a physical Unitree G1 across several motions.",
+          "url": "https://arxiv.org/abs/2612.39768v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.39768v1",
+          "published": "2026-12-23T18:59:52Z",
+          "updated": "2026-12-23T18:59:52Z",
+          "categories": [
+            "cs.RO",
+            "cs.AI",
+            "eess.SY"
+          ],
+          "primary_category": "cs.RO"
+        },
+        {
           "id": "2612.23433v1",
           "title": "Semi-Privileged Critics for Real-World RL",
           "authors": [
@@ -3954,76 +4075,6 @@
           "pdf_url": "https://arxiv.org/pdf/2612.07934v1",
           "published": "2026-12-04T18:34:49Z",
           "updated": "2026-12-04T18:34:49Z",
-          "categories": [
-            "cs.RO"
-          ],
-          "primary_category": "cs.RO"
-        },
-        {
-          "id": "2612.04362v1",
-          "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
-          "authors": [
-            "Chengyang Li",
-            "Bai Xu",
-            "Chi Su",
-            "Anqi Li",
-            "Haowen Sun",
-            "Kui Wu",
-            "Li Lin",
-            "Yiming Shi",
-            "Jinshan Ren",
-            "Fengrui Tian",
-            "Chenhao Li",
-            "Maximilian Schmitz",
-            "Zhiyang Dou",
-            "Zhen Wu",
-            "Zihan Wang",
-            "Shuangyu Xie",
-            "Kaiyuan Chen",
-            "Yuxin Chen",
-            "Thomas Tian",
-            "Boris Ivanovic",
-            "Yi Ru Wang",
-            "Kolento Hou",
-            "Yuxuan Kuang",
-            "Xiangtong Yao",
-            "Yi Xie",
-            "Jiahui Lei",
-            "Wentao Zhu",
-            "Yizhou Wang",
-            "Yueqi Duan",
-            "Mingsheng Long",
-            "Mingyu Ding",
-            "Alois Knoll",
-            "Jan Peters",
-            "Danica Kragic",
-            "Aude Billard",
-            "Robert Katzschmann",
-            "Dhruv Shah",
-            "Wojciech Matusik",
-            "Marco Pavone",
-            "Abhishek Gupta",
-            "Dieter Fox",
-            "Masayoshi Tomizuka",
-            "Ken Goldberg",
-            "Jitendra Malik",
-            "Zhaoshuo Li",
-            "C. Karen Liu",
-            "Jiajun Wu",
-            "Jianfei Yang",
-            "Shuran Song",
-            "Linxi \"Jim\" Fan",
-            "Ming-Yu Liu",
-            "Pieter Abbeel",
-            "Jialong Wu",
-            "Fangfu Liu",
-            "Jiangran Lyu"
-          ],
-          "abstract": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.",
-          "url": "https://arxiv.org/abs/2612.04362v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.04362v1",
-          "published": "2026-12-02T18:59:55Z",
-          "updated": "2026-12-02T18:59:55Z",
           "categories": [
             "cs.RO"
           ],
