@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-24T15:41:51.616742+00:00",
+  "scraped_at": "2026-12-25T15:42:23.728089+00:00",
   "researcher_count": 54,
   "researchers": [
     {
@@ -5515,6 +5515,31 @@
       "paper_count": 5,
       "papers": [
         {
+          "id": "2612.40532v1",
+          "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+          "authors": [
+            "WorldEngine AI Inc.",
+            ":",
+            "Boqian Li",
+            "Changhao Song",
+            "Jieyu Zhao",
+            "Haonan Chang",
+            "Jiawei Yang",
+            "Di Huang",
+            "Yue Wang"
+          ],
+          "abstract": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that locate points, move the arms and shape the hands. We evaluate seven models, each at its provider's high reasoning setting, on 33 tasks in 4,305 trials, and a human judge scores every trial against a rubric of steps. With the full harness the best model, GPT-6.3 Astra, succeeds in 45.2% of its trials and the weakest in 4.8%. Success does not hold up across repeated trials: the best model solves 22 tasks at least once but only 5 in all ten. Over 40% of full-harness trials complete no rubric step, and those that get further most often stall where a held object has to act on another, such as a key entering a lock. When models declare a task done, Claude Opus 5.5 is wrong in 14 of 33 cases, Gemini 4 Neon and GPT-6.3 Astra in only 3% and 5%. On 19 core tasks, removing depth perception does not lower success; removing calibration as well lowers it by 10.8 percentage points, and removing the library of hand postures lowers it by 6.8 points on average, though not for the best model. Three of the models also ran at lower and higher reasoning settings, in 1,045 more trials: at their highest settings two of them spend most of their trial time waiting for replies and succeed less often. Task cards, trial videos and the data behind each chart are on the project blog (https://worldengine.ai/wedex/), and the harness code is available at https://github.com/worldEngineDev/WEDex-Harness.",
+          "url": "https://arxiv.org/abs/2612.40532v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.40532v1",
+          "published": "2026-12-24T07:56:50Z",
+          "updated": "2026-12-24T07:56:50Z",
+          "categories": [
+            "cs.RO",
+            "cs.AI"
+          ],
+          "primary_category": "cs.RO"
+        },
+        {
           "id": "2612.35354v1",
           "title": "CoLM: Controllable Generation for Text-Driven Humanoid Loco-Manipulation",
           "authors": [
@@ -5609,35 +5634,6 @@
             "cs.MM"
           ],
           "primary_category": "cs.CV"
-        },
-        {
-          "id": "2612.27226v1",
-          "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
-          "authors": [
-            "Tingyi Yang",
-            "Yinghua Zhou",
-            "Hao Gu",
-            "Hao Dong",
-            "Maulik Bhatt",
-            "Thang Vu",
-            "Charles Ochoa",
-            "Rowan McAllister",
-            "Igor Vasiljevic",
-            "Vitor Guizilini",
-            "Junjie Ye",
-            "Yue Wang"
-          ],
-          "abstract": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful. Existing memory policies typically process the full history, yet more history is not better. Irrelevant past events distract execution while driving up GPU memory use and latency. To this end, prior methods commonly compress the entire history, which is lossy and drops fine details before the task is known. To study this problem, we introduce MOSAIC, a benchmark that pairs a shared history and starting state with different later instructions, along with ground-truth annotations of the relevant events. We further introduce ReWAM, a sparse-retrieval framework for world-action modeling, with three baselines (ReWAM-Native, ReWAM-Sup, and ReWAM-Agent). Each baseline retains detailed visual history in memory and reads a few task-relevant chunks at inference. Experiments show that full-history conditioning works for simple tasks, whereas temporal, relational, and trajectory tasks benefit from selective recall. Controlled interventions further separate failures in finding past evidence from failures in using it, while sparse access keeps inference latency nearly constant over long histories.",
-          "url": "https://arxiv.org/abs/2612.27226v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.27226v1",
-          "published": "2026-12-16T18:59:31Z",
-          "updated": "2026-12-16T18:59:31Z",
-          "categories": [
-            "cs.RO",
-            "cs.AI",
-            "cs.CV"
-          ],
-          "primary_category": "cs.RO"
         }
       ]
     },
@@ -5860,8 +5856,8 @@
           "primary_category": "cs.CV"
         },
         {
-          "id": "2611.00328v1",
-          "title": "D\u00e9j\u00e0 Vu: Cycle-Consistent Re-ranking for Semantic Correspondence",
+          "id": "2611.00328v2",
+          "title": "D\u00e9j\u00e0 Vu: Recall-then-Rerank Decoding for Semantic Correspondence",
           "authors": [
             "Xiaoran Zhang",
             "Huidong Liu",
@@ -5875,11 +5871,11 @@
             "Alex Wong",
             "James S. Duncan"
           ],
-          "abstract": "We propose \\emph{D\u00e9j\u00e0 Vu}, a test-time decoding module for semantic correspondence. Matching semantically equivalent keypoints across images of the same object category is challenging due to variations in appearance, viewpoint, and scale. While features from large pretrained vision models carry strong zero-shot correspondence ability, existing methods reduce final matching to greedy top-$1$ nearest-neighbor selection. We show that the correct correspondence appears among the top-ranked candidates far more often than top-$1$ matching achieves: with $30$ candidates, zero-shot features exceed the top-$1$ accuracy of a supervised model. This reveals a \\textit{decoding bottleneck} rather than a limit of the representation. Motivated by this observation, we formulate semantic correspondence as a \\textit{recall-then-rerank} problem. Our method first nominates an adaptive candidate set, larger when the similarity distribution is ambiguous and smaller when it is confident, then re-ranks the candidates with a graded cycle-consistency score: each candidate is matched back to the source image and penalized by how far its reverse match lands from the original keypoint. The module operates entirely on the similarity matrix already computed by the base method. It consistently improves three representative baselines on SPair-71k, its geometric subset, and PF-Pascal under both unsupervised and weakly supervised settings, with gains of up to $+1.8$ PCK@0.10 on SPair-71k and $+3.4$ PCK@0.15 on PF-Pascal, and $+4.9$ under Keypoint Average Precision.",
-          "url": "https://arxiv.org/abs/2611.00328v1",
-          "pdf_url": "https://arxiv.org/pdf/2611.00328v1",
+          "abstract": "Matching semantically equivalent keypoints across images is challenging due to variations in appearance, viewpoint, and scale. While features from large pretrained vision models carry strong zero-shot correspondence ability, existing methods often reduce to greedy top-$1$ nearest-neighbor selection. We propose D\u00e9j\u00e0 Vu, a test-time decoding module for semantic correspondence. We first show that correct correspondences appear among the top-ranked candidates far more often than top-$1$ matching achieves: with $30$ candidates (less than 1\\% of the feature grid), zero-shot features exceed the top-$1$ accuracy of a supervised model. This reveals a \\textbf{decoding bottleneck}, not only a limit of the representation. Thus, we formulate semantic correspondence as a \\textbf{recall-then-rerank} problem. D\u00e9j\u00e0 Vu first nominates an adaptive candidate set from feature similarity, then re-ranks candidates by combining forward similarity with a graded cycle distance. The module operates entirely on the similarity matrix already computed by the base method. It consistently improves or matches every base method at every reported threshold across six benchmarks (SPair-71k, its geometric subset, PF-Pascal, SPair-U, AP-10K and SOCO), three correspondence pipelines under both unsupervised and weakly supervised settings, and six backbones. Project page is available at: \\url{https://voldemort108x.github.io/dejavu/}",
+          "url": "https://arxiv.org/abs/2611.00328v2",
+          "pdf_url": "https://arxiv.org/pdf/2611.00328v2",
           "published": "2026-10-30T19:54:56Z",
-          "updated": "2026-10-30T19:54:56Z",
+          "updated": "2026-12-23T20:43:53Z",
           "categories": [
             "cs.CV"
           ],
