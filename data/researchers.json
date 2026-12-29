@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-28T18:56:46.399478+00:00",
+  "scraped_at": "2026-12-29T16:28:40.203341+00:00",
   "researcher_count": 54,
   "researchers": [
     {
@@ -3402,6 +3402,34 @@
       "paper_count": 5,
       "papers": [
         {
+          "id": "2612.44088v1",
+          "title": "BEHAVIOR Humanoid: A Large-scale Loco-manipulation Simulation Benchmark for Whole-body Intelligence",
+          "authors": [
+            "Pengyu Mo",
+            "Po-Yun Cheng",
+            "Chao-Chin Cheng",
+            "Yu-Wei Lin",
+            "Junying Wang",
+            "Evans Han",
+            "Peter Xu",
+            "Shaofeng Yin",
+            "Yue Wang",
+            "Ruohan Zhang",
+            "C. Karen Liu",
+            "Yanjie Ze",
+            "Jiajun Wu"
+          ],
+          "abstract": "Many everyday tasks in human environments require coordinated whole-body motion of legs and hands. Humanoid robots are well suited to these tasks because their embodiment fits spaces and objects designed for humans. Humanoid policies are evolving rapidly, but progress on whole-body tasks is challenging to measure without a common benchmark. Simulation has become a standard tool for benchmarking robot policies at scale, yet existing large-scale benchmarks mainly target tabletop arms and wheeled mobile manipulators. The few humanoid benchmarks cover only a handful of simple tasks with limited locomotion diversity, decouple upper- and lower-body control, or lack human whole-body demonstrations. We introduce BEHAVIOR Humanoid, a large-scale simulation benchmark for humanoid loco-manipulation and whole-body intelligence. It contains 50 multi-stage daily tasks across five scenes, each defined in the BEHAVIOR Humanoid Domain Definition Language (BHDDL) with configurable domain randomization. To support training and fine-tuning whole-body policies, we also provide 200 demonstrations per task, about 160.5 hours, collected by teleoperation using the SONIC whole-body controller. Evaluating state-of-the-art visuomotor policies, we find that training on demonstrations from many tasks raises mean success for every model over single-task training, yet the best policy completes only about a third of its trials. Tasks that combine whole-body coordination with long-horizon execution thus remain largely unsolved for current visuomotor policies, and these policies are especially fragile under unseen objects, textures, and lighting and in sim-to-real transfer. Agentic policies built on GPT-6.3 Astra with SONIC also rarely succeed. The datasets and source code are available on the project website: http://behavior-humanoid.stanford.edu/",
+          "url": "https://arxiv.org/abs/2612.44088v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.44088v1",
+          "published": "2026-12-28T01:29:01Z",
+          "updated": "2026-12-28T01:29:01Z",
+          "categories": [
+            "cs.RO"
+          ],
+          "primary_category": "cs.RO"
+        },
+        {
           "id": "2612.38641v1",
           "title": "Not Your Average Joe: Role-Guided Robot Acclimation at Deployment",
           "authors": [
@@ -3525,30 +3553,6 @@
             "cs.RO"
           ],
           "primary_category": "cs.RO"
-        },
-        {
-          "id": "2612.23368v1",
-          "title": "What Does an LLM Know about a Corgi? Discovering Interpretable Visual Properties through Self-Guided Counterexample Reasoning",
-          "authors": [
-            "Jihyeon Je",
-            "William Wells Speiser",
-            "Hsueh-Ti Derek Liu",
-            "Jiajun Wu",
-            "Leonidas Guibas",
-            "R. Kenny Jones",
-            "Maneesh Agrawala"
-          ],
-          "abstract": "The classical view defines a concept by a set of properties that together determine class membership. For instance, to distinguish a corgi from other types of dogs, a person might check that \"its legs are short\" or \"its body is elongated\". We investigate whether LLMs can discover class-defining property sets from a text description. A property set can fail to define a class by either being too permissive or too restrictive. Thus, our approach iteratively asks an LLM to propose counterexamples that expose missing or overly restrictive properties. A non-member that satisfies the set indicates a new property should be added, while a valid member that violates a property indicates that the property should be relaxed. We direct the LLM to express each property in a predicate logic DSL, so we can simplify the set and identify logical issues (e.g. contradictions). On visual concepts from four domains we show that our algorithm produces human-interpretable properties that determine class membership more accurately than zero-shot classification alternatives. Checking interpretable properties provides an explanation behind each membership decision. We find that this supports applications including verification and repair of generated visual content and hybrid-concept generation.",
-          "url": "https://arxiv.org/abs/2612.23368v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.23368v1",
-          "published": "2026-12-14T22:01:36Z",
-          "updated": "2026-12-14T22:01:36Z",
-          "categories": [
-            "cs.CV",
-            "cs.AI",
-            "cs.GR"
-          ],
-          "primary_category": "cs.CV"
         }
       ]
     },
@@ -3807,7 +3811,7 @@
           "primary_category": "cs.RO"
         },
         {
-          "id": "2611.01565v1",
+          "id": "2611.01565v2",
           "title": "Beyond Validation Loss: Coverage and Reliability Dynamics in Robot Policy Pretraining",
           "authors": [
             "Zhanyi Sun",
@@ -3815,10 +3819,10 @@
             "Shuran Song"
           ],
           "abstract": "In modern robot learning, generative robot policies are first pretrained through supervised learning from demonstrations, then refined through reinforcement learning, supervised finetuning, or other forms of posttraining. Yet conventional pretraining metrics, such as validation loss and average task success, provide an incomplete account of which policies support both effective direct deployment and subsequent posttraining. In this work, we study closed-loop pass@k, which evaluates the probability that k rollouts from the same initial condition attain at least one success. Thus, pass@1 measures mean task success; large-k pass@k measures whether success remains reachable under repeated sampling. Across a wide range of posttraining recipes, we show that large-k pass@k reveals posttraining differences not captured by pass@1. In particular, checkpoints with similar pass@1 but different large-k pass@k have different posttraining performance. Moreover, we show pass@k peaks at different checkpoints during supervised pretraining, revealing a coverage-reliability tradeoff over the course of training. Based on these observations, we propose two practical interventions: (1) a purely offline checkpoint-selection criterion that balances coverage and reliability without closed-loop evaluation, and (2) a generative data augmentation procedure that expands supervision beyond the finite demonstration set, preserving large-k pass@k while maintaining or improving pass@1 and raising the observed coverage-reliability Pareto frontier. Together, our results motivate evaluation, checkpoint selection, and training procedures that explicitly account for posttraining. Blog post, visualizations, and code are available at https://zhanyisun.github.io/robot-policy-learning-dynamics/.",
-          "url": "https://arxiv.org/abs/2611.01565v1",
-          "pdf_url": "https://arxiv.org/pdf/2611.01565v1",
+          "url": "https://arxiv.org/abs/2611.01565v2",
+          "pdf_url": "https://arxiv.org/pdf/2611.01565v2",
           "published": "2026-11-01T04:43:33Z",
-          "updated": "2026-11-01T04:43:33Z",
+          "updated": "2026-12-28T05:43:50Z",
           "categories": [
             "cs.LG",
             "cs.RO"
@@ -5515,6 +5519,60 @@
       "paper_count": 5,
       "papers": [
         {
+          "id": "2612.44885v1",
+          "title": "When Confidence Short-Circuits Exploration: Breaking the Homogenization Trap with Tree Search in Adaptive LLM Test-Time Scaling",
+          "authors": [
+            "Jiahao Yuan",
+            "Ziyang Wang",
+            "Chunhang Zheng",
+            "Jinyang Wu",
+            "Siyu Yan",
+            "Xinglin Wang",
+            "Zhiqing Cui",
+            "Hanqing Wang",
+            "Yue Wang",
+            "Kai Ma"
+          ],
+          "abstract": "Adaptive test-time scaling allocates extra compute only under large language model (LLM) uncertainty, assuming confidence signals correctness and resampling uncovers alternatives. Mode-seeking post-training breaks both premises: Reverse-KL alignment concentrates mass on canonical trajectories with vanishing penalty for erased modes, so wrong dominant strategies match deterministic steps in low entropy and consensus. Formalizing this failure across allocation, proposal generation, and pruning as the \\emph{homogenization trap}, we prove that single-policy output gates cannot separate deterministic steps from confident collapse, whereas floored forward divergence against an uncollapsed reference LLM restores separability. We present \\textbf{CoRe-Search}, a training-free framework over unified reasoning trees that triggers expansion via a parallel reference prefill or black-box probe, forks a brief opening pivot alongside an intact policy anchor, and shields new branches across a protected horizon. Across planning, math, code, and open-ended benchmarks on white-box checkpoints and black-box APIs, CoRe-Search improves accuracy over single-policy gates and uniform expansion while cutting token and API-call budgets over unselective forking and exhaustive long-horizon search. Small priors further unlock collapsed stronger models, whereas frontier prefixes yield bounded gains for weaker solvers.",
+          "url": "https://arxiv.org/abs/2612.44885v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.44885v1",
+          "published": "2026-12-28T14:07:20Z",
+          "updated": "2026-12-28T14:07:20Z",
+          "categories": [
+            "cs.LG",
+            "cs.CL"
+          ],
+          "primary_category": "cs.LG"
+        },
+        {
+          "id": "2612.44088v1",
+          "title": "BEHAVIOR Humanoid: A Large-scale Loco-manipulation Simulation Benchmark for Whole-body Intelligence",
+          "authors": [
+            "Pengyu Mo",
+            "Po-Yun Cheng",
+            "Chao-Chin Cheng",
+            "Yu-Wei Lin",
+            "Junying Wang",
+            "Evans Han",
+            "Peter Xu",
+            "Shaofeng Yin",
+            "Yue Wang",
+            "Ruohan Zhang",
+            "C. Karen Liu",
+            "Yanjie Ze",
+            "Jiajun Wu"
+          ],
+          "abstract": "Many everyday tasks in human environments require coordinated whole-body motion of legs and hands. Humanoid robots are well suited to these tasks because their embodiment fits spaces and objects designed for humans. Humanoid policies are evolving rapidly, but progress on whole-body tasks is challenging to measure without a common benchmark. Simulation has become a standard tool for benchmarking robot policies at scale, yet existing large-scale benchmarks mainly target tabletop arms and wheeled mobile manipulators. The few humanoid benchmarks cover only a handful of simple tasks with limited locomotion diversity, decouple upper- and lower-body control, or lack human whole-body demonstrations. We introduce BEHAVIOR Humanoid, a large-scale simulation benchmark for humanoid loco-manipulation and whole-body intelligence. It contains 50 multi-stage daily tasks across five scenes, each defined in the BEHAVIOR Humanoid Domain Definition Language (BHDDL) with configurable domain randomization. To support training and fine-tuning whole-body policies, we also provide 200 demonstrations per task, about 160.5 hours, collected by teleoperation using the SONIC whole-body controller. Evaluating state-of-the-art visuomotor policies, we find that training on demonstrations from many tasks raises mean success for every model over single-task training, yet the best policy completes only about a third of its trials. Tasks that combine whole-body coordination with long-horizon execution thus remain largely unsolved for current visuomotor policies, and these policies are especially fragile under unseen objects, textures, and lighting and in sim-to-real transfer. Agentic policies built on GPT-6.3 Astra with SONIC also rarely succeed. The datasets and source code are available on the project website: http://behavior-humanoid.stanford.edu/",
+          "url": "https://arxiv.org/abs/2612.44088v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.44088v1",
+          "published": "2026-12-28T01:29:01Z",
+          "updated": "2026-12-28T01:29:01Z",
+          "categories": [
+            "cs.RO"
+          ],
+          "primary_category": "cs.RO"
+        },
+        {
           "id": "2612.40532v1",
           "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
           "authors": [
@@ -5585,53 +5643,6 @@
           "categories": [
             "cs.CV",
             "cs.AI"
-          ],
-          "primary_category": "cs.CV"
-        },
-        {
-          "id": "2612.32725v1",
-          "title": "WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control",
-          "authors": [
-            "Siheng Zhao",
-            "Toan Nguyen",
-            "Ting-Hsuan Chen",
-            "Louison Lu",
-            "Daniel Seita",
-            "Yue Wang"
-          ],
-          "abstract": "Scaling autonomous self-improvement offers a path toward general-purpose humanoids whose capabilities continually expand through experience. Existing agentic frameworks developed primarily for robotic manipulation struggle to bridge the gap between agent reasoning and the real-time, high-dimensional demands of whole-body control. We introduce WBC-Agent, a framework for scaling humanoid self-improvement through open-ended exploration. A Skill Development Agent uses simulation feedback to develop and refine skill programs that selectively specify body-part goals, while a promptable whole-body foundation policy provides real-time coordination. The evolving skill library guides an Exploration Agent to generate new learning challenges, simulation environments, and success criteria for the Skill Development Agent. To deploy these skills in the real world, we propose Agentic Grounding, in which a Grounding Agent iteratively adapts privileged-state skill programs to perception-based execution using simulation feedback. We also explore Program-to-Policy Distillation, using skill programs to generate data for training deployable policies. To evaluate the agents' evolving capabilities, we build WBC-Bench, a comprehensive benchmark spanning whole-body locomotion and manipulation, including tasks that require long-horizon reasoning. Over 1,300 agent-hours of self-improvement, WBC-Agent acquires around 200 individual and long-horizon skills. Real-world demonstrations on a Unitree G1 illustrate perception-based execution of whole-body skills and long-horizon tasks.",
-          "url": "https://arxiv.org/abs/2612.32725v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.32725v1",
-          "published": "2026-12-20T01:54:21Z",
-          "updated": "2026-12-20T01:54:21Z",
-          "categories": [
-            "cs.RO",
-            "cs.AI",
-            "cs.CV",
-            "cs.LG"
-          ],
-          "primary_category": "cs.RO"
-        },
-        {
-          "id": "2612.29934v1",
-          "title": "AdaBAT: Scene-Adaptive Behavior-Aware Temporal-Visual Modeling for Generalizable Long-Term Viewport Prediction in 360\u00b0 Videos",
-          "authors": [
-            "Peiyang Chen",
-            "Huadi Zhu",
-            "Dong Yang",
-            "Wei Li",
-            "Yue Wang",
-            "Zhipeng Cai",
-            "Yingshu Li"
-          ],
-          "abstract": "Long-term viewport prediction is essential for improving the transmission efficiency and viewing experience of 360\u00b0 video. However, existing methods rely heavily on the training scenes and degrade dramatically on new videos and datasets. Removing this reliance, in turn, typically sacrifices accuracy on seen videos. To resolve this trade-off, this paper proposes AdaBAT, a scene-adaptive and generalizable method for long-term viewport prediction. Specifically, AdaBAT learns transferable head-eye behavioral patterns and exploits scene position information only in familiar scenes. At the representation level, viewer-centric coordinates decouple behavior and content modeling from absolute scene positions. A Preference Graph Encoder and a Physics-Inspired Behavior-Modulated Visual Attention module then characterize user preferences and visual attention, respectively. At the decision level, a Content Familiarity Estimator measures content familiarity without supervision. Guided by this familiarity and the prediction horizon, an Adaptive Prediction Head fuses predictions made in relative and absolute coordinates. For unfamiliar scenes, it further determines the final output by maximizing the expected viewport overlap. Comprehensive evaluations show that AdaBAT outperforms seven representative methods in long-term accuracy under unseen-video and cross-dataset settings. Meanwhile, it maintains its accuracy on seen videos and delivers real-time inference. Ablation studies further verify the effectiveness of each module. Code is available at https://github.com/cpyaa-sys/AdaBAT.",
-          "url": "https://arxiv.org/abs/2612.29934v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.29934v1",
-          "published": "2026-12-18T03:00:01Z",
-          "updated": "2026-12-18T03:00:01Z",
-          "categories": [
-            "cs.CV",
-            "cs.MM"
           ],
           "primary_category": "cs.CV"
         }
