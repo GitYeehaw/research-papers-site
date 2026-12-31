@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-30T16:27:36.491241+00:00",
+  "scraped_at": "2026-12-31T16:19:27.403521+00:00",
   "researcher_count": 54,
   "researchers": [
     {
@@ -1795,7 +1795,7 @@
           "primary_category": "cs.RO"
         },
         {
-          "id": "2606.16447v2",
+          "id": "2606.16447v3",
           "title": "Training and Evaluating Diffusion Policies with Long Context Lengths",
           "authors": [
             "Abhinav Agarwal",
@@ -1809,10 +1809,10 @@
             "Russ Tedrake"
           ],
           "abstract": "Imitation learning has enabled highly-dexterous robotic manipulation from RGB observations. Policies trained with these methods, however, typically condition robot actions on only a short history of observations. These policies cannot solve tasks that require memory and can get stuck repeatedly executing the same failing motions. In this work, we first benchmark policy performance as context length is incrementally increased from short to long, across a spectrum of tasks with varying local stability and memory requirements, and in multiple data regimes. To our knowledge, this is the first study to investigate context length for Diffusion Policies at this level of detail. Our results challenge prior claims: naively scaling context length is not as brittle as advertised in literature. With an appropriate conditioning method and denoising backbone (UNet+Cross-Attention), single-task policies achieve high success rates on many tasks in the usual data regime even with naive scaling. Next, we propose a training algorithm to jointly train policies at multiple context lengths, further reducing the sample complexity of long-context learning. Finally, we apply our findings to re-evaluate some previously proposed solutions to long-context imitation learning.",
-          "url": "https://arxiv.org/abs/2606.16447v2",
-          "pdf_url": "https://arxiv.org/pdf/2606.16447v2",
+          "url": "https://arxiv.org/abs/2606.16447v3",
+          "pdf_url": "https://arxiv.org/pdf/2606.16447v3",
           "published": "2026-06-15T09:19:34Z",
-          "updated": "2026-07-09T08:44:02Z",
+          "updated": "2026-12-29T19:23:51Z",
           "categories": [
             "cs.RO",
             "cs.AI"
@@ -2098,6 +2098,28 @@
       "paper_count": 5,
       "papers": [
         {
+          "id": "2612.47591v1",
+          "title": "Signal-MPC: Entropy-Constrained Sampling MPC via Natural Gradients",
+          "authors": [
+            "Jianghan Zhang",
+            "Irving Fang",
+            "Amey Joshi",
+            "Armand Jordana",
+            "Brian Plancher",
+            "Ludovic Righetti",
+            "Chen Feng"
+          ],
+          "abstract": "Standard model predictive path integral control (MPPI) updates only the mean of its Gaussian proposal, fixing its exploration scale, while unconstrained covariance adaptation can collapse the search distribution. Signal-MPC addresses both by updating the mean and covariance from MPPI's own rollouts through natural-gradient steps, and tracking an entropy target across planning cycles to sustain exploration. In simulation on the 19-DoF H1 humanoid, its full-matrix update has the highest walking success at each of five rollout budgets, averaging 78% versus 54% for MPPI, and the lowest mean box-pushing cost among the sampling methods tested. On H1 walking at 256 rollouts, it adds only 2.9 ms of median planner latency over MPPI and meets a 20 ms deadline. In ablations at 64 rollouts, removing the entropy term cuts H1 walking success from 23/30 to 1/30 with all else fixed. Finally, we demonstrate real-world deployment on a Unitree Go2 using onboard state estimation.",
+          "url": "https://arxiv.org/abs/2612.47591v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.47591v1",
+          "published": "2026-12-30T02:13:44Z",
+          "updated": "2026-12-30T02:13:44Z",
+          "categories": [
+            "cs.RO"
+          ],
+          "primary_category": "cs.RO"
+        },
+        {
           "id": "2612.36140v1",
           "title": "EnJade: Simulating Coupled Multi-Joint and Deformable Contact Dynamics",
           "authors": [
@@ -2179,29 +2201,6 @@
           "updated": "2026-10-12T16:34:30Z",
           "categories": [
             "cs.RO"
-          ],
-          "primary_category": "cs.RO"
-        },
-        {
-          "id": "2610.05483v1",
-          "title": "FLEX-WAM: Flexible Block-Causal World-Action Models for Long-Horizon Imagination and Planning",
-          "authors": [
-            "R. Khorrambakht",
-            "Joseph Amigo",
-            "F\u00e9lix Lebel",
-            "Leon Seetoo",
-            "Jean Ponce",
-            "Zhenzhen Li",
-            "Ludovic Righetti"
-          ],
-          "abstract": "World--action models (WAMs) promise a unified model that predicts action-conditioned futures, generates feasible actions, and supports planning in imagination. However, existing joint video--action models often use computationally heavy, fixed-horizon backbones ill-suited to streaming inference and stable long-horizon open-loop rollouts. We introduce FLEX-WAM, a Flexible and Efficient Block-Causal World--Action Model for unified simulation and policy inference. FLEX-WAM supports variable-length contexts and non-causal prediction horizons, as well as infinite autoregressive generation frame by frame or block by block. Its block-causal, KV-cacheable architecture combines axial attention and blockwise diffusion forcing to enable efficient real-time rollout and deployment-time latency--throughput tradeoffs without retraining. Joint training can nevertheless produce plausible futures that weakly respond to commanded actions. We address this failure mode by balancing state and action flow-matching gradient contributions across the state--action diffusion-noise grid and regulating world-model sampling using Forward-Dynamics (FD) elasticity, an efficient training-time proxy for action responsiveness. Across simulated and real-world datasets, FLEX-WAM achieves superior multi-step prediction quality and latency while producing stable joint state--action rollouts for thousands of steps. As a joint action proposer and simulator within MCTS, it solves long-horizon PushT and all five OGBench Puzzle-4x4 tasks entirely in imagination. On a bimanual OpenArm-based robot, a single checkpoint jointly serves as a play policy and expected-outcome predictor, enabling real-time identification and collection of model--reality mismatches for future self-improvement.",
-          "url": "https://arxiv.org/abs/2610.05483v1",
-          "pdf_url": "https://arxiv.org/pdf/2610.05483v1",
-          "published": "2026-10-04T19:41:50Z",
-          "updated": "2026-10-04T19:41:50Z",
-          "categories": [
-            "cs.RO",
-            "cs.AI"
           ],
           "primary_category": "cs.RO"
         }
@@ -2957,6 +2956,48 @@
       "paper_count": 5,
       "papers": [
         {
+          "id": "2612.49083v1",
+          "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+          "authors": [
+            "Anikait Singh",
+            "Chelsea Finn",
+            "Aviral Kumar",
+            "R\u00e9mi Munos"
+          ],
+          "abstract": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a verification-generation (VG) gap: checking a solution is easier than producing one. In open-ended tasks, however, this gap cannot be assumed, because a verifier must first infer what constitutes success. This raises a central question: can an agent construct or widen such a gap at deployment time from a small amount of environment interaction and use this gap to aid policy adaptation? We formulate this as a reward discovery setting and propose a framework, Meta-Rubrics, which infers a reward function, represented as a natural-language rubric, which can accurately assign credit to guide policy behavior at deployment time. In this framework, a rubric generator infers task-specific evaluation criteria, and an LLM judge applies these criteria to produce scalar scores and criterion-level feedback for candidate trajectories. The generator and judge are jointly optimized with RL over branched rollouts so that induced scores recover oracle reward orderings on held-out trajectories. At deployment time, this inferred reward can rank candidate responses or supply a signal for lightweight policy optimization with RL. We evaluate Meta-Rubrics on user simulation in Human-LM and curating data for a language model for an unseen task with a fixed fine-tuning budget. In both settings, Meta-Rubrics outperforms the highest non-oracle adaptation approaches such as in-context learning, evolutionary search, and rubric-based fine-tuning baselines.",
+          "url": "https://arxiv.org/abs/2612.49083v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49083v1",
+          "published": "2026-12-30T18:41:28Z",
+          "updated": "2026-12-30T18:41:28Z",
+          "categories": [
+            "cs.LG",
+            "cs.AI",
+            "cs.CL",
+            "cs.MA"
+          ],
+          "primary_category": "cs.LG"
+        },
+        {
+          "id": "2612.48606v1",
+          "title": "MEMI: Reverse-Engineering What Robots Should Remember",
+          "authors": [
+            "Sooyoung Ryu",
+            "Yinpei Dai",
+            "Yilun Du",
+            "Chelsea Finn",
+            "Yuejiang Liu"
+          ],
+          "abstract": "Long-horizon robotic tasks often require memory, yet identifying what information should be remembered remains a fundamental challenge. Existing approaches typically rely on human-written or model-generated annotations, such as textual summaries or visual keyframes. Unlike demonstrated actions, however, the memories underlying them are not directly observable, making such prescribed annotations potentially suboptimal as training targets. To address this, we introduce MEMI, a framework that casts robot memory modeling as an inverse problem: reasoning backward from demonstrated actions to infer the memories that support them. We constrain this underdetermined problem with three principles: (i) sufficiency, preserving the information needed to reproduce demonstrated actions; (ii) predictability, ensuring that memory can be reliably reconstructed from experience; and (iii) necessity, excluding information irrelevant to downstream actions. We instantiate MEMI using reasoning models in two complementary roles, each guided by its own prompt. An annotator model infers memory targets from complete demonstrations, and a policy model updates memory and predicts actions from its previous memory and current observation. By iteratively refining both prompts from the prediction errors, MEMI enables robot memory to self-improve beyond its initial supervision. Across 16 RoboMME, 5 MIKASA, and 2 real-world tasks, MEMI substantially boosts the performance of reasoning models on history-critical robotic manipulation. MEMI with GPT-6 Astra achieves 97.0% end-to-end success on RoboMME without a low-level controller and 99.4% when paired with one, nearly solving the benchmark for the first time.",
+          "url": "https://arxiv.org/abs/2612.48606v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.48606v1",
+          "published": "2026-12-30T15:09:38Z",
+          "updated": "2026-12-30T15:09:38Z",
+          "categories": [
+            "cs.RO"
+          ],
+          "primary_category": "cs.RO"
+        },
+        {
           "id": "2612.31577v1",
           "title": "Scaling Embodiments for Robot Manipulation",
           "authors": [
@@ -3023,47 +3064,6 @@
           "pdf_url": "https://arxiv.org/pdf/2612.16126v1",
           "published": "2026-12-10T04:54:16Z",
           "updated": "2026-12-10T04:54:16Z",
-          "categories": [
-            "cs.RO"
-          ],
-          "primary_category": "cs.RO"
-        },
-        {
-          "id": "2612.09497v1",
-          "title": "EXPO2: Performant Expressive Policy RL That Works Out of the Box",
-          "authors": [
-            "Perry Dong",
-            "Kevin On",
-            "Junik Bae",
-            "Dorsa Sadigh",
-            "Chelsea Finn"
-          ],
-          "abstract": "For reinforcement learning (RL) with expressive policies, such as diffusion and flow-matching policies, to be practical, it must be both performant, reaching high success with few environment samples, and easy to use, working out of the box without per-task tuning. EXPO made progress toward both by training the expressive policy only with a stable supervised objective, while a lightweight edit policy and Q-based selection improve on its samples. We view EXPO as alternating between an improvement step, which searches for better actions, and an amortization step, which distills them into the expressive policy. Because amortization can only be as good as the actions it imitates, performance is determined by the improvement step. That step, however, relies on the critic's value estimates, which are prone to errors such as overestimation bias, and a stronger improvement step is more likely to exploit the errors in critic learning. We propose EXPO2, which trains several edit policies, each with its own critic ensemble. Each set nominates its best action, and the nominees are scored by the critics of all sets. Because each executed action must also be valued highly by critics that did not propose it, selection is less able to exploit any single critic's errors, enabling a stronger improvement step. Across 10 challenging sparse-reward tasks, EXPO2 is 1.9x more sample efficient than EXPO and 2.9x more sample efficient than the next strongest prior method.",
-          "url": "https://arxiv.org/abs/2612.09497v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.09497v1",
-          "published": "2026-12-06T08:10:44Z",
-          "updated": "2026-12-06T08:10:44Z",
-          "categories": [
-            "cs.LG"
-          ],
-          "primary_category": "cs.LG"
-        },
-        {
-          "id": "2612.03534v1",
-          "title": "LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning",
-          "authors": [
-            "Ji Woong Kim",
-            "Ke Wang",
-            "Ajay Sridhar",
-            "Aneesh Muppidi",
-            "Marcel Torne",
-            "Chelsea Finn"
-          ],
-          "abstract": "Many robot tasks require long-horizon memory, yet most vision-language-action (VLA) models condition only on current observations or a small set of past frames. We present LongContextVLA, a VLA model that reasons over hundreds of past images while maintaining real-time inference speed. Built on Qwen3.5-4B, LongContextVLA combines dense visual history with reasoning supervision that explicitly teaches the policy to interpret past events before generating actions. To reduce inference latency, we reuse cached visual features and model states, decode reasoning in parallel, and predict action tokens in groups. In real-robot shell-game and drawer put-away tasks, LongContextVLA generalizes to unseen shuffle sequences and drawer configurations, achieving an average success rate of 74.4%, compared with 44.4% for the strongest competing baseline. Ablation experiments show a 23.3-percentage-point improvement over training with subtask supervision alone. Separate latency evaluations measure inference times of 381 ms at 258k visual tokens (3.6k images) and 824 ms at one million tokens (13.9k images) on a single H100 GPU. Finally, we show that the memory context can support visual prompting, allowing the robot to infer sorting rules directly from human demonstration videos. Together, our results show that VLAs can reason over long, dense visual histories while maintaining real-time inference speed. Our project website is here: https://jwbkim.github.io/longcontextvla/",
-          "url": "https://arxiv.org/abs/2612.03534v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.03534v1",
-          "published": "2026-12-02T09:56:17Z",
-          "updated": "2026-12-02T09:56:17Z",
           "categories": [
             "cs.RO"
           ],
@@ -6141,6 +6141,28 @@
       "paper_count": 5,
       "papers": [
         {
+          "id": "2612.47575v1",
+          "title": "An Agentic Meta-Prompting Approach for Robots to Infer Human Perceptions of Their Behavior",
+          "authors": [
+            "Qiping Zhang",
+            "Kate Choi",
+            "Austin Narcomey",
+            "Hao-Tien Lewis Chiang",
+            "Marynel V\u00e1zquez"
+          ],
+          "abstract": "A robot's success in social environments often depends on how people perceive its behavior. Large models can infer these perceptions from interaction data, but their performance depends on the prompt, which researchers often design for a given interaction through slow, trial and error. To facilitate this, we investigate agentic meta-prompting for this problem considering data protection constraints typical of Human-Robot Interaction (HRI). A builder agent retrieves relevant knowledge from the web and iteratively refines a prompt function, while a predictor applies it to sensitive interaction data without Internet access. Across 10 HRI datasets spanning 20 types of human perceptions, we find evidence that our approach with Gemini 3.8 Flash and DeepSeek V4.1 Flash often outperforms (or matches) expert-written prompts and tends to improve over 3 refinement iterations. For the hardest datasets, we find that more iterations with Gemini 3.8 Flash do not help, but making the distribution of training examples more balanced can be beneficial. We discuss ways forward for more scalable modeling of human perceptions.",
+          "url": "https://arxiv.org/abs/2612.47575v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.47575v1",
+          "published": "2026-12-30T01:53:10Z",
+          "updated": "2026-12-30T01:53:10Z",
+          "categories": [
+            "cs.RO",
+            "cs.AI",
+            "cs.HC"
+          ],
+          "primary_category": "cs.RO"
+        },
+        {
           "id": "2609.13982v1",
           "title": "Rethinking the Implications of Human Feedback for Preference Learning in Human-Robot Collaboration",
           "authors": [
@@ -6222,27 +6244,6 @@
             "cs.RO"
           ],
           "primary_category": "cs.RO"
-        },
-        {
-          "id": "2512.16019v1",
-          "title": "Few-Shot Inference of Human Perceptions of Robot Performance in Social Navigation Scenarios",
-          "authors": [
-            "Qiping Zhang",
-            "Nathan Tsoi",
-            "Mofeed Nagib",
-            "Hao-Tien Lewis Chiang",
-            "Marynel V\u00e1zquez"
-          ],
-          "abstract": "Understanding how humans evaluate robot behavior during human-robot interactions is crucial for developing socially aware robots that behave according to human expectations. While the traditional approach to capturing these evaluations is to conduct a user study, recent work has proposed utilizing machine learning instead. However, existing data-driven methods require large amounts of labeled data, which limits their use in practice. To address this gap, we propose leveraging the few-shot learning capabilities of Large Language Models (LLMs) to improve how well a robot can predict a user's perception of its performance, and study this idea experimentally in social navigation tasks. To this end, we extend the SEAN TOGETHER dataset with additional real-world human-robot navigation episodes and participant feedback. Using this augmented dataset, we evaluate the ability of several LLMs to predict human perceptions of robot performance from a small number of in-context examples, based on observed spatio-temporal cues of the robot and surrounding human motion. Our results demonstrate that LLMs can match or exceed the performance of traditional supervised learning models while requiring an order of magnitude fewer labeled instances. We further show that prediction performance can improve with more in-context examples, confirming the scalability of our approach. Additionally, we investigate what kind of sensor-based information an LLM relies on to make these inferences by conducting an ablation study on the input features considered for performance prediction. Finally, we explore the novel application of personalized examples for in-context learning, i.e., drawn from the same user being evaluated, finding that they further enhance prediction accuracy. This work paves the path to improving robot behavior in a scalable manner through user-centered feedback.",
-          "url": "https://arxiv.org/abs/2512.16019v1",
-          "pdf_url": "https://arxiv.org/pdf/2512.16019v1",
-          "published": "2025-12-17T23:06:36Z",
-          "updated": "2025-12-17T23:06:36Z",
-          "categories": [
-            "cs.RO",
-            "cs.AI"
-          ],
-          "primary_category": "cs.RO"
         }
       ]
     },
@@ -6254,6 +6255,32 @@
       "website": "https://kramer.yale.edu/",
       "paper_count": 5,
       "papers": [
+        {
+          "id": "2612.47891v1",
+          "title": "Calibration-free fabric wearable motion capture across users and body scales",
+          "authors": [
+            "Rawan Omar",
+            "Jue Wang",
+            "Teresa Nguyen",
+            "Veronica Kushner",
+            "Yan Peng",
+            "Julie M Orlando",
+            "Laura A Prosser",
+            "Celia Reina",
+            "David Cereceda",
+            "Rebecca Kramer-Bottiglio"
+          ],
+          "abstract": "Wearable motion-capture systems require subject-specific calibration and generalize poorly across users and body scales, limiting their use in daily life and across diverse users. We demonstrate calibration-free motion reconstruction using a scalable all-fabric sensing suit and a sensor-to-avatar mapping pipeline trained on multi-user data, incorporating subject-variability augmentation and an ensemble of machine learning models. Trained and tested on the same subject, the approach achieves a Fisher-z mean correlation of 0.93 across movements. Across four adults, leave-one-subject-out evaluation yields a Fisher-z mean correlation of 0.77 for unseen users without calibration, with accuracy increasing with increasing training subjects. We stress-test the approach on a toddler, representing an extreme anthropometric shift from the adult training population. Adult-trained models partially generalize to the toddler, while incorporating toddler training data yields a Fisher-z mean correlation of 0.63. The results establish a path toward wearable motion capture without per-user calibration or external infrastructure in real-world settings.",
+          "url": "https://arxiv.org/abs/2612.47891v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.47891v1",
+          "published": "2026-12-30T07:04:42Z",
+          "updated": "2026-12-30T07:04:42Z",
+          "categories": [
+            "cs.HC",
+            "cs.RO"
+          ],
+          "primary_category": "cs.HC"
+        },
         {
           "id": "2611.14729v1",
           "title": "SunLightBots: Turning sunlight into self-sustained, high-power motion in soft robots",
@@ -6340,30 +6367,6 @@
           "updated": "2026-06-09T16:18:54Z",
           "categories": [
             "cs.RO"
-          ],
-          "primary_category": "cs.RO"
-        },
-        {
-          "id": "2512.07114v1",
-          "title": "Surrogate compliance modeling enables reinforcement learned locomotion gaits for soft robots",
-          "authors": [
-            "Jue Wang",
-            "Mingsong Jiang",
-            "Luis A. Ramirez",
-            "Bilige Yang",
-            "Mujun Zhang",
-            "Esteban Figueroa",
-            "Wenzhong Yan",
-            "Rebecca Kramer-Bottiglio"
-          ],
-          "abstract": "Adaptive morphogenetic robots adapt their morphology and control policies to meet changing tasks and environmental conditions. Many such systems leverage soft components, which enable shape morphing but also introduce simulation and control challenges. Soft-body simulators remain limited in accuracy and computational tractability, while rigid-body simulators cannot capture soft-material dynamics. Here, we present a surrogate compliance modeling approach: rather than explicitly modeling soft-body physics, we introduce indirect variables representing soft-material deformation within a rigid-body simulator. We validate this approach using our amphibious robotic turtle, a quadruped with soft morphing limbs designed for multi-environment locomotion. By capturing deformation effects as changes in effective limb length and limb center of mass, and by applying reinforcement learning with extensive randomization of these indirect variables, we achieve reliable policy learning entirely in a rigid-body simulation. The resulting gaits transfer directly to hardware, demonstrating high-fidelity sim-to-real performance on hard, flat substrates and robust, though lower-fidelity, transfer on rheologically complex terrains. The learned closed-loop gaits exhibit unprecedented terrestrial maneuverability and achieve an order-of-magnitude reduction in cost of transport compared to open-loop baselines. Field experiments with the robot further demonstrate stable, multi-gait locomotion across diverse natural terrains, including gravel, grass, and mud.",
-          "url": "https://arxiv.org/abs/2512.07114v1",
-          "pdf_url": "https://arxiv.org/pdf/2512.07114v1",
-          "published": "2025-12-08T02:52:42Z",
-          "updated": "2025-12-08T02:52:42Z",
-          "categories": [
-            "cs.RO",
-            "eess.SY"
           ],
           "primary_category": "cs.RO"
         }
