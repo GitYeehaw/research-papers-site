@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-31T16:19:27.403521+00:00",
+  "scraped_at": "2027-01-01T16:36:48.942117+00:00",
   "researcher_count": 54,
   "researchers": [
     {
@@ -3680,6 +3680,30 @@
       "paper_count": 5,
       "papers": [
         {
+          "id": "2612.49319v1",
+          "title": "ASTER: Interaction Pretraining for Video World Simulator",
+          "authors": [
+            "Haoyang Li",
+            "Yu-Wei Chao",
+            "Zhaoshuo Li",
+            "Jinwei Gu",
+            "Tsung-Yi Lin",
+            "Ming-Yu Liu",
+            "Shuran Song",
+            "Kaichun Mo"
+          ],
+          "abstract": "A video world simulator should capture what an action alters across a scene, not merely how the acting body moves. While robot teleoperation, human video, and physics engines offer abundant physical interactions, their disparate action formats have hindered unified training. We present ASTER, an 8B video world simulator that trains jointly on 13 robot, human, and simulated datasets via a single morphology-agnostic action: the point-level 3D motion of the driving entity, the mover, paired with camera geometry. The action prescribes the mover; the model predicts its downstream physical effects. ASTER injects this conditioning into a pretrained video transformer via zero-initialized residual streams. Interaction pretraining reduces video prediction error across every evaluated domain by 19.3% on average, transferring zero-shot to the held-out DROID benchmark. Crucially, non-robotic data outperforms robot-only pretraining in five of six domains. When adapted to painting and cutting, ASTER grounds physical tool-environment contact in 73% of videos, against 17% for a text-conditioned baseline.",
+          "url": "https://arxiv.org/abs/2612.49319v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49319v1",
+          "published": "2026-12-30T20:26:11Z",
+          "updated": "2026-12-30T20:26:11Z",
+          "categories": [
+            "cs.CV",
+            "cs.RO"
+          ],
+          "primary_category": "cs.CV"
+        },
+        {
           "id": "2612.17795v1",
           "title": "Hide, Erase, or Replace? An Empirical Study of Cross-Gripper Policy Transfer",
           "authors": [
@@ -3809,25 +3833,6 @@
             "cs.CV"
           ],
           "primary_category": "cs.RO"
-        },
-        {
-          "id": "2611.01565v2",
-          "title": "Beyond Validation Loss: Coverage and Reliability Dynamics in Robot Policy Pretraining",
-          "authors": [
-            "Zhanyi Sun",
-            "Max Simchowitz",
-            "Shuran Song"
-          ],
-          "abstract": "In modern robot learning, generative robot policies are first pretrained through supervised learning from demonstrations, then refined through reinforcement learning, supervised finetuning, or other forms of posttraining. Yet conventional pretraining metrics, such as validation loss and average task success, provide an incomplete account of which policies support both effective direct deployment and subsequent posttraining. In this work, we study closed-loop pass@k, which evaluates the probability that k rollouts from the same initial condition attain at least one success. Thus, pass@1 measures mean task success; large-k pass@k measures whether success remains reachable under repeated sampling. Across a wide range of posttraining recipes, we show that large-k pass@k reveals posttraining differences not captured by pass@1. In particular, checkpoints with similar pass@1 but different large-k pass@k have different posttraining performance. Moreover, we show pass@k peaks at different checkpoints during supervised pretraining, revealing a coverage-reliability tradeoff over the course of training. Based on these observations, we propose two practical interventions: (1) a purely offline checkpoint-selection criterion that balances coverage and reliability without closed-loop evaluation, and (2) a generative data augmentation procedure that expands supervision beyond the finite demonstration set, preserving large-k pass@k while maintaining or improving pass@1 and raising the observed coverage-reliability Pareto frontier. Together, our results motivate evaluation, checkpoint selection, and training procedures that explicitly account for posttraining. Blog post, visualizations, and code are available at https://zhanyisun.github.io/robot-policy-learning-dynamics/.",
-          "url": "https://arxiv.org/abs/2611.01565v2",
-          "pdf_url": "https://arxiv.org/pdf/2611.01565v2",
-          "published": "2026-11-01T04:43:33Z",
-          "updated": "2026-12-28T05:43:50Z",
-          "categories": [
-            "cs.LG",
-            "cs.RO"
-          ],
-          "primary_category": "cs.LG"
         }
       ]
     },
@@ -3839,6 +3844,37 @@
       "website": "https://goldberg.berkeley.edu/",
       "paper_count": 5,
       "papers": [
+        {
+          "id": "2612.49210v1",
+          "title": "Ora: Real-Time, Long-Context Robot Intelligence",
+          "authors": [
+            "Haoru Xue",
+            "Tonghe Zhang",
+            "Douglas Chen",
+            "Wenli Xiao",
+            "Chaoyi Pan",
+            "Ziqi Pang",
+            "Toru Lin",
+            "Sumedh Sontakke",
+            "Max Fu",
+            "Ken Goldberg",
+            "Pieter Abbeel",
+            "Rocky Duan",
+            "Peter Chen",
+            "Max Simchowitz",
+            "Shankar Sastry",
+            "Guanya Shi"
+          ],
+          "abstract": "We introduce Ora, a 9B-parameter Realtime Omni Action Model (ROMA), a new paradigm of multimodal, long-context robot foundation models that take text, images, and video as input and autoregressively generate natural-language reasoning and discrete robot actions in a single, interleaved token stream. Rather than bolting a separate action expert, diffusion head, or tool-calling harness onto a vision-language model, Ora absorbs robot demonstrations directly inside Qwen3.5-9B using five fixed discrete FSQ tokens per five-step 30 Hz bimanual chunk, deciding with its first output token at every 6 Hz step whether to reason in camera-grounded text or act within a 166.7 ms budget. Because reasoning and actions share one vocabulary and exact token likelihoods, mid-training on 13.5k hours of grounded embodied reasoning and vision-language data, VLM-supervised Agentic DAgger, and end-to-end on-policy reinforcement learning (Dr. GRPO) run directly on standard LLM infrastructure (Megatron, Miles, and SGLang). From a single generalist checkpoint with no task-specific fine-tuning, Ora follows unseen human video demonstrations in context, recalls objects seen minutes earlier, recovers from failed grasps, adapts to mid-episode human or VLM steering, and executes dexterous real-world bimanual skills. On independent zero-shot physical benchmarks on bimanual YAM robots (Dec. 2026), Ora is the highest-scoring openweights robot model on RoboColosseum (Open Bimanual YAM track, without fine-tuning) and RoboCurve RoboDojo-RC Tier 1 (53.5% score in 32 s, fastest of 19 tested systems), and anchors the real-time Pareto frontier on XDOF Ember-0 (44.7% subtask completion in 3.1 min at 0.13 s prediction latency). We release model weights, training recipes, inference code, and an interactive playground.",
+          "url": "https://arxiv.org/abs/2612.49210v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49210v1",
+          "published": "2026-12-30T19:04:47Z",
+          "updated": "2026-12-30T19:04:47Z",
+          "categories": [
+            "cs.RO"
+          ],
+          "primary_category": "cs.RO"
+        },
         {
           "id": "2612.28126v1",
           "title": "Acoustic-Video Perception for Robot Manipulation with Occluded Contact Dynamics",
@@ -3933,29 +3969,6 @@
             "cs.RO"
           ],
           "primary_category": "cs.RO"
-        },
-        {
-          "id": "2612.06252v2",
-          "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
-          "authors": [
-            "Xinyue Zhu",
-            "Shuangyu Xie",
-            "Kaiyuan Chen",
-            "Uksang Yoo",
-            "Yuke Zhu",
-            "Linxi Fan",
-            "Spencer Huang",
-            "Ken Goldberg"
-          ],
-          "abstract": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated their data. We call the gap between the success of privileged code and that of the policies trained on its data the teacher-student performance gap. To address this gap, we introduce Agentic Data Curation, a novel, fully autonomous Agentic Robotics paradigm that uses coding agents to iteratively write code that generates demonstrations, trains policies, evaluates and analyzes their failures and refines the code, the data and the training recipe to maximize policy success. The agents autonomously discover and fix subtle data flaws such as long pauses, ambiguous strategies and error-prone motions. Across 25 tasks on nine benchmarks, with policies from state-based BC-RNN to the vision-language-action models SmolVLA and $\u03c0_{0.5}$, average robot policy success on the eleven single tasks reaches 98.0% with Agentic Data Curation, compared with 39.7% with the benchmarks' published data and training recipes on the nine tasks that provide them, and some policies trained in simulation can transfer to real robots zero-shot. All code, data and policy checkpoints are open-sourced at https://xinyuezhu.com/agentic-data-curation/",
-          "url": "https://arxiv.org/abs/2612.06252v2",
-          "pdf_url": "https://arxiv.org/pdf/2612.06252v2",
-          "published": "2026-12-03T18:43:37Z",
-          "updated": "2026-12-07T18:57:35Z",
-          "categories": [
-            "cs.RO"
-          ],
-          "primary_category": "cs.RO"
         }
       ]
     },
@@ -3967,6 +3980,37 @@
       "website": "https://people.eecs.berkeley.edu/~pabbeel/",
       "paper_count": 5,
       "papers": [
+        {
+          "id": "2612.49210v1",
+          "title": "Ora: Real-Time, Long-Context Robot Intelligence",
+          "authors": [
+            "Haoru Xue",
+            "Tonghe Zhang",
+            "Douglas Chen",
+            "Wenli Xiao",
+            "Chaoyi Pan",
+            "Ziqi Pang",
+            "Toru Lin",
+            "Sumedh Sontakke",
+            "Max Fu",
+            "Ken Goldberg",
+            "Pieter Abbeel",
+            "Rocky Duan",
+            "Peter Chen",
+            "Max Simchowitz",
+            "Shankar Sastry",
+            "Guanya Shi"
+          ],
+          "abstract": "We introduce Ora, a 9B-parameter Realtime Omni Action Model (ROMA), a new paradigm of multimodal, long-context robot foundation models that take text, images, and video as input and autoregressively generate natural-language reasoning and discrete robot actions in a single, interleaved token stream. Rather than bolting a separate action expert, diffusion head, or tool-calling harness onto a vision-language model, Ora absorbs robot demonstrations directly inside Qwen3.5-9B using five fixed discrete FSQ tokens per five-step 30 Hz bimanual chunk, deciding with its first output token at every 6 Hz step whether to reason in camera-grounded text or act within a 166.7 ms budget. Because reasoning and actions share one vocabulary and exact token likelihoods, mid-training on 13.5k hours of grounded embodied reasoning and vision-language data, VLM-supervised Agentic DAgger, and end-to-end on-policy reinforcement learning (Dr. GRPO) run directly on standard LLM infrastructure (Megatron, Miles, and SGLang). From a single generalist checkpoint with no task-specific fine-tuning, Ora follows unseen human video demonstrations in context, recalls objects seen minutes earlier, recovers from failed grasps, adapts to mid-episode human or VLM steering, and executes dexterous real-world bimanual skills. On independent zero-shot physical benchmarks on bimanual YAM robots (Dec. 2026), Ora is the highest-scoring openweights robot model on RoboColosseum (Open Bimanual YAM track, without fine-tuning) and RoboCurve RoboDojo-RC Tier 1 (53.5% score in 32 s, fastest of 19 tested systems), and anchors the real-time Pareto frontier on XDOF Ember-0 (44.7% subtask completion in 3.1 min at 0.13 s prediction latency). We release model weights, training recipes, inference code, and an interactive playground.",
+          "url": "https://arxiv.org/abs/2612.49210v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49210v1",
+          "published": "2026-12-30T19:04:47Z",
+          "updated": "2026-12-30T19:04:47Z",
+          "categories": [
+            "cs.RO"
+          ],
+          "primary_category": "cs.RO"
+        },
         {
           "id": "2612.39768v1",
           "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
@@ -4050,35 +4094,6 @@
           "pdf_url": "https://arxiv.org/pdf/2612.10550v1",
           "published": "2026-12-07T07:52:36Z",
           "updated": "2026-12-07T07:52:36Z",
-          "categories": [
-            "cs.RO"
-          ],
-          "primary_category": "cs.RO"
-        },
-        {
-          "id": "2612.07934v1",
-          "title": "Cl\u00e9o: From Robot-Use To Robot-Dev Agents",
-          "authors": [
-            "Junyi Zhang",
-            "Wenli Xiao",
-            "Zihan Wang",
-            "Jiaxin Ge",
-            "Chuyao Fu",
-            "Haozhe Jiang",
-            "Ken Zheng",
-            "Shaofeng Yin",
-            "Xiuyu Li",
-            "Pieter Abbeel",
-            "Guanya Shi",
-            "Trevor Darrell",
-            "Angjoo Kanazawa",
-            "Haiwen Feng"
-          ],
-          "abstract": "Robots operating in the real world require high-frequency control to respond to their surroundings in real time. Yet existing robot-use agents rely on slow, deliberative System 2 reasoning, often at the expense of real-time responsiveness. We introduce robot-dev agents, which do full-stack robot development with zero task-specific human demos. The agent builds the environment, generates data in it, trains a policy, and autonomously iterates this process to develop a policy that deploys in the real world. The agent reasons during development, and the robot runs a fast policy in the real world. We build Cl\u00e9o, a robot-dev agent whose policies are fast, agile, reactive, precise, and forceful across tasks from reactive control and precision manipulation to multi-arm coordination.",
-          "url": "https://arxiv.org/abs/2612.07934v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.07934v1",
-          "published": "2026-12-04T18:34:49Z",
-          "updated": "2026-12-04T18:34:49Z",
           "categories": [
             "cs.RO"
           ],
@@ -5519,6 +5534,59 @@
       "paper_count": 5,
       "papers": [
         {
+          "id": "2612.49986v1",
+          "title": "Remember What Matters: On-Demand Memory for Long-Horizon Robotic Manipulation",
+          "authors": [
+            "Yaoting Huang",
+            "Yifu Yuan",
+            "Yue Wang",
+            "Yutong Li",
+            "Shuoheng Zhang",
+            "Hongyao Tang",
+            "Pengyi Li",
+            "Yi Ma",
+            "Yan Zheng",
+            "Jiangye Hao"
+          ],
+          "abstract": "Memory is essential for long-horizon robotic manipulation: robots must remember task progress and retrieve historical visual details. The key lies in accurately associating the current task with relevant memory. We propose OnCue, a hierarchical memory framework that supports task-guided recall. Language descriptions record task progress, while subtask indices address the corresponding historical visual memories; scene-level and object-level memory preserve scene layout, object appearance, and location. The high-level planner generates the current subtask, selects relevant completed stages for visual-memory retrieval, and predicts bounding boxes around task-relevant objects in the current observation for future memory storage; the low-level executor combines the current image, subtask, and retrieved visual memory to execute manipulation. We evaluate OnCue on RMBench and RoboTwin-MeM, achieving average success rates of 84.0% and 95.8%, respectively, outperforming the strongest baseline by 16.2 and 19.8 percentage points. We also evaluate on three tasks across two real robot platforms, achieving an average success rate of 88.3%. We further conduct ablation studies and demonstrate the importance of memory design for long-horizon robotic manipulation.",
+          "url": "https://arxiv.org/abs/2612.49986v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49986v1",
+          "published": "2026-12-31T07:38:26Z",
+          "updated": "2026-12-31T07:38:26Z",
+          "categories": [
+            "cs.RO",
+            "cs.AI"
+          ],
+          "primary_category": "cs.RO"
+        },
+        {
+          "id": "2612.49909v1",
+          "title": "FUABench: Benchmarking LLM Agents for Direct Tokamak Plasma Control",
+          "authors": [
+            "Yuanpan Zhu",
+            "Yushuai Cui",
+            "Chao Bai",
+            "Guohong Deng",
+            "Heng Liu",
+            "Jie Yang",
+            "Siqi Ding",
+            "Guoyang Shi",
+            "Xuanhe Wang",
+            "Zhengyuan Chen",
+            "Yang Wu",
+            "Yue Wang"
+          ],
+          "abstract": "Large language model (LLM)-driven agents have made rapid progress in interactive domains such as computer use and robotic control. In comparison, tokamak plasma control in nuclear fusion represents a far more challenging frontier, where AI methods have already achieved notable advances. However, existing approaches still rely on task-specific reinforcement learning (RL) methods, and whether LLM agents can directly perform closed-loop plasma control remains unexplored and lacks a dedicated benchmark. To address this gap, we introduce FUABench, which evaluates the direct closed-loop control capabilities of LLM agents in the tokamak simulator. The benchmark spans four tasks covering steady-state position and shape maintenance, multi-X-point configuration, and dynamic trajectory tracking, and systematically examines how LLM reasoning effort and LLM-simulator interaction protocols affect control quality. Overall, our evaluation delineates the capability boundaries of LLM agents for direct plasma control. On the one hand, the leading LLM agent performs reliably on steady-state position and shape maintenance; on the other hand, it falls far behind task-specific RL controllers on multi-X-point and dynamic trajectory tasks. Furthermore, removing measurement noise and delay yields marked gains on these complex tasks, and when all four X-points are simultaneously valid, the agent achieves performance comparable to that of the RL controller. These findings reveal both the potential and current limitations of LLM agents in direct plasma control. By establishing a systematic evaluation framework, FUABench paves the way for future research on integrating LLM agents into fusion control systems.",
+          "url": "https://arxiv.org/abs/2612.49909v1",
+          "pdf_url": "https://arxiv.org/pdf/2612.49909v1",
+          "published": "2026-12-31T06:41:45Z",
+          "updated": "2026-12-31T06:41:45Z",
+          "categories": [
+            "cs.AI"
+          ],
+          "primary_category": "cs.AI"
+        },
+        {
           "id": "2612.46997v1",
           "title": "PwP: Panoramas without Panoramas: Camera-Controlled 360$^\\circ$ Video from Any View via Perspective-Only Adaptation",
           "authors": [
@@ -5591,50 +5659,6 @@
           "pdf_url": "https://arxiv.org/pdf/2612.44088v1",
           "published": "2026-12-28T01:29:01Z",
           "updated": "2026-12-28T01:29:01Z",
-          "categories": [
-            "cs.RO"
-          ],
-          "primary_category": "cs.RO"
-        },
-        {
-          "id": "2612.40532v1",
-          "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
-          "authors": [
-            "WorldEngine AI Inc.",
-            ":",
-            "Boqian Li",
-            "Changhao Song",
-            "Jieyu Zhao",
-            "Haonan Chang",
-            "Jiawei Yang",
-            "Di Huang",
-            "Yue Wang"
-          ],
-          "abstract": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that locate points, move the arms and shape the hands. We evaluate seven models, each at its provider's high reasoning setting, on 33 tasks in 4,305 trials, and a human judge scores every trial against a rubric of steps. With the full harness the best model, GPT-6.3 Astra, succeeds in 45.2% of its trials and the weakest in 4.8%. Success does not hold up across repeated trials: the best model solves 22 tasks at least once but only 5 in all ten. Over 40% of full-harness trials complete no rubric step, and those that get further most often stall where a held object has to act on another, such as a key entering a lock. When models declare a task done, Claude Opus 5.5 is wrong in 14 of 33 cases, Gemini 4 Neon and GPT-6.3 Astra in only 3% and 5%. On 19 core tasks, removing depth perception does not lower success; removing calibration as well lowers it by 10.8 percentage points, and removing the library of hand postures lowers it by 6.8 points on average, though not for the best model. Three of the models also ran at lower and higher reasoning settings, in 1,045 more trials: at their highest settings two of them spend most of their trial time waiting for replies and succeed less often. Task cards, trial videos and the data behind each chart are on the project blog (https://worldengine.ai/wedex/), and the harness code is available at https://github.com/worldEngineDev/WEDex-Harness.",
-          "url": "https://arxiv.org/abs/2612.40532v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.40532v1",
-          "published": "2026-12-24T07:56:50Z",
-          "updated": "2026-12-24T07:56:50Z",
-          "categories": [
-            "cs.RO",
-            "cs.AI"
-          ],
-          "primary_category": "cs.RO"
-        },
-        {
-          "id": "2612.35354v1",
-          "title": "CoLM: Controllable Generation for Text-Driven Humanoid Loco-Manipulation",
-          "authors": [
-            "Han Jiang",
-            "Siheng Zhao",
-            "Ting-Hsuan Chen",
-            "Yue Wang"
-          ],
-          "abstract": "Humanoid loco-manipulation requires coordinated whole-body motion that is semantically aligned, contact-consistent, spatially controllable, and physically executable. However, collecting such motion data through teleoperation or motion capture is costly, while existing generative approaches do not model or control the manipulated object. To this end, we present CoLM, a framework for generating and executing humanoid loco-manipulation from language and explicit object-level spatial constraints. Given a text description, object geometry, and the initial humanoid and object states, CoLM jointly generates humanoid and object motion while supporting spatial control ranging from a target object pose to a full trajectory. To provide training data at scale, we construct a humanoid loco-manipulation dataset by retargeting existing human-object interaction data to humanoid with contact-guided refinement. We further introduce the interaction field, a dense representation of humanoid-object spatial relations that serves as a shared interaction objective across generation and execution. Experiments show that CoLM outperforms existing baselines in motion quality, semantic fidelity, contact preservation, and dynamic executability, while satisfying specified object-level spatial constraints without sacrificing contact quality. We further demonstrate the real-world applicability of CoLM through successful execution of diverse loco-manipulation tasks on a Unitree G1 humanoid. Additional results are available at https://colm-humanoid.github.io/",
-          "url": "https://arxiv.org/abs/2612.35354v1",
-          "pdf_url": "https://arxiv.org/pdf/2612.35354v1",
-          "published": "2026-12-21T17:58:30Z",
-          "updated": "2026-12-21T17:58:30Z",
           "categories": [
             "cs.RO"
           ],
